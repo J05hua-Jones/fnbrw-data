@@ -3,9 +3,9 @@
     "id": "GameMode_NewSeason_Countdown_C8S1",
     "name": "Chapter 8 Release",
     "status": "Chapter 8 Season 1",
-    "endTime": "2026-12-05T07:59:59Z",
+    "endTime": null,
     "category": "Chapter 8",
-    "accuracy": "confirmed"
+    "accuracy": "unconfirmed"
   },
   {
     "id": "GameMode_NewSeason_Countdown_C8S2",
@@ -30,18 +30,22 @@
     "accuracy": "estimated"
   },
   {
-    "id": "GameMode_Event_Countdown_BR",
+    "id": "GameMode_Event_Countdown_BR_C7_End",
     "name": "Chapter 7 End Event",
-    "endTime": "2026-12-04T20:00:00Z",
+    "endTime": "2026-12-05T19:00:00Z",
     "category": "Upcoming Events",
-    "accuracy": "estimated"
+    "accuracy": "confirmed",
+    "previousEndTime": "2026-12-05T20:00:00Z",
+    "changedAt": "2026-12-03T09:17:20Z"
   },
   {
     "id": "GameMode_Event_Countdown_OG",
     "name": "Chapter 1: The End",
-    "endTime": "2026-12-04T20:00:00Z",
+    "endTime": "2026-12-05T19:00:00Z",
     "category": "Upcoming Events",
-    "accuracy": "estimated"
+    "accuracy": "estimated",
+    "previousEndTime": "2026-12-04T20:00:00Z",
+    "changedAt": "2026-12-03T09:16:05Z"
   },
   {
     "id": "GameMode_Closure_Countdown_OG",
