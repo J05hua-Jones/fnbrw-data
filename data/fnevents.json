@@ -128,7 +128,7 @@
     "id": "Event_TreasureHours_Weekly_Saturdays",
     "name": "Weekly Treasure Hours",
     "status": "Every Saturday until December 4",
-    "endTime": "2026-12-04T20:00:00Z",
+    "endTime": null,
     "category": "Treasure Hunters",
     "accuracy": "confirmed",
     "image": "images/weekly-treasure-hours-69aeef9f.jpg"
@@ -927,5 +927,14 @@
     "endTime": null,
     "category": "Item Shop",
     "accuracy": "leaked"
+  },
+  {
+    "name": "Final Treasure Hour",
+    "category": "Treasure Hunters",
+    "endTime": "2026-12-05T18:20:00Z",
+    "accuracy": "confirmed",
+    "id": "1796289595120",
+    "image": "images/final-treasure-hour-e9b01146.jpg",
+    "startTime": "2026-12-05T16:00:00Z"
   }
 ]
