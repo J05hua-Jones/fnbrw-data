@@ -38,7 +38,8 @@
     "category": "Upcoming Events",
     "accuracy": "estimated",
     "previousEndTime": "2026-12-04T20:00:00Z",
-    "changedAt": "2026-12-03T09:16:05Z"
+    "changedAt": "2026-12-03T09:16:05Z",
+    "priority": true
   },
   {
     "id": "GameMode_Closure_Countdown_OG",
