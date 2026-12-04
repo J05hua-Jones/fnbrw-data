@@ -38,7 +38,14 @@
     "autoRefresh": true,
     "obsOverlay": true,
     "embeds": true,
-    "calendarExport": true
+    "calendarExport": true,
+    "eventImages": true,
+    "progressBars": true,
+    "eventSeries": true,
+    "delayedStatus": true,
+    "maintenanceNotice": true,
+    "printSchedule": true,
+    "translations": true
   },
   "maintenance": {
     "enabled": false,
@@ -46,7 +53,8 @@
     "message": "We're sorry about the current unexpected downtime, we're looking into the problem and will release an update when we have more information.",
     "expectedBack": "2026-11-16T20:15:00Z",
     "checkSeconds": 60,
-    "endsAt": "2026-11-16T20:16:00Z"
+    "startsAt": "2026-12-04T10:00:00Z",
+    "endsAt": "2026-12-04T20:16:00Z"
   },
   "settings": {
     "changeNoticeHours": 30,
