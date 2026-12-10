@@ -50,14 +50,6 @@
     "accuracy": "confirmed"
   },
   {
-    "id": "Event_CaptainsDay_Week5_FinalHunt",
-    "name": "Captain's Day Week 5: The Final Hunt",
-    "status": "Unvaulted weapons, final Map Fragment",
-    "endTime": "2026-11-29T14:00:00Z",
-    "category": "Captain's Day",
-    "accuracy": "confirmed"
-  },
-  {
     "id": "Event_TreasureHours_Weekly_Saturdays",
     "name": "Weekly Treasure Hours",
     "status": "Every Saturday until December 4",
@@ -94,22 +86,6 @@
     "previousEndTime": "0006-12-05T08:01:15Z",
     "changedAt": "2026-11-12T18:42:36Z",
     "startTime": "2026-11-01T08:00:47Z"
-  },
-  {
-    "id": "Crew_Subscription_Change_TierSystem",
-    "name": "Fortnite Crew Tier Changes",
-    "status": "Four V-Bucks tiers based on subscription length",
-    "endTime": "2026-12-05T00:00:00Z",
-    "category": "Fortnite Crew",
-    "accuracy": "confirmed"
-  },
-  {
-    "id": "Crew_Pack_Final_Dec2026",
-    "name": "Final Crew Pack Outfit",
-    "status": "Last ever Crew Pack skin (December)",
-    "endTime": "2026-12-01T00:00:00Z",
-    "category": "Fortnite Crew",
-    "accuracy": "confirmed"
   },
   {
     "id": "Reward_PirateShopToken_Deadline_Dec2026",
