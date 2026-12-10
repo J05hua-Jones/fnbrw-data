@@ -483,5 +483,327 @@
     "id": "1796289595120",
     "image": "images/final-treasure-hour-e9b01146.jpg",
     "startTime": "2026-12-05T16:00:00Z"
+  },
+  {
+    "id": "Competitive_EU_PostMaloneIconMobileCup_20261210_Session1",
+    "name": "Post Malone Icon Mobile Cup",
+    "status": "Session 1 · 17:00–18:15 UTC (EU)",
+    "endTime": "2026-12-10T18:15:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-10T17:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_FortnitePerformanceEvaluation_20261210_Session2Round1",
+    "name": "Fortnite Performance Evaluation",
+    "status": "Session 2 Round 1 · 17:00–19:00 UTC (EU)",
+    "endTime": "2026-12-10T19:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-10T17:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_PostMaloneIconCupBattleRoyale_20261210_Session1",
+    "name": "Post Malone Icon Cup Battle Royale",
+    "status": "Session 1 · 18:00–20:30 UTC (EU)",
+    "endTime": "2026-12-10T20:30:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-10T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_PostMaloneIconCupZeroBuild_20261210_Session1",
+    "name": "Post Malone Icon Cup Zero Build",
+    "status": "Session 1 · 18:00–20:30 UTC (EU)",
+    "endTime": "2026-12-10T20:30:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-10T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_FortnitePerformanceEvaluation_20261210_Session2Round2",
+    "name": "Fortnite Performance Evaluation",
+    "status": "Session 2 Round 2 · 20:00–22:00 UTC (EU)",
+    "endTime": "2026-12-10T22:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-10T20:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_ChampionCateMeowdyFNCSMobileCup_20261212_Session1",
+    "name": "Champion Cate Meowdy FNCS Mobile Cup",
+    "status": "Session 1 · 17:00–18:15 UTC (EU)",
+    "endTime": "2026-12-12T18:15:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-12T17:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_ChampionCateMeowdyFNCSCupBattleRoyale_20261212_Session1",
+    "name": "Champion Cate Meowdy FNCS Cup Battle Royale",
+    "status": "Session 1 · 18:00–21:00 UTC (EU)",
+    "endTime": "2026-12-12T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-12T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_ChampionCateMeowdyFNCSCupZeroBuild_20261212_Session1",
+    "name": "Champion Cate Meowdy FNCS Cup Zero Build",
+    "status": "Session 1 · 18:00–21:00 UTC (EU)",
+    "endTime": "2026-12-12T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-12T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_DuosZBReloadCashCup_20261213_Session1Round1",
+    "name": "Duos ZB Reload Cash Cup",
+    "status": "Session 1 Round 1 · 14:00–16:30 UTC (EU)",
+    "endTime": "2026-12-13T16:30:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-13T14:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_TriosCashCupBattleRoyale_20261213_Session1Round2",
+    "name": "Trios Cash Cup Battle Royale",
+    "status": "Session 1 Round 2 · 18:00–20:40 UTC (EU)",
+    "endTime": "2026-12-13T20:40:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-13T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_SoloRankedCupZeroBuild_20261214_Session1Round2",
+    "name": "Solo Ranked Cup Zero Build",
+    "status": "Session 1 Round 2 · 18:00–21:00 UTC (EU)",
+    "endTime": "2026-12-14T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-14T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_SoloRankedCupBattleRoyale_20261214_Session1Round2",
+    "name": "Solo Ranked Cup Battle Royale",
+    "status": "Session 1 Round 2 · 18:00–21:00 UTC (EU)",
+    "endTime": "2026-12-14T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-14T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_TriosCashCupBattleRoyale_20261214_Session2Round1",
+    "name": "Trios Cash Cup Battle Royale",
+    "status": "Session 2 Round 1 · 18:00–21:00 UTC (EU)",
+    "endTime": "2026-12-14T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-14T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_DuosReloadRankedCupZeroBuild_20261215_Session1Round2",
+    "name": "Duos Reload Ranked Cup Zero Build",
+    "status": "Session 1 Round 2 · 18:00–21:00 UTC (EU)",
+    "endTime": "2026-12-15T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-15T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_DuosReloadRankedCupBattleRoyale_20261215_Session1Round2",
+    "name": "Duos Reload Ranked Cup Battle Royale",
+    "status": "Session 1 Round 2 · 18:00–21:00 UTC (EU)",
+    "endTime": "2026-12-15T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-15T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_DuosReloadCashCup_20261215_Session1Round2",
+    "name": "Duos Reload Cash Cup",
+    "status": "Session 1 Round 2 · 18:00–20:30 UTC (EU)",
+    "endTime": "2026-12-15T20:30:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-15T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_FortnitePerformanceEvaluation_20261217_Session3Round1",
+    "name": "Fortnite Performance Evaluation",
+    "status": "Session 3 Round 1 · 17:00–19:00 UTC (EU)",
+    "endTime": "2026-12-17T19:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-17T17:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_FortnitePerformanceEvaluation_20261217_Session3Round2",
+    "name": "Fortnite Performance Evaluation",
+    "status": "Session 3 Round 2 · 20:00–22:00 UTC (EU)",
+    "endTime": "2026-12-17T22:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-17T20:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_DuosZBReloadCashCup_20261218_Session1Round2",
+    "name": "Duos ZB Reload Cash Cup",
+    "status": "Session 1 Round 2 · 18:00–20:15 UTC (EU)",
+    "endTime": "2026-12-18T20:15:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-18T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Competitive_EU_TriosCashCupBattleRoyale_20261220_Session2Round2",
+    "name": "Trios Cash Cup Battle Royale",
+    "status": "Session 2 Round 2 · 18:00–20:40 UTC (EU)",
+    "endTime": "2026-12-20T20:40:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-20T18:00:00Z",
+    "location": "EU"
+  },
+  {
+    "id": "Event_TheGameAwards_2026_FortniteAnnouncement",
+    "name": "Fortnite Announcement at The Game Awards",
+    "status": "\"Exciting announcement\" from Fortnite · show starts 7:30pm ET",
+    "endTime": "2026-12-11T00:30:00Z",
+    "category": "Upcoming Events",
+    "accuracy": "confirmed"
+  },
+  {
+    "id": "ItemShop_Release_PostMaloneIconSeries",
+    "name": "Post Malone Icon Series Bundle",
+    "status": "Item Shop Release (customizable skin, emotes, pickaxes)",
+    "endTime": "2026-12-11T00:00:00Z",
+    "category": "Item Shop",
+    "accuracy": "confirmed"
+  },
+  {
+    "id": "Event_FirstPersonFriday_2xXP_20261211",
+    "name": "First Person Friday (2x XP)",
+    "status": "2x XP in First-Person BR · Infinite Weapons in Chests",
+    "startTime": "2026-12-11T14:00:00Z",
+    "endTime": "2026-12-12T14:00:00Z",
+    "category": "Upcoming Events",
+    "accuracy": "confirmed"
+  },
+  {
+    "id": "Sprites_Return_AirSevenAuraZeroPoint_20261212",
+    "name": "Air, Seven, Aura & Zero Point Sprites Return",
+    "status": "Returning Sprites (exact time not announced)",
+    "endTime": "2026-12-12T00:00:00Z",
+    "category": "Fortnite Infinite",
+    "accuracy": "confirmed"
+  },
+  {
+    "id": "LEGO_Odyssey_Doomed_DoomstadtOpens",
+    "name": "LEGO Odyssey: Doomstadt Shield Comes Down",
+    "status": "Storm Doomstadt and fight Doctor Doom",
+    "endTime": "2026-12-18T00:00:00Z",
+    "category": "Other Mode Countdowns",
+    "accuracy": "confirmed"
+  },
+  {
+    "id": "LEGO_Odyssey_Doomed_EventEnd",
+    "name": "LEGO Odyssey: DOOMED Event Ends",
+    "status": "Doctor Doom's forces withdraw",
+    "endTime": "2027-01-08T00:00:00Z",
+    "category": "Other Mode Countdowns",
+    "accuracy": "unconfirmed"
+  },
+  {
+    "id": "SeasonalEvent_Winterfest_End_2026",
+    "name": "Winterfest 2026 Ends",
+    "status": "Seasonal Event End",
+    "endTime": "2027-01-07T08:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "leaked"
+  },
+  {
+    "id": "GameUpdate_Patch_v44_20",
+    "name": "Update v44.20",
+    "status": "Game Update",
+    "endTime": "2027-01-08T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed"
+  },
+  {
+    "id": "GameMode_SeasonEnd_Countdown_InfiniteS1",
+    "name": "Fortnite Infinite Season 1 / Battle Pass Ends",
+    "status": "Battle Pass available through Mar 3",
+    "endTime": "2027-03-04T05:00:00Z",
+    "category": "Chapter 8",
+    "accuracy": "confirmed",
+    "startTime": "2026-12-06T00:56:00Z"
+  },
+  {
+    "id": "GameUpdate_Patch_v45_00",
+    "name": "Update v45.00",
+    "status": "Game Update (likely Infinite Season 2 launch)",
+    "endTime": "2027-03-04T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed"
+  },
+  {
+    "id": "Collab_FamilyGuy_SantaPeter_Tease",
+    "name": "Family Guy Santa Skin (likely Peter Griffin)",
+    "status": "Teased by Fortnite & Family Guy on Instagram",
+    "endTime": null,
+    "category": "Collab",
+    "accuracy": "unconfirmed"
+  },
+  {
+    "id": "ItemShop_Leak_Winterfest_Catrin",
+    "name": "Catrin Winterfest Skin",
+    "status": "Leaked Winterfest skin (no exact date)",
+    "endTime": null,
+    "category": "Item Shop",
+    "accuracy": "leaked"
+  },
+  {
+    "id": "ItemShop_Leak_HelloNeighbor",
+    "name": "Hello Neighbor Skin",
+    "status": "Leaked (no exact date)",
+    "endTime": null,
+    "category": "Item Shop",
+    "accuracy": "leaked"
+  },
+  {
+    "id": "Collab_KungFuPanda_Leak",
+    "name": "Kung Fu Panda Collab",
+    "status": "Encrypted cosmetics found, Shifu teaser (\"very soon\")",
+    "endTime": null,
+    "category": "Collab",
+    "accuracy": "leaked"
+  },
+  {
+    "id": "Feature_FrontendUIOverhaul_Leak",
+    "name": "Frontend UI Overhaul",
+    "status": "Full lobby/menu UI overhaul \"coming soon\"",
+    "endTime": null,
+    "category": "Game Updates",
+    "accuracy": "leaked"
   }
 ]
