@@ -101,5 +101,18 @@
     "autoCloseSeconds": 0,
     "postedAt": "2026-12-14T20:35:48.511Z",
     "rememberDismissal": true
+  },
+  {
+    "id": "outage-202612142041",
+    "enabled": true,
+    "type": "outage",
+    "title": "Update",
+    "message": "Estimated Resolution: 9:15pm UTC+1",
+    "icon": "fa-circle-info",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "postedAt": "2026-12-14T20:41:51.034Z",
+    "rememberDismissal": true
   }
 ]
