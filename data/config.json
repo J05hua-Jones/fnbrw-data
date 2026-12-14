@@ -79,6 +79,7 @@
   "outage": {
     "enabled": true,
     "title": "Site Offline",
-    "message": "Due to a security issue. FNBRW is currently offline.\n\nWe're working to address the problem as soon as we can"
+    "message": "Due to a security issue. FNBRW is currently offline.\n\nWe're working to address the problem as soon as we can",
+    "expectedBack": "2026-12-14T20:45:00Z"
   }
 }
