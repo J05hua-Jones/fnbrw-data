@@ -175,5 +175,17 @@
     "autoCloseSeconds": 0,
     "postedAt": "2026-12-14T22:19:13.706Z",
     "rememberDismissal": true
+  },
+  {
+    "id": "outage-202612142242",
+    "enabled": true,
+    "type": "outage",
+    "title": "Resolved",
+    "message": "We've resolved this incident",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "postedAt": "2026-12-14T22:42:06.335Z",
+    "rememberDismissal": true
   }
 ]
