@@ -63,5 +63,18 @@
     "autoClose": false,
     "autoCloseSeconds": 0,
     "rememberDismissal": true
+  },
+  {
+    "id": "outage-202612142028",
+    "enabled": true,
+    "type": "outage",
+    "title": "Update",
+    "message": "We've identified a potential secondary issue. We're continuing to address the original issue while we also investigate a secondary one.\n\nWe're sorry",
+    "icon": "fa-circle-info",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "postedAt": "2026-12-14T20:28:22.347Z",
+    "rememberDismissal": true
   }
 ]
