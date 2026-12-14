@@ -88,5 +88,18 @@
     "autoCloseSeconds": 0,
     "postedAt": "2026-12-14T20:32:05.127Z",
     "rememberDismissal": true
+  },
+  {
+    "id": "outage-202612142035",
+    "enabled": true,
+    "type": "outage",
+    "title": "Identified",
+    "message": "We've identified both issues and are currently working on a resolution. We currently expect services to be restored at 8:45pm UTC+1",
+    "icon": "fa-bolt",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "postedAt": "2026-12-14T20:35:48.511Z",
+    "rememberDismissal": true
   }
 ]
