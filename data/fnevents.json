@@ -3,12 +3,10 @@
     "id": "GameMode_NewSeason_Countdown_C8S1",
     "name": "Chapter 8 Release",
     "status": "Chapter 8 Season 1",
-    "endTime": null,
+    "endTime": "2026-12-14T22:29:38Z",
     "category": "Chapter 8",
     "accuracy": "unconfirmed",
-    "delayed": true,
-    "delayReason": "N/A_DATA_SET_INVALID",
-    "image": "images/chapter-8-release-b6889d35.jpg"
+    "endedEarly": true
   },
   {
     "id": "GameMode_NewSeason_Countdown_C8S2",
@@ -56,11 +54,11 @@
     "id": "Event_TreasureHours_Weekly_Saturdays",
     "name": "Weekly Treasure Hours",
     "status": "Every Saturday until December 4",
-    "endTime": null,
+    "endTime": "2026-12-14T22:29:53Z",
     "category": "Treasure Hunters",
     "accuracy": "confirmed",
     "image": "images/weekly-treasure-hours-69aeef9f.jpg",
-    "delayed": true
+    "endedEarly": true
   },
   {
     "id": "Loot_Weapon_Unvault_LeverActionShotgun",
