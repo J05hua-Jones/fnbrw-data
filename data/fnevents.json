@@ -5,7 +5,9 @@
     "status": "Chapter 8 Season 1",
     "endTime": null,
     "category": "Chapter 8",
-    "accuracy": "unconfirmed"
+    "accuracy": "unconfirmed",
+    "delayed": true,
+    "delayReason": "N/A_DATA_SET_INVALID"
   },
   {
     "id": "GameMode_NewSeason_Countdown_C8S2",
