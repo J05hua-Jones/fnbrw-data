@@ -151,5 +151,17 @@
     "autoCloseSeconds": 0,
     "postedAt": "2026-12-14T21:49:09.158Z",
     "rememberDismissal": true
+  },
+  {
+    "id": "outage-202612142208",
+    "enabled": true,
+    "type": "outage",
+    "title": "Monitoring",
+    "message": "We've completed urgent work to finish various issues across FNBRW. Including some issues that were not major but still needed fixing.\n\nWe're doing some final checks then FNBRW will be available once again.\n\nThankyou for your patience!",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "postedAt": "2026-12-14T22:08:13.328Z",
+    "rememberDismissal": true
   }
 ]
