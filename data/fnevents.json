@@ -56,7 +56,8 @@
     "endTime": null,
     "category": "Treasure Hunters",
     "accuracy": "confirmed",
-    "image": "images/weekly-treasure-hours-69aeef9f.jpg"
+    "image": "images/weekly-treasure-hours-69aeef9f.jpg",
+    "delayed": true
   },
   {
     "id": "Loot_Weapon_Unvault_LeverActionShotgun",
