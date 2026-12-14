@@ -62,24 +62,24 @@
   },
   "background": {
     "normal": {
-      "top": "#c2553a",
-      "middle": "#5a1f3d",
-      "bottom": "#1e0b1f",
-      "glow": "#f08a4b",
-      "angle": 165
+      "top": "#8a1f2d",
+      "middle": "#3a0d16",
+      "bottom": "#16050a",
+      "glow": "#c23a4a",
+      "angle": 160
     },
     "dark": {
-      "top": "#783524",
-      "middle": "#361325",
-      "bottom": "#0f0610",
-      "glow": "#95562f",
-      "angle": 165
+      "top": "#56131c",
+      "middle": "#23080d",
+      "bottom": "#0b0305",
+      "glow": "#78242e",
+      "angle": 160
     }
   },
   "outage": {
     "enabled": true,
     "title": "Site Offline",
     "message": "Due to a security issue. FNBRW is currently offline.\n\nWe're working to address the problem as soon as we can",
-    "expectedBack": "2026-12-14T20:45:00Z"
+    "expectedBack": "2026-12-14T21:15:00Z"
   }
 }
