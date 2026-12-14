@@ -20,7 +20,7 @@
     "highContrast": true,
     "compactMode": true,
     "obsMode": true,
-    "tweetButtons": false,
+    "tweetButtons": true,
     "shareLinks": true,
     "infoButtons": true,
     "pinning": true,
