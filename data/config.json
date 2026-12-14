@@ -80,6 +80,6 @@
     "enabled": true,
     "title": "Site Offline",
     "message": "Due to a security issue. FNBRW is currently offline.\n\nWe're working to address the problem as soon as we can",
-    "expectedBack": "2026-12-14T21:15:00Z"
+    "expectedBack": "2026-12-14T21:25:00Z"
   }
 }
