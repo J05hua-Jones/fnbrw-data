@@ -163,5 +163,17 @@
     "autoCloseSeconds": 0,
     "postedAt": "2026-12-14T22:08:13.328Z",
     "rememberDismissal": true
+  },
+  {
+    "id": "outage-202612142219",
+    "enabled": true,
+    "type": "outage",
+    "title": "Update",
+    "message": "We've identified an additional issue which is preventing us from bringing FNBRW back online, we're working on a fix and will provide. an update as soon as we have one.",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "postedAt": "2026-12-14T22:19:13.706Z",
+    "rememberDismissal": true
   }
 ]
