@@ -139,5 +139,17 @@
     "autoClose": false,
     "autoCloseSeconds": 0,
     "rememberDismissal": true
+  },
+  {
+    "id": "outage-202612142115",
+    "enabled": true,
+    "type": "outage",
+    "title": "Update",
+    "message": "Estimated Resolution time: 10pm UTC+1",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "postedAt": "2026-12-14T21:15:15.180Z",
+    "rememberDismissal": true
   }
 ]
