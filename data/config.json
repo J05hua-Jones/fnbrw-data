@@ -81,5 +81,15 @@
     "title": "Site Offline",
     "message": "Due to an issue, FNBRW is currently offline.\n\nWe're working to address the problem as soon as we can",
     "expectedBack": "2026-12-14T22:30:00Z"
+  },
+  "theme": {
+    "id": "winterfest",
+    "startsAt": "2026-12-17T23:00:00Z",
+    "banner": false
+  },
+  "season": {
+    "name": "Chapter 7 Season 1",
+    "startsAt": "2026-12-06T08:00:00Z",
+    "endsAt": "2027-04-04T07:00:00Z"
   }
 }
