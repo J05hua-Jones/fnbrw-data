@@ -114,5 +114,30 @@
     "autoCloseSeconds": 0,
     "postedAt": "2026-12-14T20:41:51.034Z",
     "rememberDismissal": true
+  },
+  {
+    "id": "outage-202612142051",
+    "enabled": true,
+    "type": "outage",
+    "title": "Update on what's happened.",
+    "message": "Today, at 8:15pm, We began to notice unauthorised login's to our admin portal. Once we noticed this and confirmed that these were not from us. We Immediately took our site offline until we could fix the issue.\n\nWe've identified the issue, and we are currently working on a fix. We orriginally expected to restore service at <b>8:45pm UTC+1</b> however, due to delays we now expect to restore services at <b>9:25pm UTC+1</b>\n\nThankyou for your patience",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "postedAt": "2026-12-14T20:51:23.605Z",
+    "rememberDismissal": true,
+    "icon": "fa-circle-check"
+  },
+  {
+    "id": "announcement-11",
+    "enabled": true,
+    "type": "info",
+    "title": "Update",
+    "message": "Expected resolution time: 9:25pm UTC+1",
+    "icon": "fa-circle-info",
+    "dismissable": true,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "rememberDismissal": true
   }
 ]
