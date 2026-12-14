@@ -45,10 +45,11 @@
     "delayedStatus": true,
     "maintenanceNotice": true,
     "printSchedule": true,
-    "translations": true
+    "translations": true,
+    "autoTranslate": true
   },
   "maintenance": {
-    "enabled": true,
+    "enabled": false,
     "title": "Site Unavailable",
     "message": "We're sorry about the current unexpected downtime.",
     "expectedBack": "",
@@ -74,5 +75,10 @@
       "glow": "#95562f",
       "angle": 165
     }
+  },
+  "outage": {
+    "enabled": true,
+    "title": "Site Offline",
+    "message": "Due to a security issue. FNBRW is currently offline.\n\nWe're working to address the problem as soon as we can"
   }
 }
