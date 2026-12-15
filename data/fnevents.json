@@ -104,7 +104,7 @@
     "status": "Seasonal Event Start",
     "endTime": "2026-12-17T08:00:00Z",
     "category": "Seasonal Event",
-    "accuracy": "unconfirmed",
+    "accuracy": "confirmed",
     "previousEndTime": "2026-12-17T00:00:00Z",
     "changedAt": "2026-11-12T18:35:39Z"
   },
