@@ -783,5 +783,40 @@
     "endTime": null,
     "category": "Game Updates",
     "accuracy": "leaked"
+  },
+  {
+    "name": "V44.20",
+    "category": "Game Updates",
+    "endTime": "2027-01-07T08:00:00Z",
+    "accuracy": "confirmed",
+    "id": "1797352377423"
+  },
+  {
+    "name": "V44.30",
+    "category": "Game Updates",
+    "endTime": "2027-01-21T08:00:00Z",
+    "accuracy": "confirmed",
+    "id": "1797352509052"
+  },
+  {
+    "name": "V44.40",
+    "category": "Game Updates",
+    "endTime": "2027-02-04T08:00:00Z",
+    "accuracy": "confirmed",
+    "id": "1797352562202"
+  },
+  {
+    "name": "V44.50",
+    "category": "Game Updates",
+    "endTime": "2027-02-18T08:00:00Z",
+    "accuracy": "confirmed",
+    "id": "1797352634020"
+  },
+  {
+    "name": "V45.00",
+    "category": "Game Updates",
+    "endTime": "2027-03-03T08:00:00Z",
+    "accuracy": "confirmed",
+    "id": "1797352674385"
   }
 ]
