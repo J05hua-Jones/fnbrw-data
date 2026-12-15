@@ -1,35 +1,16 @@
 {
-  "version": "3.0.2",
+  "version": "3..1",
   "enabled": true,
-  "title": "Update V3.0.2 Patchnotes",
+  "title": "Update V3.1 Patchnotes",
   "dismissable": true,
   "newFeatures": [
-    "Fully Redesigned UI",
-    "Added Accuracy Labels to countdowns, tap one to see what it means",
-    "Added the ability to pin events",
-    "Added Next Up Section",
-    "Reworked \"More Info\" sections to add more info",
-    "Click any countdown to open its More Info",
-    "Time changes now show what it was, what it is now and the difference",
-    "Added Ability to share individual events",
-    "Added automatic countdown updating and background refreshing",
-    "Announcements now appear and disappear live",
-    "Ended events show how long ago they ended and fade out",
-    "Events with no date show \"No date known yet\"",
-    "Added Compact Mode",
-    "Smarter section layout that fills empty gaps",
-    "Redesigned Search",
-    "Redesigned OBS Mode and added previewer",
-    "Redesigned Widgets to work on other websites",
-    "Redesigned how alerts are displayed",
-    "Redesigned High Contrast Mode"
+    "UI Tweaks",
+    "Added Item Shop and Season Countdown to top of page.",
+    "Added Multi Language Support."
   ],
   "bugFixes": [
-    "Addressed Lag Issues on lower end devices",
-    "Allowed Site to load faster on mobile by reducing data refreshes to one a minute instead of 30 seconds"
+    "Fixed An Issue on Mobile that prevented countdowns with images from loading,",
+    "Re-added Tweet Ability."
   ],
-  "removals": [
-    "Removed Ability to tweet from website",
-    "Disabled \"Tab Countdowns\" due to an issue"
-  ]
+  "removals": []
 }
