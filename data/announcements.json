@@ -1,7 +1,7 @@
 [
   {
     "id": "announcement-4",
-    "enabled": true,
+    "enabled": false,
     "type": "warning",
     "title": "Upcoming Maintenance",
     "message": "We're conducting some maintenance today at 19:45 UK Time\n\nWe Expect Maintenance to be completed by 20:15pm UK Time",
@@ -66,7 +66,7 @@
   },
   {
     "id": "outage-202612142028",
-    "enabled": true,
+    "enabled": false,
     "type": "outage",
     "title": "Update",
     "message": "We've identified a potential secondary issue. We're continuing to address the original issue while we also investigate a secondary one.\n\nWe're sorry",
@@ -79,7 +79,7 @@
   },
   {
     "id": "outage-202612142032",
-    "enabled": true,
+    "enabled": false,
     "type": "outage",
     "title": "Update",
     "message": "Expected resolution time: 8:45pm UTC+1",
@@ -91,7 +91,7 @@
   },
   {
     "id": "outage-202612142035",
-    "enabled": true,
+    "enabled": false,
     "type": "outage",
     "title": "Identified",
     "message": "We've identified both issues and are currently working on a resolution. We currently expect services to be restored at 8:45pm UTC+1",
@@ -104,7 +104,7 @@
   },
   {
     "id": "outage-202612142041",
-    "enabled": true,
+    "enabled": false,
     "type": "outage",
     "title": "Update",
     "message": "Estimated Resolution: 9:15pm UTC+1",
@@ -117,7 +117,7 @@
   },
   {
     "id": "outage-202612142051",
-    "enabled": true,
+    "enabled": false,
     "type": "outage",
     "title": "Update on what's happened.",
     "message": "Today, at 8:15pm, We began to notice unauthorised login's to our admin portal. Once we noticed this and confirmed that these were not from us. We Immediately took our site offline until we could fix the issue.\n\nWe've identified the issue, and we are currently working on a fix. We orriginally expected to restore service at <b>8:45pm UTC+1</b> however, due to delays we now expect to restore services at <b>9:25pm UTC+1</b>\n\nThankyou for your patience",
@@ -130,7 +130,7 @@
   },
   {
     "id": "outage-202612142115",
-    "enabled": true,
+    "enabled": false,
     "type": "outage",
     "title": "Update",
     "message": "Estimated Resolution time: 10pm UTC+1",
@@ -142,7 +142,7 @@
   },
   {
     "id": "outage-202612142149",
-    "enabled": true,
+    "enabled": false,
     "type": "outage",
     "title": "Update",
     "message": "Estimated Resolution time: 10:30pm UTC+1",
@@ -154,7 +154,7 @@
   },
   {
     "id": "outage-202612142208",
-    "enabled": true,
+    "enabled": false,
     "type": "outage",
     "title": "Monitoring",
     "message": "We've completed urgent work to finish various issues across FNBRW. Including some issues that were not major but still needed fixing.\n\nWe're doing some final checks then FNBRW will be available once again.\n\nThankyou for your patience!",
@@ -166,7 +166,7 @@
   },
   {
     "id": "outage-202612142219",
-    "enabled": true,
+    "enabled": false,
     "type": "outage",
     "title": "Update",
     "message": "We've identified an additional issue which is preventing us from bringing FNBRW back online, we're working on a fix and will provide. an update as soon as we have one.",
@@ -178,7 +178,7 @@
   },
   {
     "id": "outage-202612142242",
-    "enabled": true,
+    "enabled": false,
     "type": "outage",
     "title": "Resolved",
     "message": "We've resolved this incident",
@@ -186,6 +186,19 @@
     "autoClose": false,
     "autoCloseSeconds": 0,
     "postedAt": "2026-12-14T22:42:06.335Z",
+    "rememberDismissal": true
+  },
+  {
+    "id": "announcement-16",
+    "enabled": true,
+    "type": "outage",
+    "title": "We are looking into it",
+    "message": "Fnbrw is currently unavailable, we’re working on a fix.",
+    "icon": "fa-circle-exclamation",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "postedAt": "2026-12-20T20:36:08.858Z",
     "rememberDismissal": true
   }
 ]
