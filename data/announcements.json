@@ -212,5 +212,17 @@
     "autoCloseSeconds": 0,
     "postedAt": "2026-12-20T20:45:07.754Z",
     "rememberDismissal": true
+  },
+  {
+    "id": "outage-202612202241",
+    "enabled": true,
+    "type": "outage",
+    "title": "Estimated Return Time:",
+    "message": "ETA: 01:00 UTC+1",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "postedAt": "2026-12-20T22:41:43.209Z",
+    "rememberDismissal": true
   }
 ]
