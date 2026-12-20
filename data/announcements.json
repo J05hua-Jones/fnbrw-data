@@ -200,5 +200,17 @@
     "autoCloseSeconds": 0,
     "postedAt": "2026-12-20T20:36:08.858Z",
     "rememberDismissal": true
+  },
+  {
+    "id": "outage-202612202045",
+    "enabled": true,
+    "type": "outage",
+    "title": "End date",
+    "message": "Please Note: the end date is not the true end-date.",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "postedAt": "2026-12-20T20:45:07.754Z",
+    "rememberDismissal": true
   }
 ]
