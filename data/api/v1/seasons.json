@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T13:34:35.006Z",
+  "generatedAt": "2026-12-21T13:35:22.417Z",
   "site": "https://tracking.fnbrw.com/",
   "seasons": [
     {
-      "name": "Chapter 8 Season 1",
-      "slug": "chapter-8-season-1",
+      "name": "Chapter 8 Season 1 (Infinite)",
+      "slug": "chapter-8-season-1-infinite",
       "startsAt": "2026-12-06T08:00:00Z",
       "endsAt": "2027-04-04T07:00:00Z",
       "current": true,

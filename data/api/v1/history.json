@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T13:34:35.006Z",
+  "generatedAt": "2026-12-21T13:35:22.417Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -17,7 +17,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosCashCupBattleRoyale_20261220_Session2Round2",
       "outcome": {
         "key": "correct",
@@ -41,7 +41,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20261218_Session1Round2",
       "outcome": {
         "key": "correct",
@@ -65,7 +65,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=LEGO_Odyssey_Doomed_DoomstadtOpens",
       "outcome": {
         "key": "correct",
@@ -89,7 +89,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261217_Session3Round2",
       "outcome": {
         "key": "correct",
@@ -113,7 +113,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261217_Session3Round1",
       "outcome": {
         "key": "correct",
@@ -137,7 +137,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=GameUpdate_Patch_v44_10",
       "outcome": {
         "key": "correct",
@@ -161,7 +161,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=SeasonalEvent_Winterfest_Start_2026",
       "outcome": {
         "key": "moved",
@@ -185,7 +185,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20261215_Session1Round2",
       "outcome": {
         "key": "correct",
@@ -209,7 +209,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20261215_Session1Round2",
       "outcome": {
         "key": "correct",
@@ -233,7 +233,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadCashCup_20261215_Session1Round2",
       "outcome": {
         "key": "correct",
@@ -257,7 +257,7 @@
       "priority": false,
       "series": null,
       "image": "https://raw.githubusercontent.com/J05hua-Jones/fnbrw-data/main/data/images/pirate-shop-token-activation-deadline-ebf50f99.jpg",
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Reward_PirateShopToken_Deadline_Dec2026",
       "outcome": {
         "key": "correct",
@@ -281,7 +281,7 @@
       "priority": false,
       "series": null,
       "image": "https://raw.githubusercontent.com/J05hua-Jones/fnbrw-data/main/data/images/weekly-treasure-hours-69aeef9f.jpg",
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Event_TreasureHours_Weekly_Saturdays",
       "outcome": {
         "key": "early",
@@ -305,7 +305,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=GameMode_NewSeason_Countdown_C8S1",
       "outcome": {
         "key": "early",
@@ -329,7 +329,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20261214_Session1Round2",
       "outcome": {
         "key": "correct",
@@ -353,7 +353,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20261214_Session1Round2",
       "outcome": {
         "key": "correct",
@@ -377,7 +377,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosCashCupBattleRoyale_20261214_Session2Round1",
       "outcome": {
         "key": "correct",
@@ -401,7 +401,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosCashCupBattleRoyale_20261213_Session1Round2",
       "outcome": {
         "key": "correct",
@@ -425,7 +425,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20261213_Session1Round1",
       "outcome": {
         "key": "correct",
@@ -449,7 +449,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ChampionCateMeowdyFNCSCupBattleRoyale_20261212_Session1",
       "outcome": {
         "key": "correct",
@@ -473,7 +473,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ChampionCateMeowdyFNCSCupZeroBuild_20261212_Session1",
       "outcome": {
         "key": "correct",
@@ -497,7 +497,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ChampionCateMeowdyFNCSMobileCup_20261212_Session1",
       "outcome": {
         "key": "correct",
@@ -521,7 +521,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Event_FirstPersonFriday_2xXP_20261211",
       "outcome": {
         "key": "correct",
@@ -545,7 +545,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Sprites_Return_AirSevenAuraZeroPoint_20261212",
       "outcome": {
         "key": "correct",
@@ -569,7 +569,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Event_TheGameAwards_2026_FortniteAnnouncement",
       "outcome": {
         "key": "correct",
@@ -593,7 +593,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Release_PostMaloneIconSeries",
       "outcome": {
         "key": "correct",
@@ -617,7 +617,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261210_Session2Round2",
       "outcome": {
         "key": "correct",
@@ -641,7 +641,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_PostMaloneIconCupBattleRoyale_20261210_Session1",
       "outcome": {
         "key": "correct",
@@ -665,7 +665,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_PostMaloneIconCupZeroBuild_20261210_Session1",
       "outcome": {
         "key": "correct",
@@ -689,7 +689,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261210_Session2Round1",
       "outcome": {
         "key": "correct",
@@ -713,7 +713,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 8 Season 1",
+      "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_PostMaloneIconMobileCup_20261210_Session1",
       "outcome": {
         "key": "correct",
