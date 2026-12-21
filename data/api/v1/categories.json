@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T13:12:30.848Z",
+  "generatedAt": "2026-12-21T14:26:43.469Z",
   "site": "https://tracking.fnbrw.com/",
   "categories": [
     {
@@ -60,8 +60,8 @@
     {
       "name": "Competitive",
       "slug": "competitive",
-      "events": 24,
-      "counting": 0
+      "events": 154,
+      "counting": 130
     },
     {
       "name": "Game Updates",
