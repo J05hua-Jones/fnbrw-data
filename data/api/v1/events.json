@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T13:12:30.848Z",
+  "generatedAt": "2026-12-21T13:28:39.058Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -17,7 +17,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=GameMode_NewSeason_Countdown_C8S1"
     },
     {
@@ -34,7 +34,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=GameMode_NewSeason_Countdown_C8S2"
     },
     {
@@ -119,7 +119,7 @@
       "priority": false,
       "series": null,
       "image": "https://raw.githubusercontent.com/J05hua-Jones/fnbrw-data/main/data/images/weekly-treasure-hours-69aeef9f.jpg",
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Event_TreasureHours_Weekly_Saturdays"
     },
     {
@@ -187,7 +187,7 @@
       "priority": false,
       "series": null,
       "image": "https://raw.githubusercontent.com/J05hua-Jones/fnbrw-data/main/data/images/pirate-shop-token-activation-deadline-ebf50f99.jpg",
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Reward_PirateShopToken_Deadline_Dec2026"
     },
     {
@@ -204,7 +204,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=SeasonalEvent_Winterfest_Start_2026"
     },
     {
@@ -340,7 +340,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=GameMode_NewSeason_Countdown_FEST_S16"
     },
     {
@@ -425,7 +425,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=GameUpdate_Patch_v44_10"
     },
     {
@@ -493,7 +493,7 @@
       "priority": false,
       "series": null,
       "image": "https://raw.githubusercontent.com/J05hua-Jones/fnbrw-data/main/data/images/pirate-shop-token-second-activation-wind-e631e65d.jpg",
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Reward_PirateShopToken_Window2_2027"
     },
     {
@@ -918,7 +918,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_PostMaloneIconMobileCup_20261210_Session1"
     },
     {
@@ -935,7 +935,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261210_Session2Round1"
     },
     {
@@ -952,7 +952,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_PostMaloneIconCupBattleRoyale_20261210_Session1"
     },
     {
@@ -969,7 +969,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_PostMaloneIconCupZeroBuild_20261210_Session1"
     },
     {
@@ -986,7 +986,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261210_Session2Round2"
     },
     {
@@ -1003,7 +1003,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ChampionCateMeowdyFNCSMobileCup_20261212_Session1"
     },
     {
@@ -1020,7 +1020,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ChampionCateMeowdyFNCSCupBattleRoyale_20261212_Session1"
     },
     {
@@ -1037,7 +1037,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ChampionCateMeowdyFNCSCupZeroBuild_20261212_Session1"
     },
     {
@@ -1054,7 +1054,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20261213_Session1Round1"
     },
     {
@@ -1071,7 +1071,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosCashCupBattleRoyale_20261213_Session1Round2"
     },
     {
@@ -1088,7 +1088,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20261214_Session1Round2"
     },
     {
@@ -1105,7 +1105,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20261214_Session1Round2"
     },
     {
@@ -1122,7 +1122,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosCashCupBattleRoyale_20261214_Session2Round1"
     },
     {
@@ -1139,7 +1139,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20261215_Session1Round2"
     },
     {
@@ -1156,7 +1156,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20261215_Session1Round2"
     },
     {
@@ -1173,7 +1173,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadCashCup_20261215_Session1Round2"
     },
     {
@@ -1190,7 +1190,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261217_Session3Round1"
     },
     {
@@ -1207,7 +1207,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261217_Session3Round2"
     },
     {
@@ -1224,7 +1224,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20261218_Session1Round2"
     },
     {
@@ -1241,7 +1241,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosCashCupBattleRoyale_20261220_Session2Round2"
     },
     {
@@ -1258,7 +1258,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Event_TheGameAwards_2026_FortniteAnnouncement"
     },
     {
@@ -1275,7 +1275,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Release_PostMaloneIconSeries"
     },
     {
@@ -1292,7 +1292,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Event_FirstPersonFriday_2xXP_20261211"
     },
     {
@@ -1309,7 +1309,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=Sprites_Return_AirSevenAuraZeroPoint_20261212"
     },
     {
@@ -1326,7 +1326,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=LEGO_Odyssey_Doomed_DoomstadtOpens"
     },
     {
@@ -1343,7 +1343,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=LEGO_Odyssey_Doomed_EventEnd"
     },
     {
@@ -1360,7 +1360,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=SeasonalEvent_Winterfest_End_2026"
     },
     {
@@ -1377,7 +1377,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=GameUpdate_Patch_v44_20"
     },
     {
@@ -1394,7 +1394,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=GameMode_SeasonEnd_Countdown_InfiniteS1"
     },
     {
@@ -1411,7 +1411,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=GameUpdate_Patch_v45_00"
     },
     {
@@ -1513,7 +1513,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=1797352377423"
     },
     {
@@ -1530,7 +1530,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=1797352509052"
     },
     {
@@ -1547,7 +1547,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=1797352562202"
     },
     {
@@ -1564,7 +1564,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=1797352634020"
     },
     {
@@ -1581,7 +1581,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 7 Season 1",
+      "season": "Chapter 8 Season 1",
       "link": "https://tracking.fnbrw.com/?event=1797352674385"
     }
   ]
