@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T13:28:39.058Z",
+  "generatedAt": "2026-12-21T13:34:35.006Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -272,7 +272,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20261130_Session1Round5"
     },
     {
@@ -289,7 +289,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20261130_Session1Round5"
     },
     {
@@ -306,7 +306,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20261201_Session1Round5"
     },
     {
@@ -323,7 +323,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20261201_Session1Round5"
     },
     {
@@ -357,7 +357,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=1794509661882"
     },
     {
@@ -374,7 +374,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=1794509706284"
     },
     {
@@ -459,7 +459,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Leaving_StrawHatsBundle"
     },
     {
@@ -476,7 +476,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Vehicle_Release_MercedesG63"
     },
     {

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T13:28:39.058Z",
+  "generatedAt": "2026-12-21T13:34:35.006Z",
   "site": "https://tracking.fnbrw.com/",
   "seasons": [
     {
@@ -29,6 +29,68 @@
           "Item Shop": 1
         },
         "heldPercent": 96
+      }
+    },
+    {
+      "name": "Treasure Hunters (C7M1)",
+      "slug": "treasure-hunters-c7m1",
+      "startsAt": "2026-11-01T08:00:00Z",
+      "endsAt": "2026-12-05T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 54,
+        "correct": 16,
+        "moved": 38,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Item Shop": 8,
+          "Fortnite Crew": 2,
+          "Competitive": 32,
+          "Captain's Day": 3,
+          "Treasure Hunters": 7,
+          "Other Mode Countdowns": 1,
+          "Chapter 7": 1
+        },
+        "heldPercent": 30
+      }
+    },
+    {
+      "name": "Chapter 7 Season 4 (Override)",
+      "slug": "chapter-7-season-4-override",
+      "startsAt": "2026-08-20T08:00:00Z",
+      "endsAt": "2026-10-31T20:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 0,
+        "correct": 0,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {},
+        "heldPercent": null
+      }
+    },
+    {
+      "name": "Chapter 7 Season 3 (Runners)",
+      "slug": "chapter-7-season-3-runners",
+      "startsAt": "2026-06-06T08:00:00Z",
+      "endsAt": "2026-08-19T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 0,
+        "correct": 0,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {},
+        "heldPercent": null
       }
     }
   ]

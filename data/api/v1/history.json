@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T13:28:39.058Z",
+  "generatedAt": "2026-12-21T13:34:35.006Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -1001,7 +1001,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Leaving_StrawHatsBundle",
       "outcome": {
         "key": "correct",
@@ -1025,7 +1025,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Vehicle_Release_MercedesG63",
       "outcome": {
         "key": "correct",
@@ -1049,7 +1049,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Crew_Subscription_Change_TierSystem",
       "outcome": {
         "key": "correct",
@@ -1074,7 +1074,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20261201_Session1Round5",
       "outcome": {
         "key": "moved",
@@ -1098,7 +1098,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20261201_Session1Round5",
       "outcome": {
         "key": "moved",
@@ -1122,7 +1122,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Crew_Pack_Final_Dec2026",
       "outcome": {
         "key": "correct",
@@ -1147,7 +1147,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20261130_Session1Round5",
       "outcome": {
         "key": "moved",
@@ -1171,7 +1171,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20261130_Session1Round5",
       "outcome": {
         "key": "moved",
@@ -1195,7 +1195,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Event_CaptainsDay_Week5_FinalHunt",
       "outcome": {
         "key": "correct",
@@ -1220,7 +1220,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=1794509706284",
       "outcome": {
         "key": "moved",
@@ -1244,7 +1244,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=1794509661882",
       "outcome": {
         "key": "moved",
@@ -1268,7 +1268,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261126_Session4Round2",
       "outcome": {
         "key": "moved",
@@ -1293,7 +1293,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261126_Session4Round1",
       "outcome": {
         "key": "moved",
@@ -1318,7 +1318,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20261124_Session1Round4",
       "outcome": {
         "key": "moved",
@@ -1343,7 +1343,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20261124_Session1Round4",
       "outcome": {
         "key": "moved",
@@ -1368,7 +1368,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasCashCup_20261124_Session1Round2",
       "outcome": {
         "key": "moved",
@@ -1393,7 +1393,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SquadsVictoryCupBattleRoyale_20261123_Session1Round4",
       "outcome": {
         "key": "moved",
@@ -1418,7 +1418,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20261123_Session1Round4",
       "outcome": {
         "key": "moved",
@@ -1443,7 +1443,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20261123_Session1Round4",
       "outcome": {
         "key": "moved",
@@ -1468,7 +1468,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SquadsVictoryCupBattleRoyale_20261123_Session1Round3",
       "outcome": {
         "key": "moved",
@@ -1493,7 +1493,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FncsSolosReloadFinals_20261122_Finals",
       "outcome": {
         "key": "moved",
@@ -1518,7 +1518,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosCashCupBattleRoyale_20261122_Session1Round3",
       "outcome": {
         "key": "moved",
@@ -1543,7 +1543,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Event_CaptainsDay_Week4_Oscar",
       "outcome": {
         "key": "correct",
@@ -1568,7 +1568,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=1794509626450",
       "outcome": {
         "key": "moved",
@@ -1593,7 +1593,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=1794509568514",
       "outcome": {
         "key": "moved",
@@ -1618,7 +1618,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Quest_CaptainX_Unlock_Outfit",
       "outcome": {
         "key": "correct",
@@ -1643,7 +1643,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadZbDuosCashCupZeroBuild_20261120_Session1Round4",
       "outcome": {
         "key": "moved",
@@ -1668,7 +1668,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261119_Session3Round2",
       "outcome": {
         "key": "moved",
@@ -1693,7 +1693,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261119_Session3Round1",
       "outcome": {
         "key": "moved",
@@ -1718,7 +1718,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20261117_Session1Round3",
       "outcome": {
         "key": "moved",
@@ -1743,7 +1743,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20261117_Session1Round3",
       "outcome": {
         "key": "moved",
@@ -1768,7 +1768,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FncsSolosReloadLastChanceQualifier_20261117_Session1Round2",
       "outcome": {
         "key": "moved",
@@ -1793,7 +1793,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20261116_Session1Round3",
       "outcome": {
         "key": "moved",
@@ -1818,7 +1818,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20261116_Session1Round3",
       "outcome": {
         "key": "moved",
@@ -1843,7 +1843,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FncsSolosReloadLastChanceQualifier_20261116_Session1Round1",
       "outcome": {
         "key": "moved",
@@ -1868,7 +1868,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Return_Bundle_GoldenTacticalPack",
       "outcome": {
         "key": "correct",
@@ -1893,7 +1893,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Bundle_Release_FrozenLegendsPack",
       "outcome": {
         "key": "correct",
@@ -1918,7 +1918,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FncsSolosReloadHeats_2026-11-15_Session1Round2",
       "outcome": {
         "key": "moved",
@@ -1943,7 +1943,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadZbDuosCashCupZeroBuild_20261115_Session1Round3",
       "outcome": {
         "key": "moved",
@@ -1968,7 +1968,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Event_CaptainsDay_Week3_MikuTeto",
       "outcome": {
         "key": "correct",
@@ -1993,7 +1993,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=1794509500685",
       "outcome": {
         "key": "moved",
@@ -2018,7 +2018,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Treasure_S1_W2",
       "outcome": {
         "key": "moved",
@@ -2043,7 +2043,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FncsSolosReloadHeats_20261114_Session1Round1",
       "outcome": {
         "key": "moved",
@@ -2068,7 +2068,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosCashCupBattleRoyale_20261114_Session1Round2",
       "outcome": {
         "key": "moved",
@@ -2093,7 +2093,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Collab_Vocaloid_ItemShop_CapnMiku",
       "outcome": {
         "key": "correct",
@@ -2118,7 +2118,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Collab_Vocaloid_ItemShop_KasaneTeto",
       "outcome": {
         "key": "correct",
@@ -2143,7 +2143,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_OnePiece_Cup_Buggy",
       "outcome": {
         "key": "moved",
@@ -2168,7 +2168,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadZbDuosCashCupZeroBuild_20261113_Session1Round2",
       "outcome": {
         "key": "moved",
@@ -2193,7 +2193,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Collab_OnePiece_ItemShop_Buggy",
       "outcome": {
         "key": "correct",
@@ -2218,7 +2218,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Vehicle_Release_VWGolfGTI",
       "outcome": {
         "key": "correct",
@@ -2243,7 +2243,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261112_Session2Round1",
       "outcome": {
         "key": "moved",
@@ -2268,7 +2268,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20261112_Session2Round2",
       "outcome": {
         "key": "moved",
@@ -2293,7 +2293,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=GameMode_NewSeason_Countdown_FEST",
       "outcome": {
         "key": "correct",
@@ -2318,7 +2318,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Treasure Hunters (C7M1)",
       "link": "https://tracking.fnbrw.com/?event=GameMode_NewSeason_Countdown_BR",
       "outcome": {
         "key": "correct",
