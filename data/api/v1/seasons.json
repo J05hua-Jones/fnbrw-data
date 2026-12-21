@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T13:47:06.560Z",
+  "generatedAt": "2026-12-21T13:56:23.224Z",
   "site": "https://tracking.fnbrw.com/",
   "seasons": [
     {
@@ -38,23 +38,26 @@
       "endsAt": "2026-12-05T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 54,
-        "correct": 16,
+        "events": 59,
+        "correct": 21,
         "moved": 38,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
           "Item Shop": 8,
           "Fortnite Crew": 2,
           "Competitive": 32,
           "Captain's Day": 3,
           "Treasure Hunters": 7,
+          "Game Updates": 3,
           "Other Mode Countdowns": 1,
+          "Seasonal Event": 1,
           "Chapter 7": 1
         },
-        "heldPercent": 30
+        "heldPercent": 36
       }
     },
     {
@@ -64,14 +67,18 @@
       "endsAt": "2026-10-31T20:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 10,
+        "correct": 10,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Story Moments": 1,
+          "Game Updates": 5,
+          "Competitive": 1,
+          "Collab": 2,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -84,8 +91,8 @@
       "endsAt": "2026-08-19T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 8,
+        "correct": 8,
         "moved": 0,
         "early": 0,
         "wrong": 0,
@@ -93,6 +100,8 @@
         "liveEvents": 0,
         "categories": {
           "Live Events": 1,
+          "Seasonal Event": 2,
+          "Game Updates": 4,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -105,15 +114,19 @@
       "endsAt": "2026-06-06T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 15,
+        "correct": 15,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
           "Live Events": 1,
+          "Seasonal Event": 5,
+          "Game Updates": 6,
+          "Collab": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -126,15 +139,19 @@
       "endsAt": "2026-03-19T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 23,
+        "correct": 23,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Collab": 10,
           "Live Events": 1,
+          "Game Updates": 7,
+          "Seasonal Event": 3,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -147,15 +164,20 @@
       "endsAt": "2025-11-30T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 10,
+        "correct": 10,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
           "Live Events": 1,
+          "Game Updates": 4,
+          "Collab": 1,
+          "Story Moments": 1,
+          "Seasonal Event": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -168,15 +190,19 @@
       "endsAt": "2025-11-01T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 14,
+        "correct": 14,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Game Updates": 8,
+          "Seasonal Event": 2,
           "Concerts": 1,
+          "Competitive": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -189,15 +215,18 @@
       "endsAt": "2025-08-07T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 7,
+        "correct": 7,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
           "Live Events": 1,
+          "Game Updates": 3,
+          "Seasonal Event": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -210,8 +239,8 @@
       "endsAt": "2025-06-07T20:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 8,
+        "correct": 8,
         "moved": 0,
         "early": 0,
         "wrong": 0,
@@ -219,6 +248,9 @@
         "liveEvents": 0,
         "categories": {
           "Live Events": 1,
+          "Season Ends": 1,
+          "Game Updates": 4,
+          "Collab": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -231,14 +263,19 @@
       "endsAt": "2025-05-02T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 13,
+        "correct": 13,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Story Moments": 1,
+          "Game Updates": 6,
+          "Seasonal Event": 2,
+          "Collab": 2,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -251,14 +288,19 @@
       "endsAt": "2025-02-21T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 17,
+        "correct": 17,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Collab": 7,
+          "Story Moments": 1,
+          "Seasonal Event": 2,
+          "Game Updates": 5,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -271,15 +313,17 @@
       "endsAt": "2024-12-01T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 6,
+        "correct": 6,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
           "Concerts": 1,
+          "Game Updates": 3,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -292,14 +336,18 @@
       "endsAt": "2024-11-02T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 12,
+        "correct": 12,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Seasonal Event": 3,
+          "Game Updates": 6,
+          "Competitive": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -312,14 +360,18 @@
       "endsAt": "2024-08-16T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 14,
+        "correct": 14,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Collab": 3,
+          "Seasonal Event": 3,
+          "Game Updates": 5,
           "Concerts": 1,
           "Season Launches": 1
         },
@@ -333,14 +385,18 @@
       "endsAt": "2024-05-24T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 15,
+        "correct": 15,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Collab": 3,
+          "Seasonal Event": 4,
+          "Game Updates": 6,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -353,14 +409,18 @@
       "endsAt": "2024-03-08T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 12,
+        "correct": 12,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Seasonal Event": 2,
+          "Game Updates": 6,
+          "Collab": 2,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -373,15 +433,19 @@
       "endsAt": "2023-12-03T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 10,
+        "correct": 10,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Collab": 3,
           "Live Events": 1,
+          "Game Updates": 3,
+          "Seasonal Event": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -394,14 +458,18 @@
       "endsAt": "2023-11-03T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 8,
+        "correct": 8,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Competitive": 1,
+          "Game Updates": 4,
+          "Seasonal Event": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -414,14 +482,18 @@
       "endsAt": "2023-08-25T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 9,
+        "correct": 9,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Game Updates": 5,
+          "Collab": 1,
+          "Seasonal Event": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -434,14 +506,18 @@
       "endsAt": "2023-06-09T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 15,
+        "correct": 15,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Collab": 3,
+          "Seasonal Event": 4,
+          "Game Updates": 6,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -454,14 +530,18 @@
       "endsAt": "2023-03-10T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 13,
+        "correct": 13,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Seasonal Event": 2,
+          "Game Updates": 6,
+          "Collab": 3,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -474,15 +554,19 @@
       "endsAt": "2022-12-04T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 11,
+        "correct": 11,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
           "Live Events": 1,
+          "Seasonal Event": 2,
+          "Game Updates": 5,
+          "Competitive": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -495,14 +579,18 @@
       "endsAt": "2022-09-18T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 14,
+        "correct": 14,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Game Updates": 7,
+          "Seasonal Event": 1,
+          "Collab": 4,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -515,15 +603,19 @@
       "endsAt": "2022-06-05T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 11,
+        "correct": 11,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Collab": 1,
           "Live Events": 1,
+          "Seasonal Event": 2,
+          "Game Updates": 5,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -536,14 +628,18 @@
       "endsAt": "2022-03-20T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 16,
+        "correct": 16,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Collab": 6,
+          "Game Updates": 6,
+          "Seasonal Event": 2,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -556,15 +652,19 @@
       "endsAt": "2021-12-05T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 13,
+        "correct": 13,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Collab": 1,
           "Live Events": 1,
+          "Seasonal Event": 3,
+          "Game Updates": 6,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -577,16 +677,19 @@
       "endsAt": "2021-09-13T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 3,
-        "correct": 3,
+        "events": 12,
+        "correct": 12,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
           "Live Events": 1,
+          "Game Updates": 7,
           "Concerts": 1,
+          "Seasonal Event": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -599,14 +702,17 @@
       "endsAt": "2021-06-08T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 10,
+        "correct": 10,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Seasonal Event": 2,
+          "Game Updates": 6,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -619,14 +725,18 @@
       "endsAt": "2021-03-16T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 15,
+        "correct": 15,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Game Updates": 7,
+          "Seasonal Event": 2,
+          "Collab": 4,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -639,15 +749,19 @@
       "endsAt": "2020-12-02T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 15,
+        "correct": 15,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Collab": 2,
           "Live Events": 1,
+          "Game Updates": 7,
+          "Seasonal Event": 3,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -660,14 +774,17 @@
       "endsAt": "2020-08-27T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 7,
+        "correct": 7,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Game Updates": 4,
+          "Seasonal Event": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -680,15 +797,18 @@
       "endsAt": "2020-06-17T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 3,
-        "correct": 3,
+        "events": 16,
+        "correct": 16,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
           "Live Events": 1,
+          "Game Updates": 10,
+          "Collab": 2,
           "Concerts": 1,
           "Season Launches": 1
         },
@@ -702,14 +822,17 @@
       "endsAt": "2020-02-20T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 15,
+        "correct": 15,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Seasonal Event": 3,
+          "Game Updates": 9,
           "Live Events": 1,
           "Season Launches": 1
         },
@@ -723,15 +846,19 @@
       "endsAt": "2019-10-15T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 13,
+        "correct": 13,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
           "Live Events": 1,
+          "Game Updates": 7,
+          "Collab": 2,
+          "Seasonal Event": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -744,14 +871,19 @@
       "endsAt": "2019-08-01T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 21,
+        "correct": 21,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Seasonal Event": 5,
+          "Competitive": 2,
+          "Collab": 3,
+          "Game Updates": 8,
           "Live Events": 1,
           "Season Launches": 1
         },
@@ -765,15 +897,19 @@
       "endsAt": "2019-05-09T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 15,
+        "correct": 15,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
           "Live Events": 1,
+          "Game Updates": 9,
+          "Collab": 1,
+          "Seasonal Event": 2,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -786,14 +922,17 @@
       "endsAt": "2019-02-28T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 3,
-        "correct": 3,
+        "events": 12,
+        "correct": 12,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Seasonal Event": 2,
+          "Game Updates": 6,
           "Concerts": 1,
           "Live Events": 1,
           "Season Launches": 1
@@ -808,15 +947,19 @@
       "endsAt": "2018-12-06T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 14,
+        "correct": 14,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Game Updates": 9,
+          "Collab": 1,
           "Live Events": 1,
+          "Seasonal Event": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -829,14 +972,17 @@
       "endsAt": "2018-09-27T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 11,
+        "correct": 11,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Game Updates": 7,
+          "Seasonal Event": 2,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -849,15 +995,18 @@
       "endsAt": "2018-07-12T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 2,
-        "correct": 2,
+        "events": 11,
+        "correct": 11,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
           "Live Events": 1,
+          "Game Updates": 7,
+          "Collab": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -870,14 +1019,16 @@
       "endsAt": "2018-05-01T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 11,
+        "correct": 11,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Game Updates": 9,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -890,14 +1041,17 @@
       "endsAt": "2018-02-22T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 12,
+        "correct": 12,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Seasonal Event": 2,
+          "Game Updates": 8,
           "Season Launches": 1
         },
         "heldPercent": 100
@@ -910,14 +1064,17 @@
       "endsAt": "2017-12-14T08:00:00Z",
       "current": false,
       "stats": {
-        "events": 1,
-        "correct": 1,
+        "events": 9,
+        "correct": 9,
         "moved": 0,
         "early": 0,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
+          "Season Ends": 1,
+          "Game Updates": 6,
+          "Seasonal Event": 1,
           "Season Launches": 1
         },
         "heldPercent": 100
