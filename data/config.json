@@ -101,9 +101,9 @@
   },
   "seasons": [
     {
-      "name": "Chapter 7 Season 3 (Runners)",
-      "startsAt": "2026-06-06T08:00:00Z",
-      "endsAt": "2026-08-19T08:00:00Z"
+      "name": "Treasure Hunters (C7M1)",
+      "startsAt": "2026-11-01T08:00:00Z",
+      "endsAt": "2026-12-05T08:00:00Z"
     },
     {
       "name": "Chapter 7 Season 4 (Override)",
@@ -111,9 +111,209 @@
       "endsAt": "2026-10-31T20:00:00Z"
     },
     {
-      "name": "Treasure Hunters (C7M1)",
-      "startsAt": "2026-11-01T08:00:00Z",
-      "endsAt": "2026-12-05T08:00:00Z"
+      "name": "Chapter 7 Season 3 (Runners)",
+      "startsAt": "2026-06-06T08:00:00Z",
+      "endsAt": "2026-08-19T08:00:00Z"
+    },
+    {
+      "name": "Chapter 7 Season 2",
+      "startsAt": "2026-03-19T08:00:00Z",
+      "endsAt": "2026-06-06T08:00:00Z"
+    },
+    {
+      "name": "Chapter 7 Season 1",
+      "startsAt": "2025-11-30T08:00:00Z",
+      "endsAt": "2026-03-19T08:00:00Z"
+    },
+    {
+      "name": "The Simpsons (Mini Season)",
+      "startsAt": "2025-11-01T08:00:00Z",
+      "endsAt": "2025-11-30T08:00:00Z"
+    },
+    {
+      "name": "Chapter 6 Season 4",
+      "startsAt": "2025-08-07T08:00:00Z",
+      "endsAt": "2025-11-01T08:00:00Z"
+    },
+    {
+      "name": "Chapter 6 Season 3",
+      "startsAt": "2025-06-07T20:00:00Z",
+      "endsAt": "2025-08-07T08:00:00Z"
+    },
+    {
+      "name": "Galactic Battle (Mini Season)",
+      "startsAt": "2025-05-02T08:00:00Z",
+      "endsAt": "2025-06-07T20:00:00Z"
+    },
+    {
+      "name": "Chapter 6 Season 2",
+      "startsAt": "2025-02-21T08:00:00Z",
+      "endsAt": "2025-05-02T08:00:00Z"
+    },
+    {
+      "name": "Chapter 6 Season 1",
+      "startsAt": "2024-12-01T08:00:00Z",
+      "endsAt": "2025-02-21T08:00:00Z"
+    },
+    {
+      "name": "Chapter 2 Remix",
+      "startsAt": "2024-11-02T08:00:00Z",
+      "endsAt": "2024-12-01T08:00:00Z"
+    },
+    {
+      "name": "Chapter 5 Season 4",
+      "startsAt": "2024-08-16T08:00:00Z",
+      "endsAt": "2024-11-02T08:00:00Z"
+    },
+    {
+      "name": "Chapter 5 Season 3",
+      "startsAt": "2024-05-24T08:00:00Z",
+      "endsAt": "2024-08-16T08:00:00Z"
+    },
+    {
+      "name": "Chapter 5 Season 2",
+      "startsAt": "2024-03-08T08:00:00Z",
+      "endsAt": "2024-05-24T08:00:00Z"
+    },
+    {
+      "name": "Chapter 5 Season 1",
+      "startsAt": "2023-12-03T08:00:00Z",
+      "endsAt": "2024-03-08T08:00:00Z"
+    },
+    {
+      "name": "Fortnite OG",
+      "startsAt": "2023-11-03T08:00:00Z",
+      "endsAt": "2023-12-03T08:00:00Z"
+    },
+    {
+      "name": "Chapter 4 Season 4",
+      "startsAt": "2023-08-25T08:00:00Z",
+      "endsAt": "2023-11-03T08:00:00Z"
+    },
+    {
+      "name": "Chapter 4 Season 3",
+      "startsAt": "2023-06-09T08:00:00Z",
+      "endsAt": "2023-08-25T08:00:00Z"
+    },
+    {
+      "name": "Chapter 4 Season 2",
+      "startsAt": "2023-03-10T08:00:00Z",
+      "endsAt": "2023-06-09T08:00:00Z"
+    },
+    {
+      "name": "Chapter 4 Season 1",
+      "startsAt": "2022-12-04T08:00:00Z",
+      "endsAt": "2023-03-10T08:00:00Z"
+    },
+    {
+      "name": "Chapter 3 Season 4",
+      "startsAt": "2022-09-18T08:00:00Z",
+      "endsAt": "2022-12-04T08:00:00Z"
+    },
+    {
+      "name": "Chapter 3 Season 3",
+      "startsAt": "2022-06-05T08:00:00Z",
+      "endsAt": "2022-09-18T08:00:00Z"
+    },
+    {
+      "name": "Chapter 3 Season 2",
+      "startsAt": "2022-03-20T08:00:00Z",
+      "endsAt": "2022-06-05T08:00:00Z"
+    },
+    {
+      "name": "Chapter 3 Season 1",
+      "startsAt": "2021-12-05T08:00:00Z",
+      "endsAt": "2022-03-20T08:00:00Z"
+    },
+    {
+      "name": "Chapter 2 Season 8",
+      "startsAt": "2021-09-13T08:00:00Z",
+      "endsAt": "2021-12-05T08:00:00Z"
+    },
+    {
+      "name": "Chapter 2 Season 7",
+      "startsAt": "2021-06-08T08:00:00Z",
+      "endsAt": "2021-09-13T08:00:00Z"
+    },
+    {
+      "name": "Chapter 2 Season 6",
+      "startsAt": "2021-03-16T08:00:00Z",
+      "endsAt": "2021-06-08T08:00:00Z"
+    },
+    {
+      "name": "Chapter 2 Season 5",
+      "startsAt": "2020-12-02T08:00:00Z",
+      "endsAt": "2021-03-16T08:00:00Z"
+    },
+    {
+      "name": "Chapter 2 Season 4",
+      "startsAt": "2020-08-27T08:00:00Z",
+      "endsAt": "2020-12-02T08:00:00Z"
+    },
+    {
+      "name": "Chapter 2 Season 3",
+      "startsAt": "2020-06-17T08:00:00Z",
+      "endsAt": "2020-08-27T08:00:00Z"
+    },
+    {
+      "name": "Chapter 2 Season 2",
+      "startsAt": "2020-02-20T08:00:00Z",
+      "endsAt": "2020-06-17T08:00:00Z"
+    },
+    {
+      "name": "Chapter 2 Season 1",
+      "startsAt": "2019-10-15T08:00:00Z",
+      "endsAt": "2020-02-20T08:00:00Z"
+    },
+    {
+      "name": "Chapter 1 Season X",
+      "startsAt": "2019-08-01T08:00:00Z",
+      "endsAt": "2019-10-15T08:00:00Z"
+    },
+    {
+      "name": "Chapter 1 Season 9",
+      "startsAt": "2019-05-09T08:00:00Z",
+      "endsAt": "2019-08-01T08:00:00Z"
+    },
+    {
+      "name": "Chapter 1 Season 8",
+      "startsAt": "2019-02-28T08:00:00Z",
+      "endsAt": "2019-05-09T08:00:00Z"
+    },
+    {
+      "name": "Chapter 1 Season 7",
+      "startsAt": "2018-12-06T08:00:00Z",
+      "endsAt": "2019-02-28T08:00:00Z"
+    },
+    {
+      "name": "Chapter 1 Season 6",
+      "startsAt": "2018-09-27T08:00:00Z",
+      "endsAt": "2018-12-06T08:00:00Z"
+    },
+    {
+      "name": "Chapter 1 Season 5",
+      "startsAt": "2018-07-12T08:00:00Z",
+      "endsAt": "2018-09-27T08:00:00Z"
+    },
+    {
+      "name": "Chapter 1 Season 4",
+      "startsAt": "2018-05-01T08:00:00Z",
+      "endsAt": "2018-07-12T08:00:00Z"
+    },
+    {
+      "name": "Chapter 1 Season 3",
+      "startsAt": "2018-02-22T08:00:00Z",
+      "endsAt": "2018-05-01T08:00:00Z"
+    },
+    {
+      "name": "Chapter 1 Season 2",
+      "startsAt": "2017-12-14T08:00:00Z",
+      "endsAt": "2018-02-22T08:00:00Z"
+    },
+    {
+      "name": "Chapter 1 Season 1",
+      "startsAt": "2017-10-25T08:00:00Z",
+      "endsAt": "2017-12-14T08:00:00Z"
     }
   ]
 }
