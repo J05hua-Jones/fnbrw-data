@@ -1,0 +1,40 @@
+name: FNBRW public API
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "data/*.json"
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fnbrw-api
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      DATA_DIR: "data"
+      SITE_URL: "https://tracking.fnbrw.com/"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: "main"
+      - name: Build the API files
+        run: node .github/scripts/fnbrw-build-api.js
+      - name: Save the result
+        run: |
+          if [ -n "$(git status --porcelain -- "$DATA_DIR/api")" ]; then
+            git config user.name "fnbrw-api"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A -- "$DATA_DIR/api"
+            git commit -m "Update public API"
+            git pull --rebase --autostash || true
+            git push
+          fi
