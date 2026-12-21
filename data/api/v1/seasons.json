@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-21T13:12:30.848Z",
+  "site": "https://tracking.fnbrw.com/",
+  "seasons": [
+    {
+      "name": "Chapter 7 Season 1",
+      "slug": "chapter-7-season-1",
+      "startsAt": "2026-12-06T08:00:00Z",
+      "endsAt": "2027-04-04T07:00:00Z",
+      "current": true,
+      "stats": {
+        "events": 30,
+        "correct": 27,
+        "moved": 1,
+        "early": 2,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Competitive": 20,
+          "Other Mode Countdowns": 1,
+          "Game Updates": 1,
+          "Seasonal Event": 1,
+          "Treasure Hunters": 2,
+          "Chapter 8": 1,
+          "Upcoming Events": 2,
+          "Fortnite Infinite": 1,
+          "Item Shop": 1
+        },
+        "heldPercent": 96
+      }
+    }
+  ]
+}
