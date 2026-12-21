@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T13:41:37.363Z",
+  "generatedAt": "2026-12-21T13:47:06.560Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -2418,7 +2418,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 7 Season 2",
       "link": "https://tracking.fnbrw.com/?event=History_Shattered",
       "outcome": {
         "key": "correct",
@@ -2443,7 +2443,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 7 Season 2",
       "link": "https://tracking.fnbrw.com/?event=History_C7S2",
       "outcome": {
         "key": "correct",
@@ -2468,7 +2468,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 7 Season 1",
       "link": "https://tracking.fnbrw.com/?event=History_FinalWave",
       "outcome": {
         "key": "correct",
@@ -2493,7 +2493,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 7 Season 1",
       "link": "https://tracking.fnbrw.com/?event=History_C7S1",
       "outcome": {
         "key": "correct",
@@ -2518,7 +2518,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "The Simpsons (Mini Season)",
       "link": "https://tracking.fnbrw.com/?event=History_ZeroHour",
       "outcome": {
         "key": "correct",
@@ -2543,7 +2543,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "The Simpsons (Mini Season)",
       "link": "https://tracking.fnbrw.com/?event=History_C6MS2",
       "outcome": {
         "key": "correct",
@@ -2568,7 +2568,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 6 Season 4",
       "link": "https://tracking.fnbrw.com/?event=History_DaftPunk",
       "outcome": {
         "key": "correct",
@@ -2593,7 +2593,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 6 Season 4",
       "link": "https://tracking.fnbrw.com/?event=History_C6S4",
       "outcome": {
         "key": "correct",
@@ -2618,7 +2618,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 6 Season 3",
       "link": "https://tracking.fnbrw.com/?event=History_SuperShowdown",
       "outcome": {
         "key": "correct",
@@ -2643,7 +2643,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 6 Season 3",
       "link": "https://tracking.fnbrw.com/?event=History_C6S3",
       "outcome": {
         "key": "correct",
@@ -2668,7 +2668,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Galactic Battle (Mini Season)",
       "link": "https://tracking.fnbrw.com/?event=History_DeathStar",
       "outcome": {
         "key": "correct",
@@ -2693,7 +2693,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Galactic Battle (Mini Season)",
       "link": "https://tracking.fnbrw.com/?event=History_C6MS1",
       "outcome": {
         "key": "correct",
@@ -2718,7 +2718,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 6 Season 2",
       "link": "https://tracking.fnbrw.com/?event=History_C6S2",
       "outcome": {
         "key": "correct",
@@ -2743,7 +2743,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 6 Season 1",
       "link": "https://tracking.fnbrw.com/?event=History_C6S1",
       "outcome": {
         "key": "correct",
@@ -2768,7 +2768,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Remix",
       "link": "https://tracking.fnbrw.com/?event=History_RemixFinale",
       "outcome": {
         "key": "correct",
@@ -2793,7 +2793,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Remix",
       "link": "https://tracking.fnbrw.com/?event=History_C2Remix",
       "outcome": {
         "key": "correct",
@@ -2818,7 +2818,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 5 Season 4",
       "link": "https://tracking.fnbrw.com/?event=History_C5S4",
       "outcome": {
         "key": "correct",
@@ -2843,7 +2843,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 5 Season 3",
       "link": "https://tracking.fnbrw.com/?event=History_Metallica",
       "outcome": {
         "key": "correct",
@@ -2868,7 +2868,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 5 Season 3",
       "link": "https://tracking.fnbrw.com/?event=History_C5S3",
       "outcome": {
         "key": "correct",
@@ -2893,7 +2893,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 5 Season 2",
       "link": "https://tracking.fnbrw.com/?event=History_C5S2",
       "outcome": {
         "key": "correct",
@@ -2918,7 +2918,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 5 Season 1",
       "link": "https://tracking.fnbrw.com/?event=History_C5S1",
       "outcome": {
         "key": "correct",
@@ -2943,7 +2943,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Fortnite OG",
       "link": "https://tracking.fnbrw.com/?event=History_BigBang",
       "outcome": {
         "key": "correct",
@@ -2968,7 +2968,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Fortnite OG",
       "link": "https://tracking.fnbrw.com/?event=History_C4OG",
       "outcome": {
         "key": "correct",
@@ -2993,7 +2993,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 4 Season 4",
       "link": "https://tracking.fnbrw.com/?event=History_C4S4",
       "outcome": {
         "key": "correct",
@@ -3018,7 +3018,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 4 Season 3",
       "link": "https://tracking.fnbrw.com/?event=History_C4S3",
       "outcome": {
         "key": "correct",
@@ -3043,7 +3043,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 4 Season 2",
       "link": "https://tracking.fnbrw.com/?event=History_C4S2",
       "outcome": {
         "key": "correct",
@@ -3068,7 +3068,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 4 Season 1",
       "link": "https://tracking.fnbrw.com/?event=History_C4S1",
       "outcome": {
         "key": "correct",
@@ -3093,7 +3093,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 3 Season 4",
       "link": "https://tracking.fnbrw.com/?event=History_Fracture",
       "outcome": {
         "key": "correct",
@@ -3118,7 +3118,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 3 Season 4",
       "link": "https://tracking.fnbrw.com/?event=History_C3S4",
       "outcome": {
         "key": "correct",
@@ -3143,7 +3143,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 3 Season 3",
       "link": "https://tracking.fnbrw.com/?event=History_C3S3",
       "outcome": {
         "key": "correct",
@@ -3168,7 +3168,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 3 Season 2",
       "link": "https://tracking.fnbrw.com/?event=History_Collision",
       "outcome": {
         "key": "correct",
@@ -3193,7 +3193,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 3 Season 2",
       "link": "https://tracking.fnbrw.com/?event=History_C3S2",
       "outcome": {
         "key": "correct",
@@ -3218,7 +3218,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 3 Season 1",
       "link": "https://tracking.fnbrw.com/?event=History_C3S1",
       "outcome": {
         "key": "correct",
@@ -3243,7 +3243,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 8",
       "link": "https://tracking.fnbrw.com/?event=History_TheEndC2",
       "outcome": {
         "key": "correct",
@@ -3268,7 +3268,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 8",
       "link": "https://tracking.fnbrw.com/?event=History_C2S8",
       "outcome": {
         "key": "correct",
@@ -3293,7 +3293,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 7",
       "link": "https://tracking.fnbrw.com/?event=History_SkyFire",
       "outcome": {
         "key": "correct",
@@ -3318,7 +3318,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 7",
       "link": "https://tracking.fnbrw.com/?event=History_RiftTour",
       "outcome": {
         "key": "correct",
@@ -3343,7 +3343,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 7",
       "link": "https://tracking.fnbrw.com/?event=History_C2S7",
       "outcome": {
         "key": "correct",
@@ -3368,7 +3368,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 6",
       "link": "https://tracking.fnbrw.com/?event=History_C2S6",
       "outcome": {
         "key": "correct",
@@ -3393,7 +3393,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 5",
       "link": "https://tracking.fnbrw.com/?event=History_C2S5",
       "outcome": {
         "key": "correct",
@@ -3418,7 +3418,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 4",
       "link": "https://tracking.fnbrw.com/?event=History_Galactus",
       "outcome": {
         "key": "correct",
@@ -3443,7 +3443,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 4",
       "link": "https://tracking.fnbrw.com/?event=History_C2S4",
       "outcome": {
         "key": "correct",
@@ -3468,7 +3468,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 3",
       "link": "https://tracking.fnbrw.com/?event=History_C2S3",
       "outcome": {
         "key": "correct",
@@ -3493,7 +3493,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 2",
       "link": "https://tracking.fnbrw.com/?event=History_TheDevice",
       "outcome": {
         "key": "correct",
@@ -3518,7 +3518,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 2",
       "link": "https://tracking.fnbrw.com/?event=History_Astronomical",
       "outcome": {
         "key": "correct",
@@ -3543,7 +3543,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 2",
       "link": "https://tracking.fnbrw.com/?event=History_C2S2",
       "outcome": {
         "key": "correct",
@@ -3568,7 +3568,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 1",
       "link": "https://tracking.fnbrw.com/?event=History_StarWarsRisky",
       "outcome": {
         "key": "correct",
@@ -3593,7 +3593,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 2 Season 1",
       "link": "https://tracking.fnbrw.com/?event=History_C2S1",
       "outcome": {
         "key": "correct",
@@ -3618,7 +3618,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season X",
       "link": "https://tracking.fnbrw.com/?event=History_TheEndC1",
       "outcome": {
         "key": "correct",
@@ -3643,7 +3643,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season X",
       "link": "https://tracking.fnbrw.com/?event=History_C1SX",
       "outcome": {
         "key": "correct",
@@ -3668,7 +3668,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 9",
       "link": "https://tracking.fnbrw.com/?event=History_FinalShowdown",
       "outcome": {
         "key": "correct",
@@ -3693,7 +3693,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 9",
       "link": "https://tracking.fnbrw.com/?event=History_C1S9",
       "outcome": {
         "key": "correct",
@@ -3718,7 +3718,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 8",
       "link": "https://tracking.fnbrw.com/?event=History_Unvaulting",
       "outcome": {
         "key": "correct",
@@ -3743,7 +3743,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 8",
       "link": "https://tracking.fnbrw.com/?event=History_C1S8",
       "outcome": {
         "key": "correct",
@@ -3768,7 +3768,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 7",
       "link": "https://tracking.fnbrw.com/?event=History_Marshmello",
       "outcome": {
         "key": "correct",
@@ -3793,7 +3793,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 7",
       "link": "https://tracking.fnbrw.com/?event=History_IceStorm",
       "outcome": {
         "key": "correct",
@@ -3818,7 +3818,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 7",
       "link": "https://tracking.fnbrw.com/?event=History_C1S7",
       "outcome": {
         "key": "correct",
@@ -3843,7 +3843,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 6",
       "link": "https://tracking.fnbrw.com/?event=History_Butterfly",
       "outcome": {
         "key": "correct",
@@ -3868,7 +3868,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 6",
       "link": "https://tracking.fnbrw.com/?event=History_C1S6",
       "outcome": {
         "key": "correct",
@@ -3893,7 +3893,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 5",
       "link": "https://tracking.fnbrw.com/?event=History_C1S5",
       "outcome": {
         "key": "correct",
@@ -3918,7 +3918,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 4",
       "link": "https://tracking.fnbrw.com/?event=History_RocketLaunch",
       "outcome": {
         "key": "correct",
@@ -3943,7 +3943,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 4",
       "link": "https://tracking.fnbrw.com/?event=History_C1S4",
       "outcome": {
         "key": "correct",
@@ -3968,7 +3968,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 3",
       "link": "https://tracking.fnbrw.com/?event=History_C1S3",
       "outcome": {
         "key": "correct",
@@ -3993,7 +3993,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 2",
       "link": "https://tracking.fnbrw.com/?event=History_C1S2",
       "outcome": {
         "key": "correct",
@@ -4018,7 +4018,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": null,
+      "season": "Chapter 1 Season 1",
       "link": "https://tracking.fnbrw.com/?event=History_C1S1",
       "outcome": {
         "key": "correct",

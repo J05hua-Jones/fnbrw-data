@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T13:41:37.363Z",
+  "generatedAt": "2026-12-21T13:47:06.560Z",
   "site": "https://tracking.fnbrw.com/",
   "seasons": [
     {
@@ -93,6 +93,831 @@
         "liveEvents": 0,
         "categories": {
           "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 7 Season 2",
+      "slug": "chapter-7-season-2",
+      "startsAt": "2026-03-19T08:00:00Z",
+      "endsAt": "2026-06-06T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 7 Season 1",
+      "slug": "chapter-7-season-1",
+      "startsAt": "2025-11-30T08:00:00Z",
+      "endsAt": "2026-03-19T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "The Simpsons (Mini Season)",
+      "slug": "the-simpsons-mini-season",
+      "startsAt": "2025-11-01T08:00:00Z",
+      "endsAt": "2025-11-30T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 6 Season 4",
+      "slug": "chapter-6-season-4",
+      "startsAt": "2025-08-07T08:00:00Z",
+      "endsAt": "2025-11-01T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Concerts": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 6 Season 3",
+      "slug": "chapter-6-season-3",
+      "startsAt": "2025-06-07T20:00:00Z",
+      "endsAt": "2025-08-07T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Galactic Battle (Mini Season)",
+      "slug": "galactic-battle-mini-season",
+      "startsAt": "2025-05-02T08:00:00Z",
+      "endsAt": "2025-06-07T20:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 6 Season 2",
+      "slug": "chapter-6-season-2",
+      "startsAt": "2025-02-21T08:00:00Z",
+      "endsAt": "2025-05-02T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 6 Season 1",
+      "slug": "chapter-6-season-1",
+      "startsAt": "2024-12-01T08:00:00Z",
+      "endsAt": "2025-02-21T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 2 Remix",
+      "slug": "chapter-2-remix",
+      "startsAt": "2024-11-02T08:00:00Z",
+      "endsAt": "2024-12-01T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Concerts": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 5 Season 4",
+      "slug": "chapter-5-season-4",
+      "startsAt": "2024-08-16T08:00:00Z",
+      "endsAt": "2024-11-02T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 5 Season 3",
+      "slug": "chapter-5-season-3",
+      "startsAt": "2024-05-24T08:00:00Z",
+      "endsAt": "2024-08-16T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Concerts": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 5 Season 2",
+      "slug": "chapter-5-season-2",
+      "startsAt": "2024-03-08T08:00:00Z",
+      "endsAt": "2024-05-24T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 5 Season 1",
+      "slug": "chapter-5-season-1",
+      "startsAt": "2023-12-03T08:00:00Z",
+      "endsAt": "2024-03-08T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Fortnite OG",
+      "slug": "fortnite-og",
+      "startsAt": "2023-11-03T08:00:00Z",
+      "endsAt": "2023-12-03T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 4 Season 4",
+      "slug": "chapter-4-season-4",
+      "startsAt": "2023-08-25T08:00:00Z",
+      "endsAt": "2023-11-03T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 4 Season 3",
+      "slug": "chapter-4-season-3",
+      "startsAt": "2023-06-09T08:00:00Z",
+      "endsAt": "2023-08-25T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 4 Season 2",
+      "slug": "chapter-4-season-2",
+      "startsAt": "2023-03-10T08:00:00Z",
+      "endsAt": "2023-06-09T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 4 Season 1",
+      "slug": "chapter-4-season-1",
+      "startsAt": "2022-12-04T08:00:00Z",
+      "endsAt": "2023-03-10T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 3 Season 4",
+      "slug": "chapter-3-season-4",
+      "startsAt": "2022-09-18T08:00:00Z",
+      "endsAt": "2022-12-04T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 3 Season 3",
+      "slug": "chapter-3-season-3",
+      "startsAt": "2022-06-05T08:00:00Z",
+      "endsAt": "2022-09-18T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 3 Season 2",
+      "slug": "chapter-3-season-2",
+      "startsAt": "2022-03-20T08:00:00Z",
+      "endsAt": "2022-06-05T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 3 Season 1",
+      "slug": "chapter-3-season-1",
+      "startsAt": "2021-12-05T08:00:00Z",
+      "endsAt": "2022-03-20T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 2 Season 8",
+      "slug": "chapter-2-season-8",
+      "startsAt": "2021-09-13T08:00:00Z",
+      "endsAt": "2021-12-05T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 2 Season 7",
+      "slug": "chapter-2-season-7",
+      "startsAt": "2021-06-08T08:00:00Z",
+      "endsAt": "2021-09-13T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 3,
+        "correct": 3,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Concerts": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 2 Season 6",
+      "slug": "chapter-2-season-6",
+      "startsAt": "2021-03-16T08:00:00Z",
+      "endsAt": "2021-06-08T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 2 Season 5",
+      "slug": "chapter-2-season-5",
+      "startsAt": "2020-12-02T08:00:00Z",
+      "endsAt": "2021-03-16T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 2 Season 4",
+      "slug": "chapter-2-season-4",
+      "startsAt": "2020-08-27T08:00:00Z",
+      "endsAt": "2020-12-02T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 2 Season 3",
+      "slug": "chapter-2-season-3",
+      "startsAt": "2020-06-17T08:00:00Z",
+      "endsAt": "2020-08-27T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 2 Season 2",
+      "slug": "chapter-2-season-2",
+      "startsAt": "2020-02-20T08:00:00Z",
+      "endsAt": "2020-06-17T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 3,
+        "correct": 3,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Concerts": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 2 Season 1",
+      "slug": "chapter-2-season-1",
+      "startsAt": "2019-10-15T08:00:00Z",
+      "endsAt": "2020-02-20T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 1 Season X",
+      "slug": "chapter-1-season-x",
+      "startsAt": "2019-08-01T08:00:00Z",
+      "endsAt": "2019-10-15T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 1 Season 9",
+      "slug": "chapter-1-season-9",
+      "startsAt": "2019-05-09T08:00:00Z",
+      "endsAt": "2019-08-01T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 1 Season 8",
+      "slug": "chapter-1-season-8",
+      "startsAt": "2019-02-28T08:00:00Z",
+      "endsAt": "2019-05-09T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 1 Season 7",
+      "slug": "chapter-1-season-7",
+      "startsAt": "2018-12-06T08:00:00Z",
+      "endsAt": "2019-02-28T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 3,
+        "correct": 3,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Concerts": 1,
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 1 Season 6",
+      "slug": "chapter-1-season-6",
+      "startsAt": "2018-09-27T08:00:00Z",
+      "endsAt": "2018-12-06T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 1 Season 5",
+      "slug": "chapter-1-season-5",
+      "startsAt": "2018-07-12T08:00:00Z",
+      "endsAt": "2018-09-27T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 1 Season 4",
+      "slug": "chapter-1-season-4",
+      "startsAt": "2018-05-01T08:00:00Z",
+      "endsAt": "2018-07-12T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 2,
+        "correct": 2,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Live Events": 1,
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 1 Season 3",
+      "slug": "chapter-1-season-3",
+      "startsAt": "2018-02-22T08:00:00Z",
+      "endsAt": "2018-05-01T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 1 Season 2",
+      "slug": "chapter-1-season-2",
+      "startsAt": "2017-12-14T08:00:00Z",
+      "endsAt": "2018-02-22T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
+          "Season Launches": 1
+        },
+        "heldPercent": 100
+      }
+    },
+    {
+      "name": "Chapter 1 Season 1",
+      "slug": "chapter-1-season-1",
+      "startsAt": "2017-10-25T08:00:00Z",
+      "endsAt": "2017-12-14T08:00:00Z",
+      "current": false,
+      "stats": {
+        "events": 1,
+        "correct": 1,
+        "moved": 0,
+        "early": 0,
+        "wrong": 0,
+        "cancelled": 0,
+        "liveEvents": 0,
+        "categories": {
           "Season Launches": 1
         },
         "heldPercent": 100
