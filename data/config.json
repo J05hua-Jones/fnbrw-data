@@ -46,7 +46,14 @@
     "maintenanceNotice": true,
     "printSchedule": true,
     "translations": true,
-    "autoTranslate": true
+    "autoTranslate": true,
+    "historyPage": true,
+    "publicApi": false,
+    "liveTakeover": true,
+    "seasonProgress": true,
+    "shopTimer": true,
+    "celebrationEffects": true,
+    "seasonalThemes": true
   },
   "maintenance": {
     "enabled": false,
