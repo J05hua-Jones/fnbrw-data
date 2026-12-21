@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T14:26:43.469Z",
+  "generatedAt": "2026-12-21T14:30:46.663Z",
   "site": "https://tracking.fnbrw.com/",
   "seasons": [
     {
@@ -47,8 +47,8 @@
         "liveEvents": 0,
         "categories": {
           "Season Ends": 1,
-          "Item Shop": 8,
           "Fortnite Crew": 2,
+          "Item Shop": 8,
           "Competitive": 43,
           "Captain's Day": 3,
           "Treasure Hunters": 7,

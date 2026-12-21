@@ -1,55 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T14:26:43.469Z",
+  "generatedAt": "2026-12-21T14:30:46.663Z",
   "site": "https://tracking.fnbrw.com/",
   "categories": [
     {
       "name": "Chapter 8",
       "slug": "chapter-8",
-      "events": 3,
-      "counting": 2
-    },
-    {
-      "name": "Other Mode Countdowns",
-      "slug": "other-mode-countdowns",
-      "events": 4,
-      "counting": 2
-    },
-    {
-      "name": "Upcoming Events",
-      "slug": "upcoming-events",
-      "events": 4,
-      "counting": 0
-    },
-    {
-      "name": "Mode Closures",
-      "slug": "mode-closures",
-      "events": 1,
-      "counting": 0
-    },
-    {
-      "name": "Treasure Hunters",
-      "slug": "treasure-hunters",
-      "events": 6,
-      "counting": 1
-    },
-    {
-      "name": "Loot Pool",
-      "slug": "loot-pool",
-      "events": 4,
-      "counting": 0
-    },
-    {
-      "name": "Chapter 7",
-      "slug": "chapter-7",
-      "events": 1,
-      "counting": 0
-    },
-    {
-      "name": "Seasonal Event",
-      "slug": "seasonal-event",
       "events": 2,
-      "counting": 1
+      "counting": 2
     },
     {
       "name": "Collab",
@@ -58,28 +16,40 @@
       "counting": 5
     },
     {
-      "name": "Competitive",
-      "slug": "competitive",
-      "events": 154,
-      "counting": 130
+      "name": "Other Mode Countdowns",
+      "slug": "other-mode-countdowns",
+      "events": 2,
+      "counting": 2
     },
     {
-      "name": "Game Updates",
-      "slug": "game-updates",
-      "events": 9,
-      "counting": 8
+      "name": "Treasure Hunters",
+      "slug": "treasure-hunters",
+      "events": 1,
+      "counting": 1
     },
     {
       "name": "Item Shop",
       "slug": "item-shop",
-      "events": 29,
+      "events": 25,
       "counting": 25
     },
     {
-      "name": "Fortnite Infinite",
-      "slug": "fortnite-infinite",
+      "name": "Competitive",
+      "slug": "competitive",
+      "events": 131,
+      "counting": 130
+    },
+    {
+      "name": "Seasonal Event",
+      "slug": "seasonal-event",
       "events": 1,
-      "counting": 0
+      "counting": 1
+    },
+    {
+      "name": "Game Updates",
+      "slug": "game-updates",
+      "events": 8,
+      "counting": 8
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T14:26:43.469Z",
+  "generatedAt": "2026-12-21T14:30:46.663Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -174,7 +174,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_S44_ChaniCup_Mobile_EU",
@@ -223,7 +224,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20261217_Session3Round2",
@@ -247,7 +249,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20261217_Session3Round1",
@@ -271,7 +274,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "GameUpdate_Patch_v44_10",
@@ -295,7 +299,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "SeasonalEvent_Winterfest_Start_2026",
@@ -319,7 +324,8 @@
         "note": null,
         "previousEndTime": "2026-12-17T00:00:00Z"
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_S44_MobileTestCup_Event2_EU",
@@ -368,7 +374,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupBattleRoyale_20261215_Session1Round2",
@@ -392,7 +399,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_DuosReloadCashCup_20261215_Session1Round2",
@@ -416,7 +424,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Reward_PirateShopToken_Deadline_Dec2026",
@@ -440,7 +449,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Event_TreasureHours_Weekly_Saturdays",
@@ -464,7 +474,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "GameMode_NewSeason_Countdown_C8S1",
@@ -488,7 +499,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_SoloRankedCupZeroBuild_20261214_Session1Round2",
@@ -512,7 +524,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_SoloRankedCupBattleRoyale_20261214_Session1Round2",
@@ -536,7 +549,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_TriosCashCupBattleRoyale_20261214_Session2Round1",
@@ -560,7 +574,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_TriosCashCupBattleRoyale_20261213_Session1Round2",
@@ -584,7 +599,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20261213_Session1Round1",
@@ -608,7 +624,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_S44_MobileTestCup_Event1_EU",
@@ -657,7 +674,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_ChampionCateMeowdyFNCSCupZeroBuild_20261212_Session1",
@@ -681,31 +699,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
-    },
-    {
-      "id": "Competitive_EU_ChampionCateMeowdyFNCSMobileCup_20261212_Session1",
-      "name": "Champion Cate Meowdy FNCS Mobile Cup",
-      "category": "Competitive",
-      "startTime": "2026-12-12T17:00:00Z",
-      "endTime": "2026-12-12T18:15:00Z",
-      "accuracy": "confirmed",
-      "status": "ended",
-      "delayed": false,
-      "endedEarly": false,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ChampionCateMeowdyFNCSMobileCup_20261212_Session1",
-      "outcome": {
-        "key": "correct",
-        "label": "Spot on",
-        "note": null,
-        "previousEndTime": null
-      },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_S44_ChampionCateMeowdyFNCSCup_Mobile_EU",
@@ -733,6 +728,31 @@
       "archived": true
     },
     {
+      "id": "Competitive_EU_ChampionCateMeowdyFNCSMobileCup_20261212_Session1",
+      "name": "Champion Cate Meowdy FNCS Mobile Cup",
+      "category": "Competitive",
+      "startTime": "2026-12-12T17:00:00Z",
+      "endTime": "2026-12-12T18:15:00Z",
+      "accuracy": "confirmed",
+      "status": "ended",
+      "delayed": false,
+      "endedEarly": false,
+      "liveEvent": false,
+      "priority": false,
+      "series": null,
+      "image": null,
+      "season": "Chapter 8 Season 1 (Infinite)",
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ChampionCateMeowdyFNCSMobileCup_20261212_Session1",
+      "outcome": {
+        "key": "correct",
+        "label": "Spot on",
+        "note": null,
+        "previousEndTime": null
+      },
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
+    },
+    {
       "id": "Event_FirstPersonFriday_2xXP_20261211",
       "name": "First Person Friday (2x XP)",
       "category": "Upcoming Events",
@@ -754,7 +774,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Sprites_Return_AirSevenAuraZeroPoint_20261212",
@@ -778,7 +799,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_S44_KungFuPandaCup_EU",
@@ -877,7 +899,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "ItemShop_Release_PostMaloneIconSeries",
@@ -901,7 +924,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20261210_Session2Round2",
@@ -925,7 +949,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_PostMaloneIconCupBattleRoyale_20261210_Session1",
@@ -949,7 +974,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_PostMaloneIconCupZeroBuild_20261210_Session1",
@@ -973,7 +999,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20261210_Session2Round1",
@@ -997,31 +1024,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
-    },
-    {
-      "id": "Competitive_EU_PostMaloneIconMobileCup_20261210_Session1",
-      "name": "Post Malone Icon Mobile Cup",
-      "category": "Competitive",
-      "startTime": "2026-12-10T17:00:00Z",
-      "endTime": "2026-12-10T18:15:00Z",
-      "accuracy": "confirmed",
-      "status": "ended",
-      "delayed": false,
-      "endedEarly": false,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_PostMaloneIconMobileCup_20261210_Session1",
-      "outcome": {
-        "key": "correct",
-        "label": "Spot on",
-        "note": null,
-        "previousEndTime": null
-      },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_S44_HotRanchCup_Mobile_EU",
@@ -1046,6 +1050,31 @@
         "previousEndTime": null
       },
       "archivedAt": "2026-12-21T14:20:00Z",
+      "archived": true
+    },
+    {
+      "id": "Competitive_EU_PostMaloneIconMobileCup_20261210_Session1",
+      "name": "Post Malone Icon Mobile Cup",
+      "category": "Competitive",
+      "startTime": "2026-12-10T17:00:00Z",
+      "endTime": "2026-12-10T18:15:00Z",
+      "accuracy": "confirmed",
+      "status": "ended",
+      "delayed": false,
+      "endedEarly": false,
+      "liveEvent": false,
+      "priority": false,
+      "series": null,
+      "image": null,
+      "season": "Chapter 8 Season 1 (Infinite)",
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_PostMaloneIconMobileCup_20261210_Session1",
+      "outcome": {
+        "key": "correct",
+        "label": "Spot on",
+        "note": null,
+        "previousEndTime": null
+      },
+      "archivedAt": "2026-12-21T14:30:02Z",
       "archived": true
     },
     {
@@ -1270,7 +1299,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "GameMode_Event_Countdown_BR_C7_End",
@@ -1294,7 +1324,8 @@
         "note": null,
         "previousEndTime": "2026-12-05T20:00:00Z"
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "GameMode_Event_Countdown_OG",
@@ -1318,7 +1349,8 @@
         "note": null,
         "previousEndTime": "2026-12-04T20:00:00Z"
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "1796289595120",
@@ -1342,7 +1374,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "History_Patch_v44_00",
@@ -1391,7 +1424,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "GameMode_Closure_Countdown_OG",
@@ -1415,7 +1449,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Loot_Weapon_Unvault_LeverActionShotgun",
@@ -1439,7 +1474,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Loot_Weapon_Unvault_FlapjackRifle",
@@ -1463,7 +1499,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "GameMode_SeasonEnd_Countdown_C7TreasureHunters",
@@ -1487,7 +1524,8 @@
         "note": null,
         "previousEndTime": "0006-12-05T08:01:15Z"
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Loot_Weapon_Unvault_SuperFlintKnockPistol",
@@ -1511,7 +1549,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Loot_Weapon_Unvault_Leekcapper",
@@ -1535,7 +1574,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "History_SeasonEnd_TreasureHuntersMiniSeason",
@@ -1563,6 +1603,31 @@
       "archived": true
     },
     {
+      "id": "Crew_Subscription_Change_TierSystem",
+      "name": "Fortnite Crew Tier Changes",
+      "category": "Fortnite Crew",
+      "startTime": null,
+      "endTime": "2026-12-05T00:00:00Z",
+      "accuracy": "confirmed",
+      "status": "ended",
+      "delayed": false,
+      "endedEarly": false,
+      "liveEvent": false,
+      "priority": false,
+      "series": null,
+      "image": null,
+      "season": "Treasure Hunters (C7M1)",
+      "link": "https://tracking.fnbrw.com/?event=Crew_Subscription_Change_TierSystem",
+      "outcome": {
+        "key": "correct",
+        "label": "Spot on",
+        "note": null,
+        "previousEndTime": null
+      },
+      "archivedAt": "2026-12-10T10:24:01Z",
+      "archived": true
+    },
+    {
       "id": "ItemShop_Leaving_StrawHatsBundle",
       "name": "Straw Hats Bundle (Zoro, Sanji, Chopper) Leaves Item Shop",
       "category": "Item Shop",
@@ -1584,7 +1649,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "ItemShop_Vehicle_Release_MercedesG63",
@@ -1608,31 +1674,7 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
-    },
-    {
-      "id": "Crew_Subscription_Change_TierSystem",
-      "name": "Fortnite Crew Tier Changes",
-      "category": "Fortnite Crew",
-      "startTime": null,
-      "endTime": "2026-12-05T00:00:00Z",
-      "accuracy": "confirmed",
-      "status": "ended",
-      "delayed": false,
-      "endedEarly": false,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": "Treasure Hunters (C7M1)",
-      "link": "https://tracking.fnbrw.com/?event=Crew_Subscription_Change_TierSystem",
-      "outcome": {
-        "key": "correct",
-        "label": "Spot on",
-        "note": null,
-        "previousEndTime": null
-      },
-      "archivedAt": "2026-12-10T10:24:01Z",
+      "archivedAt": "2026-12-21T14:30:02Z",
       "archived": true
     },
     {
@@ -1682,7 +1724,8 @@
         "note": null,
         "previousEndTime": "2026-12-01T18:00:00Z"
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_SoloRankedCupZeroBuild_20261201_Session1Round5",
@@ -1706,7 +1749,8 @@
         "note": null,
         "previousEndTime": "2026-12-01T18:00:00Z"
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_S43_PerformanceEvaluationAll_Event1Round1_EU",
@@ -1784,6 +1828,31 @@
       "archived": true
     },
     {
+      "id": "Competitive_EU_S43_ZeroBuildSquadsTestCup_Event1_EU",
+      "name": "Zero Build Squads Test Cup",
+      "category": "Competitive",
+      "startTime": "2026-11-30T18:00:00Z",
+      "endTime": "2026-11-30T21:00:00Z",
+      "accuracy": "confirmed",
+      "status": "ended",
+      "delayed": false,
+      "endedEarly": false,
+      "liveEvent": false,
+      "priority": false,
+      "series": null,
+      "image": null,
+      "season": "Treasure Hunters (C7M1)",
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_S43_ZeroBuildSquadsTestCup_Event1_EU",
+      "outcome": {
+        "key": "correct",
+        "label": "Spot on",
+        "note": null,
+        "previousEndTime": null
+      },
+      "archivedAt": "2026-12-21T14:20:00Z",
+      "archived": true
+    },
+    {
       "id": "Competitive_EU_DuosReloadRankedCupZeroBuild_20261130_Session1Round5",
       "name": "Duos Reload Ranked Cup Zero Build",
       "category": "Competitive",
@@ -1805,7 +1874,8 @@
         "note": null,
         "previousEndTime": "2026-11-30T18:00:00Z"
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupBattleRoyale_20261130_Session1Round5",
@@ -1829,31 +1899,7 @@
         "note": null,
         "previousEndTime": "2026-11-30T18:00:00Z"
       },
-      "archived": false
-    },
-    {
-      "id": "Competitive_EU_S43_ZeroBuildSquadsTestCup_Event1_EU",
-      "name": "Zero Build Squads Test Cup",
-      "category": "Competitive",
-      "startTime": "2026-11-30T18:00:00Z",
-      "endTime": "2026-11-30T21:00:00Z",
-      "accuracy": "confirmed",
-      "status": "ended",
-      "delayed": false,
-      "endedEarly": false,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": "Treasure Hunters (C7M1)",
-      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_S43_ZeroBuildSquadsTestCup_Event1_EU",
-      "outcome": {
-        "key": "correct",
-        "label": "Spot on",
-        "note": null,
-        "previousEndTime": null
-      },
-      "archivedAt": "2026-12-21T14:20:00Z",
+      "archivedAt": "2026-12-21T14:30:02Z",
       "archived": true
     },
     {
@@ -1903,7 +1949,8 @@
         "note": null,
         "previousEndTime": "2026-11-29T02:00:00Z"
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "1794509661882",
@@ -1927,7 +1974,8 @@
         "note": null,
         "previousEndTime": "2026-11-28T20:00:00Z"
       },
-      "archived": false
+      "archivedAt": "2026-12-21T14:30:02Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20261126_Session4Round2",
