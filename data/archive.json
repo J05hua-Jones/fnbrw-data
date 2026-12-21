@@ -1151,5 +1151,4322 @@
     "category": "Season Launches",
     "accuracy": "confirmed",
     "archivedAt": "2026-12-21T13:45:00Z"
+  },
+  {
+    "id": "History_Patch_v1_6",
+    "name": "Update v1.6",
+    "status": "Game Update",
+    "endTime": "2017-09-12T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_6_1",
+    "name": "Update v1.6.1",
+    "status": "Game Update",
+    "endTime": "2017-09-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_6_3",
+    "name": "Update v1.6.3",
+    "status": "Game Update",
+    "endTime": "2017-09-26T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_6_4",
+    "name": "Update v1.6.4",
+    "status": "Game Update",
+    "endTime": "2017-09-29T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_7",
+    "name": "Update v1.7",
+    "status": "Game Update",
+    "endTime": "2017-10-05T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_7_1",
+    "name": "Update v1.7.1",
+    "status": "Game Update",
+    "endTime": "2017-10-12T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_7_2",
+    "name": "Update v1.7.2",
+    "status": "Game Update",
+    "endTime": "2017-10-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_8",
+    "name": "Update v1.8",
+    "status": "Game Update",
+    "endTime": "2017-10-26T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_8_1",
+    "name": "Update v1.8.1",
+    "status": "Game Update",
+    "endTime": "2017-11-02T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_8_2",
+    "name": "Update v1.8.2",
+    "status": "Game Update",
+    "endTime": "2017-11-08T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_9",
+    "name": "Update v1.9",
+    "status": "Game Update",
+    "endTime": "2017-11-14T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_9_1",
+    "name": "Update v1.9.1",
+    "status": "Game Update",
+    "endTime": "2017-11-29T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnitemares20172017",
+    "name": "Fortnitemares 2017",
+    "status": "Seasonal event",
+    "endTime": "2017-11-29T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2017-10-26T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_10",
+    "name": "Update v1.10",
+    "status": "Game Update",
+    "endTime": "2017-12-07T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter1Season1",
+    "name": "Chapter 1 Season 1 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2017-12-14T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v1_11",
+    "name": "Update v1.11",
+    "status": "Game Update",
+    "endTime": "2017-12-14T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v2_1_0",
+    "name": "Update v2.1.0",
+    "status": "Game Update",
+    "endTime": "2018-01-10T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v2_2_0",
+    "name": "Update v2.2.0",
+    "status": "Game Update",
+    "endTime": "2018-01-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_SurviveTheHolidays2017",
+    "name": "Survive the Holidays",
+    "status": "Seasonal event",
+    "endTime": "2018-01-18T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2017-12-13T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v2_3_0",
+    "name": "Update v2.3.0",
+    "status": "Game Update",
+    "endTime": "2018-01-25T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v2_4_0",
+    "name": "Update v2.4.0",
+    "status": "Game Update",
+    "endTime": "2018-02-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v2_4_1",
+    "name": "Update v2.4.1",
+    "status": "Game Update",
+    "endTime": "2018-02-03T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v2_4_2",
+    "name": "Update v2.4.2",
+    "status": "Game Update",
+    "endTime": "2018-02-08T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v2_5_0",
+    "name": "Update v2.5.0",
+    "status": "Game Update",
+    "endTime": "2018-02-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_ValentineSDay20182018",
+    "name": "Valentine's Day 2018",
+    "status": "Seasonal event",
+    "endTime": "2018-02-21T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2018-02-08T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter1Season2",
+    "name": "Chapter 1 Season 2 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2018-02-22T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v3_0_0",
+    "name": "Update v3.0.0",
+    "status": "Game Update",
+    "endTime": "2018-02-22T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v3_1_0",
+    "name": "Update v3.1.0",
+    "status": "Game Update",
+    "endTime": "2018-03-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v3_2",
+    "name": "Update v3.2",
+    "status": "Game Update",
+    "endTime": "2018-03-08T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v3_3",
+    "name": "Update v3.3",
+    "status": "Game Update",
+    "endTime": "2018-03-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v3_3_1",
+    "name": "Update v3.3.1",
+    "status": "Game Update",
+    "endTime": "2018-03-22T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v3_4",
+    "name": "Update v3.4",
+    "status": "Game Update",
+    "endTime": "2018-03-29T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v3_5",
+    "name": "Update v3.5",
+    "status": "Game Update",
+    "endTime": "2018-04-11T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v3_5_2",
+    "name": "Update v3.5.2",
+    "status": "Game Update",
+    "endTime": "2018-04-19T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v3_6",
+    "name": "Update v3.6",
+    "status": "Game Update",
+    "endTime": "2018-04-24T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter1Season3",
+    "name": "Chapter 1 Season 3 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2018-05-01T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v4_0",
+    "name": "Update v4.0",
+    "status": "Game Update",
+    "endTime": "2018-05-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_InfinityGauntletAvengersInfinityWar2018",
+    "name": "Infinity Gauntlet (Avengers: Infinity War)",
+    "status": "Thanos limited-time mode",
+    "endTime": "2018-05-08T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v4_1",
+    "name": "Update v4.1",
+    "status": "Game Update",
+    "endTime": "2018-05-08T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v4_2",
+    "name": "Update v4.2",
+    "status": "Game Update",
+    "endTime": "2018-05-16T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v4_3",
+    "name": "Update v4.3",
+    "status": "Game Update",
+    "endTime": "2018-05-30T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v4_4",
+    "name": "Update v4.4",
+    "status": "Game Update",
+    "endTime": "2018-06-11T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v4_4_1",
+    "name": "Update v4.4.1",
+    "status": "Game Update",
+    "endTime": "2018-06-14T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v4_5",
+    "name": "Update v4.5",
+    "status": "Game Update",
+    "endTime": "2018-06-27T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter1Season4",
+    "name": "Chapter 1 Season 4 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2018-07-12T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v5_0",
+    "name": "Update v5.0",
+    "status": "Game Update",
+    "endTime": "2018-07-12T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v5_10",
+    "name": "Update v5.10",
+    "status": "Game Update",
+    "endTime": "2018-07-24T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v5_20",
+    "name": "Update v5.20",
+    "status": "Game Update",
+    "endTime": "2018-08-07T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnite1StBirthday2018",
+    "name": "Fortnite 1st Birthday",
+    "status": "Seasonal event",
+    "endTime": "2018-08-07T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2018-07-24T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v5_21",
+    "name": "Update v5.21",
+    "status": "Game Update",
+    "endTime": "2018-08-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v5_30",
+    "name": "Update v5.30",
+    "status": "Game Update",
+    "endTime": "2018-08-23T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v5_40",
+    "name": "Update v5.40",
+    "status": "Game Update",
+    "endTime": "2018-09-06T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_HighStakes2018",
+    "name": "High Stakes",
+    "status": "Seasonal event",
+    "endTime": "2018-09-11T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2018-09-06T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v5_41",
+    "name": "Update v5.41",
+    "status": "Game Update",
+    "endTime": "2018-09-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter1Season5",
+    "name": "Chapter 1 Season 5 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2018-09-27T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v6_00",
+    "name": "Update v6.00",
+    "status": "Game Update",
+    "endTime": "2018-09-27T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v6_01",
+    "name": "Update v6.01",
+    "status": "Game Update",
+    "endTime": "2018-10-03T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v6_02",
+    "name": "Update v6.02",
+    "status": "Game Update",
+    "endTime": "2018-10-10T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v6_10",
+    "name": "Update v6.10",
+    "status": "Game Update",
+    "endTime": "2018-10-16T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v6_20",
+    "name": "Update v6.20",
+    "status": "Game Update",
+    "endTime": "2018-10-24T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v6_21",
+    "name": "Update v6.21",
+    "status": "Game Update",
+    "endTime": "2018-11-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnitemares20182018",
+    "name": "Fortnitemares 2018",
+    "status": "Seasonal event",
+    "endTime": "2018-11-04T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2018-10-24T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v6_22",
+    "name": "Update v6.22",
+    "status": "Game Update",
+    "endTime": "2018-11-06T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_NflSkins2018",
+    "name": "NFL Skins",
+    "status": "Item Shop",
+    "endTime": "2018-11-10T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v6_30",
+    "name": "Update v6.30",
+    "status": "Game Update",
+    "endTime": "2018-11-14T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v6_31",
+    "name": "Update v6.31",
+    "status": "Game Update",
+    "endTime": "2018-11-27T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter1Season6",
+    "name": "Chapter 1 Season 6 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2018-12-06T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v7_00",
+    "name": "Update v7.00",
+    "status": "Game Update",
+    "endTime": "2018-12-06T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v7_01",
+    "name": "Update v7.01",
+    "status": "Game Update",
+    "endTime": "2018-12-11T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v7_10",
+    "name": "Update v7.10",
+    "status": "Game Update",
+    "endTime": "2018-12-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_14DaysOfFortnite2018",
+    "name": "14 Days of Fortnite",
+    "status": "Seasonal event",
+    "endTime": "2019-01-02T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2018-12-19T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v7_20",
+    "name": "Update v7.20",
+    "status": "Game Update",
+    "endTime": "2019-01-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v7_30",
+    "name": "Update v7.30",
+    "status": "Game Update",
+    "endTime": "2019-01-29T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v7_40",
+    "name": "Update v7.40",
+    "status": "Game Update",
+    "endTime": "2019-02-14T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_ShareTheLove2019",
+    "name": "Share the Love",
+    "status": "Seasonal event",
+    "endTime": "2019-02-27T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2019-02-08T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter1Season7",
+    "name": "Chapter 1 Season 7 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2019-02-28T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v8_00",
+    "name": "Update v8.00",
+    "status": "Game Update",
+    "endTime": "2019-02-28T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v8_01",
+    "name": "Update v8.01",
+    "status": "Game Update",
+    "endTime": "2019-03-06T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v8_10",
+    "name": "Update v8.10",
+    "status": "Game Update",
+    "endTime": "2019-03-12T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_HighStakes20192019",
+    "name": "High Stakes 2019",
+    "status": "Seasonal event",
+    "endTime": "2019-03-19T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2019-03-14T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v8_11",
+    "name": "Update v8.11",
+    "status": "Game Update",
+    "endTime": "2019-03-20T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v8_20",
+    "name": "Update v8.20",
+    "status": "Game Update",
+    "endTime": "2019-03-27T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v8_30",
+    "name": "Update v8.30",
+    "status": "Game Update",
+    "endTime": "2019-04-10T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_BuccaneerSBounty2019",
+    "name": "Buccaneer's Bounty",
+    "status": "Seasonal event",
+    "endTime": "2019-04-16T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2019-04-10T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v8_40",
+    "name": "Update v8.40",
+    "status": "Game Update",
+    "endTime": "2019-04-17T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_AvengersEndgame2019",
+    "name": "Avengers: Endgame",
+    "status": "Limited-time mode",
+    "endTime": "2019-04-25T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v8_50",
+    "name": "Update v8.50",
+    "status": "Game Update",
+    "endTime": "2019-04-25T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v8_51",
+    "name": "Update v8.51",
+    "status": "Game Update",
+    "endTime": "2019-05-02T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter1Season8",
+    "name": "Chapter 1 Season 8 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2019-05-09T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v9_00",
+    "name": "Update v9.00",
+    "status": "Game Update",
+    "endTime": "2019-05-09T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v9_01",
+    "name": "Update v9.01",
+    "status": "Game Update",
+    "endTime": "2019-05-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_JohnWick2019",
+    "name": "John Wick",
+    "status": "Item Shop",
+    "endTime": "2019-05-17T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_WickSBounty2019",
+    "name": "Wick's Bounty",
+    "status": "Seasonal event",
+    "endTime": "2019-05-19T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2019-05-16T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_AirJordan2019",
+    "name": "Air Jordan",
+    "status": "Downtown Drop",
+    "endTime": "2019-05-22T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v9_10",
+    "name": "Update v9.10",
+    "status": "Game Update",
+    "endTime": "2019-05-22T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_DowntownDrop2019",
+    "name": "Downtown Drop",
+    "status": "Seasonal event",
+    "endTime": "2019-06-04T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2019-05-22T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v9_20",
+    "name": "Update v9.20",
+    "status": "Game Update",
+    "endTime": "2019-06-06T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v9_21",
+    "name": "Update v9.21",
+    "status": "Game Update",
+    "endTime": "2019-06-12T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v9_30",
+    "name": "Update v9.30",
+    "status": "Game Update",
+    "endTime": "2019-06-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_HordeRush2019",
+    "name": "Horde Rush",
+    "status": "Seasonal event",
+    "endTime": "2019-06-19T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2019-06-13T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_14DaysOfSummer2019",
+    "name": "14 Days of Summer",
+    "status": "Seasonal event",
+    "endTime": "2019-07-15T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2019-06-25T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v9_40",
+    "name": "Update v9.40",
+    "status": "Game Update",
+    "endTime": "2019-07-17T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v9_41",
+    "name": "Update v9.41",
+    "status": "Game Update",
+    "endTime": "2019-07-23T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_StrangerThings2019",
+    "name": "Stranger Things",
+    "status": "Item Shop",
+    "endTime": "2019-07-25T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Comp_WorldCupDuos",
+    "name": "Fortnite World Cup: Duos Final",
+    "status": "Arthur Ashe Stadium, New York",
+    "endTime": "2019-07-27T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Comp_WorldCupSolo",
+    "name": "Fortnite World Cup: Solo Final",
+    "status": "Bugha wins $3 million, New York",
+    "endTime": "2019-07-28T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnite2NdBirthday2019",
+    "name": "Fortnite 2nd Birthday",
+    "status": "Seasonal event",
+    "endTime": "2019-07-31T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2019-07-25T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter1Season9",
+    "name": "Chapter 1 Season 9 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2019-08-01T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v10_00",
+    "name": "Update v10.00",
+    "status": "Game Update",
+    "endTime": "2019-08-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v10_10",
+    "name": "Update v10.10",
+    "status": "Game Update",
+    "endTime": "2019-08-14T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Borderlands32019",
+    "name": "Borderlands 3",
+    "status": "Welcome to Pandora",
+    "endTime": "2019-08-27T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v10_20",
+    "name": "Update v10.20",
+    "status": "Game Update",
+    "endTime": "2019-08-27T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_WelcomeToPandora2019",
+    "name": "Welcome to Pandora",
+    "status": "Seasonal event",
+    "endTime": "2019-09-10T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2019-08-27T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v10_30",
+    "name": "Update v10.30",
+    "status": "Game Update",
+    "endTime": "2019-09-11T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v10_31",
+    "name": "Update v10.31",
+    "status": "Game Update",
+    "endTime": "2019-09-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Batman2019",
+    "name": "Batman",
+    "status": "Gotham City comes to the island",
+    "endTime": "2019-09-21T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v10_40",
+    "name": "Update v10.40",
+    "status": "Game Update",
+    "endTime": "2019-09-25T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v10_41",
+    "name": "Update v10.41",
+    "status": "Game Update",
+    "endTime": "2019-10-02T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter1SeasonX",
+    "name": "Chapter 1 Season X Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2019-10-15T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v11_00",
+    "name": "Update v11.00",
+    "status": "Game Update",
+    "endTime": "2019-10-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v11_01",
+    "name": "Update v11.01",
+    "status": "Game Update",
+    "endTime": "2019-10-22T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnitemares20192019",
+    "name": "Fortnitemares 2019",
+    "status": "Seasonal event",
+    "endTime": "2019-11-05T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2019-10-29T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v11_11",
+    "name": "Update v11.11",
+    "status": "Game Update",
+    "endTime": "2019-11-13T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v11_20",
+    "name": "Update v11.20",
+    "status": "Game Update",
+    "endTime": "2019-11-20T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v11_21",
+    "name": "Update v11.21",
+    "status": "Game Update",
+    "endTime": "2019-12-04T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v11_30",
+    "name": "Update v11.30",
+    "status": "Game Update",
+    "endTime": "2019-12-12T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v11_31",
+    "name": "Update v11.31",
+    "status": "Game Update",
+    "endTime": "2019-12-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Winterfest20192019",
+    "name": "Winterfest 2019",
+    "status": "Seasonal event",
+    "endTime": "2020-01-07T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2019-12-17T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v11_40",
+    "name": "Update v11.40",
+    "status": "Game Update",
+    "endTime": "2020-01-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v11_50",
+    "name": "Update v11.50",
+    "status": "Game Update",
+    "endTime": "2020-02-05T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_LoveAndWar2020",
+    "name": "Love and War",
+    "status": "Seasonal event",
+    "endTime": "2020-02-17T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2020-02-05T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter2Season1",
+    "name": "Chapter 2 Season 1 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2020-02-20T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v12_00",
+    "name": "Update v12.00",
+    "status": "Game Update",
+    "endTime": "2020-02-20T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v12_10",
+    "name": "Update v12.10",
+    "status": "Game Update",
+    "endTime": "2020-03-03T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v12_20",
+    "name": "Update v12.20",
+    "status": "Game Update",
+    "endTime": "2020-03-17T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v12_21",
+    "name": "Update v12.21",
+    "status": "Game Update",
+    "endTime": "2020-03-24T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v12_30",
+    "name": "Update v12.30",
+    "status": "Game Update",
+    "endTime": "2020-03-31T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Deadpool2020",
+    "name": "Deadpool",
+    "status": "Secret Battle Pass skin",
+    "endTime": "2020-04-03T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v12_40",
+    "name": "Update v12.40",
+    "status": "Game Update",
+    "endTime": "2020-04-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v12_41",
+    "name": "Update v12.41",
+    "status": "Game Update",
+    "endTime": "2020-04-21T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v12_50",
+    "name": "Update v12.50",
+    "status": "Game Update",
+    "endTime": "2020-04-29T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v12_60",
+    "name": "Update v12.60",
+    "status": "Game Update",
+    "endTime": "2020-05-20T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Tenet2020",
+    "name": "Tenet",
+    "status": "Movie trailer in Party Royale",
+    "endTime": "2020-05-21T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v12_61",
+    "name": "Update v12.61",
+    "status": "Game Update",
+    "endTime": "2020-05-26T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter2Season2",
+    "name": "Chapter 2 Season 2 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2020-06-17T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v13_00",
+    "name": "Update v13.00",
+    "status": "Game Update",
+    "endTime": "2020-06-17T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_SpyGames2020",
+    "name": "Spy Games",
+    "status": "Seasonal event",
+    "endTime": "2020-06-17T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2020-03-17T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v13_20",
+    "name": "Update v13.20",
+    "status": "Game Update",
+    "endTime": "2020-06-30T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v13_30",
+    "name": "Update v13.30",
+    "status": "Game Update",
+    "endTime": "2020-07-21T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v13_40",
+    "name": "Update v13.40",
+    "status": "Game Update",
+    "endTime": "2020-08-05T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter2Season3",
+    "name": "Chapter 2 Season 3 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2020-08-27T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v14_00",
+    "name": "Update v14.00",
+    "status": "Game Update",
+    "endTime": "2020-08-27T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_SummerSplash2020",
+    "name": "Summer Splash",
+    "status": "Seasonal event",
+    "endTime": "2020-08-27T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2020-06-30T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v14_10",
+    "name": "Update v14.10",
+    "status": "Game Update",
+    "endTime": "2020-09-10T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v14_20",
+    "name": "Update v14.20",
+    "status": "Game Update",
+    "endTime": "2020-09-23T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnite3RdBirthday2020",
+    "name": "Fortnite 3rd Birthday",
+    "status": "Seasonal event",
+    "endTime": "2020-10-01T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2020-09-26T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v14_30",
+    "name": "Update v14.30",
+    "status": "Game Update",
+    "endTime": "2020-10-13T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v14_40",
+    "name": "Update v14.40",
+    "status": "Game Update",
+    "endTime": "2020-10-21T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Ghostbusters2020",
+    "name": "Ghostbusters",
+    "status": "Item Shop",
+    "endTime": "2020-10-25T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v14_50",
+    "name": "Update v14.50",
+    "status": "Game Update",
+    "endTime": "2020-11-03T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_FortnitemaresMidasRevenge2020",
+    "name": "Fortnitemares: Midas' Revenge",
+    "status": "Seasonal event",
+    "endTime": "2020-11-03T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2020-10-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v14_60",
+    "name": "Update v14.60",
+    "status": "Game Update",
+    "endTime": "2020-11-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_TheMandalorian2020",
+    "name": "The Mandalorian",
+    "status": "Battle Pass",
+    "endTime": "2020-12-02T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter2Season4",
+    "name": "Chapter 2 Season 4 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2020-12-02T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v15_00",
+    "name": "Update v15.00",
+    "status": "Game Update",
+    "endTime": "2020-12-02T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_KratosGodOfWar2020",
+    "name": "Kratos (God of War)",
+    "status": "Item Shop",
+    "endTime": "2020-12-04T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_MasterChiefHalo2020",
+    "name": "Master Chief (Halo)",
+    "status": "Item Shop",
+    "endTime": "2020-12-11T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v15_10",
+    "name": "Update v15.10",
+    "status": "Game Update",
+    "endTime": "2020-12-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_TheWalkingDead2020",
+    "name": "The Walking Dead",
+    "status": "Item Shop",
+    "endTime": "2020-12-17T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_OperationSnowdown2020",
+    "name": "Operation: Snowdown",
+    "status": "Seasonal event",
+    "endTime": "2021-01-05T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2020-12-18T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v15_20",
+    "name": "Update v15.20",
+    "status": "Game Update",
+    "endTime": "2021-01-13T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Predator2021",
+    "name": "Predator",
+    "status": "Battle Pass",
+    "endTime": "2021-01-20T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v15_21",
+    "name": "Update v15.21",
+    "status": "Game Update",
+    "endTime": "2021-01-20T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v15_30",
+    "name": "Update v15.30",
+    "status": "Game Update",
+    "endTime": "2021-02-02T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v15_40",
+    "name": "Update v15.40",
+    "status": "Game Update",
+    "endTime": "2021-02-16T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_HeartsWild2021",
+    "name": "Hearts Wild",
+    "status": "Seasonal event",
+    "endTime": "2021-02-17T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2021-02-08T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v15_50",
+    "name": "Update v15.50",
+    "status": "Game Update",
+    "endTime": "2021-03-02T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter2Season5",
+    "name": "Chapter 2 Season 5 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2021-03-16T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v16_00",
+    "name": "Update v16.00",
+    "status": "Game Update",
+    "endTime": "2021-03-16T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v16_10",
+    "name": "Update v16.10",
+    "status": "Game Update",
+    "endTime": "2021-03-30T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_SpringBreakout20212021",
+    "name": "Spring Breakout 2021",
+    "status": "Seasonal event",
+    "endTime": "2021-04-08T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2021-03-30T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v16_20",
+    "name": "Update v16.20",
+    "status": "Game Update",
+    "endTime": "2021-04-13T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v16_30",
+    "name": "Update v16.30",
+    "status": "Game Update",
+    "endTime": "2021-04-27T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v16_40",
+    "name": "Update v16.40",
+    "status": "Game Update",
+    "endTime": "2021-05-11T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v16_50",
+    "name": "Update v16.50",
+    "status": "Game Update",
+    "endTime": "2021-05-25T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_TheCrossover2021",
+    "name": "The Crossover",
+    "status": "Seasonal event",
+    "endTime": "2021-06-01T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2021-05-19T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter2Season6",
+    "name": "Chapter 2 Season 6 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2021-06-08T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v17_00",
+    "name": "Update v17.00",
+    "status": "Game Update",
+    "endTime": "2021-06-08T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v17_10",
+    "name": "Update v17.10",
+    "status": "Game Update",
+    "endTime": "2021-06-22T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_CosmicSummerCelebration2021",
+    "name": "Cosmic Summer Celebration",
+    "status": "Seasonal event",
+    "endTime": "2021-07-05T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2021-06-22T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v17_20",
+    "name": "Update v17.20",
+    "status": "Game Update",
+    "endTime": "2021-07-20T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v17_21",
+    "name": "Update v17.21",
+    "status": "Game Update",
+    "endTime": "2021-07-27T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v17_30",
+    "name": "Update v17.30",
+    "status": "Game Update",
+    "endTime": "2021-08-03T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v17_40",
+    "name": "Update v17.40",
+    "status": "Game Update",
+    "endTime": "2021-08-17T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v17_50",
+    "name": "Update v17.50",
+    "status": "Game Update",
+    "endTime": "2021-08-31T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter2Season7",
+    "name": "Chapter 2 Season 7 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2021-09-13T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v18_00",
+    "name": "Update v18.00",
+    "status": "Game Update",
+    "endTime": "2021-09-13T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v18_10",
+    "name": "Update v18.10",
+    "status": "Game Update",
+    "endTime": "2021-09-28T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnite4ThBirthday2021",
+    "name": "Fortnite 4th Birthday",
+    "status": "Seasonal event",
+    "endTime": "2021-09-28T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2021-09-24T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v18_20",
+    "name": "Update v18.20",
+    "status": "Game Update",
+    "endTime": "2021-10-12T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v18_21",
+    "name": "Update v18.21",
+    "status": "Game Update",
+    "endTime": "2021-10-19T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v18_30",
+    "name": "Update v18.30",
+    "status": "Game Update",
+    "endTime": "2021-10-26T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_FortnitemaresWrathOfTheCubeQueen2021",
+    "name": "Fortnitemares: Wrath of the Cube Queen",
+    "status": "Seasonal event",
+    "endTime": "2021-11-02T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2021-10-05T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v18_40",
+    "name": "Update v18.40",
+    "status": "Game Update",
+    "endTime": "2021-11-16T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_TheNindo2021",
+    "name": "The Nindo",
+    "status": "Seasonal event",
+    "endTime": "2021-11-22T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2021-11-17T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_SpiderMan2021",
+    "name": "Spider-Man",
+    "status": "Battle Pass",
+    "endTime": "2021-12-05T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter2Season8",
+    "name": "Chapter 2 Season 8 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2021-12-05T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v19_00",
+    "name": "Update v19.00",
+    "status": "Game Update",
+    "endTime": "2021-12-05T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_GearsOfWar2021",
+    "name": "Gears of War",
+    "status": "Item Shop",
+    "endTime": "2021-12-10T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v19_01",
+    "name": "Update v19.01",
+    "status": "Game Update",
+    "endTime": "2021-12-14T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_TheMatrix2021",
+    "name": "The Matrix",
+    "status": "Item Shop",
+    "endTime": "2021-12-21T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_BobaFett2021",
+    "name": "Boba Fett",
+    "status": "Item Shop",
+    "endTime": "2021-12-25T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_CobraKai2021",
+    "name": "Cobra Kai",
+    "status": "Item Shop",
+    "endTime": "2021-12-31T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Winterfest20212021",
+    "name": "Winterfest 2021",
+    "status": "Seasonal event",
+    "endTime": "2022-01-06T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2021-12-16T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_TornadoWeek2022",
+    "name": "Tornado Week",
+    "status": "Seasonal event",
+    "endTime": "2022-01-17T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2022-01-11T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v19_10",
+    "name": "Update v19.10",
+    "status": "Game Update",
+    "endTime": "2022-01-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v19_20",
+    "name": "Update v19.20",
+    "status": "Game Update",
+    "endTime": "2022-02-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v19_30",
+    "name": "Update v19.30",
+    "status": "Game Update",
+    "endTime": "2022-02-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Uncharted2022",
+    "name": "Uncharted",
+    "status": "Item Shop",
+    "endTime": "2022-02-18T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v19_40",
+    "name": "Update v19.40",
+    "status": "Game Update",
+    "endTime": "2022-03-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_DoctorStrange2022",
+    "name": "Doctor Strange",
+    "status": "Battle Pass",
+    "endTime": "2022-03-20T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter3Season1",
+    "name": "Chapter 3 Season 1 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2022-03-20T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v20_00",
+    "name": "Update v20.00",
+    "status": "Game Update",
+    "endTime": "2022-03-20T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v20_10",
+    "name": "Update v20.10",
+    "status": "Game Update",
+    "endTime": "2022-04-05T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v20_20",
+    "name": "Update v20.20",
+    "status": "Game Update",
+    "endTime": "2022-04-19T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_CovertOps2022",
+    "name": "Covert Ops",
+    "status": "Seasonal event",
+    "endTime": "2022-05-02T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2022-04-22T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v20_30",
+    "name": "Update v20.30",
+    "status": "Game Update",
+    "endTime": "2022-05-03T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v20_40",
+    "name": "Update v20.40",
+    "status": "Game Update",
+    "endTime": "2022-05-17T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_MayThe4Th20222022",
+    "name": "May the 4th 2022",
+    "status": "Seasonal event",
+    "endTime": "2022-05-17T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2022-05-03T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_DarthVader2022",
+    "name": "Darth Vader",
+    "status": "Battle Pass",
+    "endTime": "2022-06-05T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter3Season2",
+    "name": "Chapter 3 Season 2 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2022-06-05T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v21_00",
+    "name": "Update v21.00",
+    "status": "Game Update",
+    "endTime": "2022-06-05T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_IndianaJones2022",
+    "name": "Indiana Jones",
+    "status": "Battle Pass",
+    "endTime": "2022-06-06T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_AmongUs2022",
+    "name": "Among Us",
+    "status": "Item Shop",
+    "endTime": "2022-06-18T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v21_10",
+    "name": "Update v21.10",
+    "status": "Game Update",
+    "endTime": "2022-06-21T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_NarutoHiddenLeafSet2022",
+    "name": "Naruto (Hidden Leaf set)",
+    "status": "Item Shop",
+    "endTime": "2022-06-24T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v21_20",
+    "name": "Update v21.20",
+    "status": "Game Update",
+    "endTime": "2022-07-05T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v21_30",
+    "name": "Update v21.30",
+    "status": "Game Update",
+    "endTime": "2022-07-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_DragonBall2022",
+    "name": "Dragon Ball",
+    "status": "Item Shop and event",
+    "endTime": "2022-08-16T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v21_40",
+    "name": "Update v21.40",
+    "status": "Game Update",
+    "endTime": "2022-08-16T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v21_50",
+    "name": "Update v21.50",
+    "status": "Game Update",
+    "endTime": "2022-08-30T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_NoSweatSummer2022",
+    "name": "No Sweat Summer",
+    "status": "Seasonal event",
+    "endTime": "2022-09-01T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2022-08-16T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v21_51",
+    "name": "Update v21.51",
+    "status": "Game Update",
+    "endTime": "2022-09-07T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter3Season3",
+    "name": "Chapter 3 Season 3 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2022-09-18T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v22_00",
+    "name": "Update v22.00",
+    "status": "Game Update",
+    "endTime": "2022-09-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v22_10",
+    "name": "Update v22.10",
+    "status": "Game Update",
+    "endTime": "2022-10-04T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v22_20",
+    "name": "Update v22.20",
+    "status": "Game Update",
+    "endTime": "2022-10-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v22_30",
+    "name": "Update v22.30",
+    "status": "Game Update",
+    "endTime": "2022-11-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnitemares20222022",
+    "name": "Fortnitemares 2022",
+    "status": "Seasonal event",
+    "endTime": "2022-11-01T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2022-10-18T14:00:00Z"
+  },
+  {
+    "id": "History_Comp_FNCSInvitational2022",
+    "name": "FNCS Invitational 2022",
+    "status": "LAN in Raleigh, North Carolina",
+    "endTime": "2022-11-13T22:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v22_40",
+    "name": "Update v22.40",
+    "status": "Game Update",
+    "endTime": "2022-11-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_BigBattle2022",
+    "name": "Big Battle",
+    "status": "Seasonal event",
+    "endTime": "2022-12-03T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2022-11-15T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter3Season4",
+    "name": "Chapter 3 Season 4 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2022-12-04T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v23_00",
+    "name": "Update v23.00",
+    "status": "Game Update",
+    "endTime": "2022-12-04T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v23_10",
+    "name": "Update v23.10",
+    "status": "Game Update",
+    "endTime": "2022-12-13T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_MyHeroAcademia2022",
+    "name": "My Hero Academia",
+    "status": "Item Shop",
+    "endTime": "2022-12-16T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Winterfest20222022",
+    "name": "Winterfest 2022",
+    "status": "Seasonal event",
+    "endTime": "2023-01-03T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2022-12-13T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v23_20",
+    "name": "Update v23.20",
+    "status": "Game Update",
+    "endTime": "2023-01-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_DragonBallGohanAndPiccolo2023",
+    "name": "Dragon Ball (Gohan and Piccolo)",
+    "status": "Item Shop",
+    "endTime": "2023-01-31T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v23_30",
+    "name": "Update v23.30",
+    "status": "Game Update",
+    "endTime": "2023-01-31T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_TheWitcher2023",
+    "name": "The Witcher",
+    "status": "Battle Pass",
+    "endTime": "2023-02-07T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v23_40",
+    "name": "Update v23.40",
+    "status": "Game Update",
+    "endTime": "2023-02-14T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v23_50",
+    "name": "Update v23.50",
+    "status": "Game Update",
+    "endTime": "2023-02-28T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_MostWanted2023",
+    "name": "Most Wanted",
+    "status": "Seasonal event",
+    "endTime": "2023-02-28T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2023-02-02T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter4Season1",
+    "name": "Chapter 4 Season 1 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2023-03-10T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v24_00",
+    "name": "Update v24.00",
+    "status": "Game Update",
+    "endTime": "2023-03-10T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v24_01",
+    "name": "Update v24.01",
+    "status": "Game Update",
+    "endTime": "2023-03-20T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v24_10",
+    "name": "Update v24.10",
+    "status": "Game Update",
+    "endTime": "2023-03-29T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_AttackOnTitan2023",
+    "name": "Attack on Titan",
+    "status": "Battle Pass",
+    "endTime": "2023-04-11T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v24_20",
+    "name": "Update v24.20",
+    "status": "Game Update",
+    "endTime": "2023-04-11T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_SpringBreakout20232023",
+    "name": "Spring Breakout 2023",
+    "status": "Seasonal event",
+    "endTime": "2023-04-11T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2023-03-23T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_LanternFest20232023",
+    "name": "Lantern Fest 2023",
+    "status": "Seasonal event",
+    "endTime": "2023-04-21T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2023-03-22T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Coachella20232023",
+    "name": "Coachella 2023",
+    "status": "Seasonal event",
+    "endTime": "2023-04-28T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2023-04-13T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_StarWarsAnakinPadmeMaul2023",
+    "name": "Star Wars (Anakin, Padme, Maul)",
+    "status": "Find the Force",
+    "endTime": "2023-05-02T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v24_30",
+    "name": "Update v24.30",
+    "status": "Game Update",
+    "endTime": "2023-05-02T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v24_40",
+    "name": "Update v24.40",
+    "status": "Game Update",
+    "endTime": "2023-05-17T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_FindTheForce2023",
+    "name": "Find the Force",
+    "status": "Seasonal event",
+    "endTime": "2023-05-23T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2023-05-02T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Transformers2023",
+    "name": "Transformers",
+    "status": "Battle Pass",
+    "endTime": "2023-06-09T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter4Season2",
+    "name": "Chapter 4 Season 2 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2023-06-09T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v25_00",
+    "name": "Update v25.00",
+    "status": "Game Update",
+    "endTime": "2023-06-09T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v25_10",
+    "name": "Update v25.10",
+    "status": "Game Update",
+    "endTime": "2023-06-20T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v25_11",
+    "name": "Update v25.11",
+    "status": "Game Update",
+    "endTime": "2023-06-27T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_SummerEscape2023",
+    "name": "Summer Escape",
+    "status": "Seasonal event",
+    "endTime": "2023-07-18T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2023-07-04T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Futurama2023",
+    "name": "Futurama",
+    "status": "Item Shop",
+    "endTime": "2023-07-26T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v25_20",
+    "name": "Update v25.20",
+    "status": "Game Update",
+    "endTime": "2023-07-26T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v25_30",
+    "name": "Update v25.30",
+    "status": "Game Update",
+    "endTime": "2023-08-08T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter4Season3",
+    "name": "Chapter 4 Season 3 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2023-08-25T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v26_00",
+    "name": "Update v26.00",
+    "status": "Game Update",
+    "endTime": "2023-08-25T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_BreakTheCurse2023",
+    "name": "Break the Curse",
+    "status": "Seasonal event",
+    "endTime": "2023-08-25T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2023-08-08T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v26_10",
+    "name": "Update v26.10",
+    "status": "Game Update",
+    "endTime": "2023-09-12T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v26_20",
+    "name": "Update v26.20",
+    "status": "Game Update",
+    "endTime": "2023-09-26T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v26_30",
+    "name": "Update v26.30",
+    "status": "Game Update",
+    "endTime": "2023-10-10T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Comp_FNCSGlobal2023",
+    "name": "FNCS Global Championship 2023",
+    "status": "LAN in Copenhagen, Denmark",
+    "endTime": "2023-10-15T18:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter4Season4",
+    "name": "Chapter 4 Season 4 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2023-11-03T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v27_00",
+    "name": "Update v27.00",
+    "status": "Game Update",
+    "endTime": "2023-11-03T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnitemares20232023",
+    "name": "Fortnitemares 2023",
+    "status": "Seasonal event",
+    "endTime": "2023-11-03T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2023-10-10T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_ElevenStrangerThings2023",
+    "name": "Eleven (Stranger Things)",
+    "status": "Item Shop",
+    "endTime": "2023-11-06T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v27_10",
+    "name": "Update v27.10",
+    "status": "Game Update",
+    "endTime": "2023-11-14T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v27_11",
+    "name": "Update v27.11",
+    "status": "Game Update",
+    "endTime": "2023-11-21T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Invincible2023",
+    "name": "Invincible",
+    "status": "Item Shop",
+    "endTime": "2023-11-25T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_FamilyGuyPeterGriffin2023",
+    "name": "Family Guy (Peter Griffin)",
+    "status": "Battle Pass",
+    "endTime": "2023-12-03T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_FortniteOg",
+    "name": "Fortnite OG Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2023-12-03T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v28_00",
+    "name": "Update v28.00",
+    "status": "Game Update",
+    "endTime": "2023-12-03T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_LegoFortnite2023",
+    "name": "LEGO Fortnite",
+    "status": "New LEGO game mode",
+    "endTime": "2023-12-07T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v28_01",
+    "name": "Update v28.01",
+    "status": "Game Update",
+    "endTime": "2023-12-07T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_TeenageMutantNinjaTurtles2023",
+    "name": "Teenage Mutant Ninja Turtles",
+    "status": "Item Shop",
+    "endTime": "2023-12-15T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v28_01_01",
+    "name": "Update v28.01.01",
+    "status": "Game Update",
+    "endTime": "2023-12-19T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Winterfest20232023",
+    "name": "Winterfest 2023",
+    "status": "Seasonal event",
+    "endTime": "2024-01-02T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2023-12-14T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v28_10",
+    "name": "Update v28.10",
+    "status": "Game Update",
+    "endTime": "2024-01-23T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v28_20",
+    "name": "Update v28.20",
+    "status": "Game Update",
+    "endTime": "2024-02-07T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v28_30",
+    "name": "Update v28.30",
+    "status": "Game Update",
+    "endTime": "2024-02-22T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Cowabunga2024",
+    "name": "Cowabunga",
+    "status": "Seasonal event",
+    "endTime": "2024-02-27T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2024-02-03T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter5Season1",
+    "name": "Chapter 5 Season 1 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2024-03-08T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v29_00",
+    "name": "Update v29.00",
+    "status": "Game Update",
+    "endTime": "2024-03-08T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v29_01",
+    "name": "Update v29.01",
+    "status": "Game Update",
+    "endTime": "2024-03-19T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v29_10",
+    "name": "Update v29.10",
+    "status": "Game Update",
+    "endTime": "2024-03-26T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_AvatarTheLastAirbender2024",
+    "name": "Avatar: The Last Airbender",
+    "status": "Elements event",
+    "endTime": "2024-04-02T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_RiseOfMidas2024",
+    "name": "Rise of Midas",
+    "status": "Seasonal event",
+    "endTime": "2024-04-02T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2024-03-19T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v29_20",
+    "name": "Update v29.20",
+    "status": "Game Update",
+    "endTime": "2024-04-09T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_LanternFest20242024",
+    "name": "Lantern Fest 2024",
+    "status": "Seasonal event",
+    "endTime": "2024-04-10T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2024-03-10T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v29_30",
+    "name": "Update v29.30",
+    "status": "Game Update",
+    "endTime": "2024-04-23T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_StarWarsLukeChewbaccaLando2024",
+    "name": "Star Wars (Luke, Chewbacca, Lando)",
+    "status": "Item Shop",
+    "endTime": "2024-05-03T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v29_40",
+    "name": "Update v29.40",
+    "status": "Game Update",
+    "endTime": "2024-05-03T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Elements2024",
+    "name": "Elements",
+    "status": "Seasonal event",
+    "endTime": "2024-05-03T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2024-04-12T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_FortniteXStarWars20242024",
+    "name": "Fortnite x Star Wars 2024",
+    "status": "Seasonal event",
+    "endTime": "2024-05-14T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2024-05-03T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Fallout2024",
+    "name": "Fallout",
+    "status": "Battle Pass",
+    "endTime": "2024-05-24T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter5Season2",
+    "name": "Chapter 5 Season 2 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2024-05-24T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v30_00",
+    "name": "Update v30.00",
+    "status": "Game Update",
+    "endTime": "2024-05-24T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v30_10",
+    "name": "Update v30.10",
+    "status": "Game Update",
+    "endTime": "2024-06-13T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v30_20",
+    "name": "Update v30.20",
+    "status": "Game Update",
+    "endTime": "2024-06-22T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_PiratesOfTheCaribbean2024",
+    "name": "Pirates of the Caribbean",
+    "status": "Cursed Sails",
+    "endTime": "2024-07-17T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v30_30",
+    "name": "Update v30.30",
+    "status": "Game Update",
+    "endTime": "2024-07-23T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_DeadpoolWolverine2024",
+    "name": "Deadpool & Wolverine",
+    "status": "Item Shop",
+    "endTime": "2024-07-27T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_SummerRoadTrip2024",
+    "name": "Summer Road Trip",
+    "status": "Seasonal event",
+    "endTime": "2024-07-31T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2024-07-23T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v30_40",
+    "name": "Update v30.40",
+    "status": "Game Update",
+    "endTime": "2024-08-06T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_AllSweatSummer2024",
+    "name": "All Sweat Summer",
+    "status": "Seasonal event",
+    "endTime": "2024-08-06T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2024-07-04T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_CursedSails2024",
+    "name": "Cursed Sails",
+    "status": "Seasonal event",
+    "endTime": "2024-08-06T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2024-07-19T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_DragonBallSuper2024",
+    "name": "Dragon Ball Super",
+    "status": "Item Shop",
+    "endTime": "2024-08-10T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter5Season3",
+    "name": "Chapter 5 Season 3 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2024-08-16T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v31_00",
+    "name": "Update v31.00",
+    "status": "Game Update",
+    "endTime": "2024-08-16T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v31_10",
+    "name": "Update v31.10",
+    "status": "Game Update",
+    "endTime": "2024-09-04T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Comp_FNCSGlobal2024",
+    "name": "FNCS Global Championship 2024",
+    "status": "LAN in Fort Worth, Texas",
+    "endTime": "2024-09-08T23:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v31_20",
+    "name": "Update v31.20",
+    "status": "Game Update",
+    "endTime": "2024-09-17T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_ChampionsRoad2024",
+    "name": "Champions Road",
+    "status": "Seasonal event",
+    "endTime": "2024-09-29T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2024-08-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v31_30",
+    "name": "Update v31.30",
+    "status": "Game Update",
+    "endTime": "2024-10-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnite7ThBirthday2024",
+    "name": "Fortnite 7th Birthday",
+    "status": "Seasonal event",
+    "endTime": "2024-10-01T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2024-09-24T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v31_40",
+    "name": "Update v31.40",
+    "status": "Game Update",
+    "endTime": "2024-10-12T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v31_41",
+    "name": "Update v31.41",
+    "status": "Game Update",
+    "endTime": "2024-10-25T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnitemares20242024",
+    "name": "Fortnitemares 2024",
+    "status": "Seasonal event",
+    "endTime": "2024-11-01T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2024-10-12T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter5Season4",
+    "name": "Chapter 5 Season 4 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2024-11-02T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v32_00",
+    "name": "Update v32.00",
+    "status": "Game Update",
+    "endTime": "2024-11-02T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v32_10",
+    "name": "Update v32.10",
+    "status": "Game Update",
+    "endTime": "2024-11-14T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v32_11",
+    "name": "Update v32.11",
+    "status": "Game Update",
+    "endTime": "2024-11-21T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter2Remix",
+    "name": "Chapter 2 Remix Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2024-12-01T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v33_00",
+    "name": "Update v33.00",
+    "status": "Game Update",
+    "endTime": "2024-12-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_SpiderVerse2024",
+    "name": "Spider-Verse",
+    "status": "Item Shop",
+    "endTime": "2024-12-07T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v33_10",
+    "name": "Update v33.10",
+    "status": "Game Update",
+    "endTime": "2024-12-10T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v33_11",
+    "name": "Update v33.11",
+    "status": "Game Update",
+    "endTime": "2024-12-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Cyberpunk20772024",
+    "name": "Cyberpunk 2077",
+    "status": "Item Shop",
+    "endTime": "2024-12-24T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Winterfest20242024",
+    "name": "Winterfest 2024",
+    "status": "Seasonal event",
+    "endTime": "2025-01-07T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2024-12-18T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v33_20",
+    "name": "Update v33.20",
+    "status": "Game Update",
+    "endTime": "2025-01-14T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_GodzillaAndKong2025",
+    "name": "Godzilla and Kong",
+    "status": "Titan Takedown",
+    "endTime": "2025-01-17T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v33_30",
+    "name": "Update v33.30",
+    "status": "Game Update",
+    "endTime": "2025-01-31T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_TitanTakedown2025",
+    "name": "Titan Takedown",
+    "status": "Seasonal event",
+    "endTime": "2025-01-31T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2025-01-17T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_JujutsuKaisen2025",
+    "name": "Jujutsu Kaisen",
+    "status": "Item Shop",
+    "endTime": "2025-02-08T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_IronMan2025",
+    "name": "Iron Man",
+    "status": "Item Shop",
+    "endTime": "2025-02-14T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Avatar2025",
+    "name": "Avatar",
+    "status": "Item Shop",
+    "endTime": "2025-02-15T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Story_Confrontation",
+    "name": "The Confrontation",
+    "status": "Chapter 6 Season 1 story moment",
+    "endTime": "2025-02-15T19:00:00Z",
+    "category": "Story Moments",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_MortalKombat2025",
+    "name": "Mortal Kombat",
+    "status": "Battle Pass",
+    "endTime": "2025-02-21T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter6Season1",
+    "name": "Chapter 6 Season 1 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2025-02-21T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v34_00",
+    "name": "Update v34.00",
+    "status": "Game Update",
+    "endTime": "2025-02-21T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_CowboyBebop2025",
+    "name": "Cowboy Bebop",
+    "status": "Item Shop",
+    "endTime": "2025-02-27T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v34_10",
+    "name": "Update v34.10",
+    "status": "Game Update",
+    "endTime": "2025-03-11T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v34_20",
+    "name": "Update v34.20",
+    "status": "Game Update",
+    "endTime": "2025-03-25T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v34_21",
+    "name": "Update v34.21",
+    "status": "Game Update",
+    "endTime": "2025-04-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_TheGetaway2025",
+    "name": "The Getaway",
+    "status": "Seasonal event",
+    "endTime": "2025-04-01T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2025-03-11T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v34_30",
+    "name": "Update v34.30",
+    "status": "Game Update",
+    "endTime": "2025-04-08T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_AdventureTime2025",
+    "name": "Adventure Time",
+    "status": "Item Shop",
+    "endTime": "2025-04-12T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_KlassicKombat2025",
+    "name": "Klassic Kombat",
+    "status": "Seasonal event",
+    "endTime": "2025-04-15T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2025-04-01T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v34_40",
+    "name": "Update v34.40",
+    "status": "Game Update",
+    "endTime": "2025-04-22T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Story_DaigosFate",
+    "name": "Daigo's Fate",
+    "status": "Chapter 6 Season 2 story moment",
+    "endTime": "2025-04-30T18:00:00Z",
+    "category": "Story Moments",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter6Season2",
+    "name": "Chapter 6 Season 2 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2025-05-02T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v35_00",
+    "name": "Update v35.00",
+    "status": "Game Update",
+    "endTime": "2025-05-02T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v35_10",
+    "name": "Update v35.10",
+    "status": "Game Update",
+    "endTime": "2025-05-16T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v35_20",
+    "name": "Update v35.20",
+    "status": "Game Update",
+    "endTime": "2025-05-29T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Superman2025",
+    "name": "Superman",
+    "status": "Battle Pass",
+    "endTime": "2025-06-07T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v36_00",
+    "name": "Update v36.00",
+    "status": "Game Update",
+    "endTime": "2025-06-07T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_GalacticBattle",
+    "name": "Galactic Battle Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2025-06-07T16:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v36_10",
+    "name": "Update v36.10",
+    "status": "Game Update",
+    "endTime": "2025-06-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_14DaysOfSummer20252025",
+    "name": "14 Days of Summer 2025",
+    "status": "Seasonal event",
+    "endTime": "2025-07-08T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2025-06-24T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v36_20",
+    "name": "Update v36.20",
+    "status": "Game Update",
+    "endTime": "2025-07-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v36_30",
+    "name": "Update v36.30",
+    "status": "Game Update",
+    "endTime": "2025-07-29T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter6Season3",
+    "name": "Chapter 6 Season 3 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2025-08-07T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v37_00",
+    "name": "Update v37.00",
+    "status": "Game Update",
+    "endTime": "2025-08-07T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_PartyUpSummerRoadTrip2025",
+    "name": "Party Up: Summer Road Trip",
+    "status": "Seasonal event",
+    "endTime": "2025-08-07T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2025-07-22T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v37_10",
+    "name": "Update v37.10",
+    "status": "Game Update",
+    "endTime": "2025-08-26T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Comp_FNCSGlobal2025",
+    "name": "FNCS Global Championship 2025",
+    "status": "LAN in Lyon, France",
+    "endTime": "2025-09-07T18:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v37_20",
+    "name": "Update v37.20",
+    "status": "Game Update",
+    "endTime": "2025-09-10T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v37_30",
+    "name": "Update v37.30",
+    "status": "Game Update",
+    "endTime": "2025-09-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v37_31",
+    "name": "Update v37.31",
+    "status": "Game Update",
+    "endTime": "2025-09-25T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnite8ThBirthday2025",
+    "name": "Fortnite 8th Birthday",
+    "status": "Seasonal event",
+    "endTime": "2025-09-30T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2025-09-23T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v37_40",
+    "name": "Update v37.40",
+    "status": "Game Update",
+    "endTime": "2025-10-02T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v37_50",
+    "name": "Update v37.50",
+    "status": "Game Update",
+    "endTime": "2025-10-09T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v37_51",
+    "name": "Update v37.51",
+    "status": "Game Update",
+    "endTime": "2025-10-22T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter6Season4",
+    "name": "Chapter 6 Season 4 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2025-11-01T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v38_00",
+    "name": "Update v38.00",
+    "status": "Game Update",
+    "endTime": "2025-11-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnitemares20252025",
+    "name": "Fortnitemares 2025",
+    "status": "Seasonal event",
+    "endTime": "2025-11-01T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2025-10-09T14:00:00Z"
+  },
+  {
+    "id": "History_Story_AlienOverlords",
+    "name": "Welcome, Our Alien Overlords",
+    "status": "The Simpsons mini season opener",
+    "endTime": "2025-11-01T18:00:00Z",
+    "category": "Story Moments",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v38_10",
+    "name": "Update v38.10",
+    "status": "Game Update",
+    "endTime": "2025-11-11T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v38_11",
+    "name": "Update v38.11",
+    "status": "Game Update",
+    "endTime": "2025-11-19T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_MartyMcflyBackToTheFuture2025",
+    "name": "Marty McFly (Back to the Future)",
+    "status": "Item Shop",
+    "endTime": "2025-11-29T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v39_00",
+    "name": "Update v39.00",
+    "status": "Game Update",
+    "endTime": "2025-11-29T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_FortniteXTheSimpsons",
+    "name": "Fortnite x The Simpsons Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2025-11-30T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_KillBill2025",
+    "name": "Kill Bill",
+    "status": "Item Shop",
+    "endTime": "2025-12-05T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v39_10",
+    "name": "Update v39.10",
+    "status": "Game Update",
+    "endTime": "2025-12-11T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v39_11",
+    "name": "Update v39.11",
+    "status": "Game Update",
+    "endTime": "2025-12-18T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_HarryPotter2025",
+    "name": "Harry Potter",
+    "status": "Item Shop",
+    "endTime": "2025-12-19T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Bleach2025",
+    "name": "BLEACH",
+    "status": "Item Shop",
+    "endTime": "2025-12-21T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Groot2025",
+    "name": "Groot",
+    "status": "Item Shop",
+    "endTime": "2025-12-28T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_PulpFiction2025",
+    "name": "Pulp Fiction",
+    "status": "Item Shop",
+    "endTime": "2025-12-31T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Winterfest20252025",
+    "name": "Winterfest 2025",
+    "status": "Seasonal event",
+    "endTime": "2026-01-05T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2025-12-18T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_SouthPark2026",
+    "name": "South Park",
+    "status": "Item Shop",
+    "endTime": "2026-01-09T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v39_20",
+    "name": "Update v39.20",
+    "status": "Game Update",
+    "endTime": "2026-01-09T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_TheOffice2026",
+    "name": "The Office",
+    "status": "Item Shop",
+    "endTime": "2026-01-24T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v39_30",
+    "name": "Update v39.30",
+    "status": "Game Update",
+    "endTime": "2026-01-30T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v39_40",
+    "name": "Update v39.40",
+    "status": "Game Update",
+    "endTime": "2026-02-05T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_BornInChaos2026",
+    "name": "Born in Chaos",
+    "status": "Seasonal event",
+    "endTime": "2026-02-05T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2026-01-09T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_KpopDemonHunters2026",
+    "name": "KPop Demon Hunters",
+    "status": "Item Shop",
+    "endTime": "2026-02-07T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v39_50",
+    "name": "Update v39.50",
+    "status": "Game Update",
+    "endTime": "2026-02-19T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_SoloLeveling2026",
+    "name": "Solo Leveling",
+    "status": "Item Shop",
+    "endTime": "2026-02-21T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_LoveAndLegends2026",
+    "name": "Love and Legends",
+    "status": "Seasonal event",
+    "endTime": "2026-03-04T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2026-02-05T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v39_51",
+    "name": "Update v39.51",
+    "status": "Game Update",
+    "endTime": "2026-03-05T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_CaptainAmerica2026",
+    "name": "Captain America",
+    "status": "Battle Pass",
+    "endTime": "2026-03-19T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter7Season1",
+    "name": "Chapter 7 Season 1 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2026-03-19T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v40_00",
+    "name": "Update v40.00",
+    "status": "Game Update",
+    "endTime": "2026-03-19T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v40_10",
+    "name": "Update v40.10",
+    "status": "Game Update",
+    "endTime": "2026-04-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_AprilFools20262026",
+    "name": "April Fools 2026",
+    "status": "Seasonal event",
+    "endTime": "2026-04-02T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2026-04-01T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Overwatch2026",
+    "name": "Overwatch",
+    "status": "Item Shop",
+    "endTime": "2026-04-16T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v40_20",
+    "name": "Update v40.20",
+    "status": "Game Update",
+    "endTime": "2026-04-16T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v40_30",
+    "name": "Update v40.30",
+    "status": "Game Update",
+    "endTime": "2026-04-30T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_RivalsRockets2026",
+    "name": "Rivals & Rockets",
+    "status": "Seasonal event",
+    "endTime": "2026-04-30T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2026-04-17T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v40_40",
+    "name": "Update v40.40",
+    "status": "Game Update",
+    "endTime": "2026-05-14T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v40_41",
+    "name": "Update v40.41",
+    "status": "Game Update",
+    "endTime": "2026-05-28T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_CommunityDay2026",
+    "name": "Community Day",
+    "status": "Seasonal event",
+    "endTime": "2026-05-31T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2026-05-30T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_UnleashTheForce2026",
+    "name": "Unleash the Force",
+    "status": "Seasonal event",
+    "endTime": "2026-06-04T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2026-05-01T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_AnswerTheCall2026",
+    "name": "Answer the Call",
+    "status": "Seasonal event",
+    "endTime": "2026-06-05T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2026-05-14T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter7Season2",
+    "name": "Chapter 7 Season 2 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2026-06-06T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v41_00",
+    "name": "Update v41.00",
+    "status": "Game Update",
+    "endTime": "2026-06-06T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v41_10",
+    "name": "Update v41.10",
+    "status": "Game Update",
+    "endTime": "2026-06-25T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_GoneWild2026",
+    "name": "Gone Wild",
+    "status": "Seasonal event",
+    "endTime": "2026-07-09T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2026-06-25T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v41_20",
+    "name": "Update v41.20",
+    "status": "Game Update",
+    "endTime": "2026-07-16T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v41_30",
+    "name": "Update v41.30",
+    "status": "Game Update",
+    "endTime": "2026-07-30T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_HotBatSummer2026",
+    "name": "Hot Bat Summer",
+    "status": "Seasonal event",
+    "endTime": "2026-07-30T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2026-07-16T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_SonicTheHedgehog2026",
+    "name": "Sonic the Hedgehog",
+    "status": "Battle Pass",
+    "endTime": "2026-08-20T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter7Season3",
+    "name": "Chapter 7 Season 3 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2026-08-20T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v42_00",
+    "name": "Update v42.00",
+    "status": "Game Update",
+    "endTime": "2026-08-20T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v42_10",
+    "name": "Update v42.10",
+    "status": "Game Update",
+    "endTime": "2026-09-03T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_KingdomHearts2026",
+    "name": "Kingdom Hearts",
+    "status": "Item Shop",
+    "endTime": "2026-09-17T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v42_20",
+    "name": "Update v42.20",
+    "status": "Game Update",
+    "endTime": "2026-09-17T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Collab_Persona5Royal2026",
+    "name": "Persona 5 Royal",
+    "status": "Item Shop",
+    "endTime": "2026-09-25T00:00:00Z",
+    "category": "Collab",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Comp_FNCSGlobal2026",
+    "name": "FNCS Global Championship 2026",
+    "status": "Duos LAN in Antwerp, Belgium",
+    "endTime": "2026-09-27T18:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v42_30",
+    "name": "Update v42.30",
+    "status": "Game Update",
+    "endTime": "2026-10-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v42_40",
+    "name": "Update v42.40",
+    "status": "Game Update",
+    "endTime": "2026-10-15T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Story_OnePieceChest",
+    "name": "One Piece Chest Story Moment",
+    "status": "Reveals the One Piece collab",
+    "endTime": "2026-10-24T18:00:00Z",
+    "category": "Story Moments",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_Chapter7Season4",
+    "name": "Chapter 7 Season 4 Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2026-11-01T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v43_00",
+    "name": "Update v43.00",
+    "status": "Game Update",
+    "endTime": "2026-11-01T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Seasonal_Fortnitemares20262026",
+    "name": "Fortnitemares 2026",
+    "status": "Seasonal event",
+    "endTime": "2026-11-01T14:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z",
+    "startTime": "2026-10-01T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v43_10",
+    "name": "Update v43.10",
+    "status": "Game Update",
+    "endTime": "2026-11-12T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v43_11",
+    "name": "Update v43.11",
+    "status": "Game Update",
+    "endTime": "2026-11-24T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_SeasonEnd_TreasureHuntersMiniSeason",
+    "name": "Treasure Hunters (Mini Season) Ends",
+    "status": "Season and Battle Pass end",
+    "endTime": "2026-12-05T04:00:00Z",
+    "category": "Season Ends",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "History_Patch_v44_00",
+    "name": "Update v44.00",
+    "status": "Game Update",
+    "endTime": "2026-12-05T09:00:00Z",
+    "category": "Game Updates",
+    "accuracy": "confirmed",
+    "archivedAt": "2026-12-21T14:00:00Z"
   }
 ]
