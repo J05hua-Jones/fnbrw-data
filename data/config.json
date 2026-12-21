@@ -98,5 +98,22 @@
     "name": "Chapter 8 Season 1",
     "startsAt": "2026-12-06T08:00:00Z",
     "endsAt": "2027-04-04T07:00:00Z"
-  }
+  },
+  "seasons": [
+    {
+      "name": "Chapter 7 Season 3 (Runners)",
+      "startsAt": "2026-06-06T08:00:00Z",
+      "endsAt": "2026-08-19T08:00:00Z"
+    },
+    {
+      "name": "Chapter 7 Season 4 (Override)",
+      "startsAt": "2026-08-20T08:00:00Z",
+      "endsAt": "2026-10-31T20:00:00Z"
+    },
+    {
+      "name": "Treasure Hunters (C7M1)",
+      "startsAt": "2026-11-01T08:00:00Z",
+      "endsAt": "2026-12-05T08:00:00Z"
+    }
+  ]
 }
