@@ -5,12 +5,11 @@
   "dismissable": true,
   "newFeatures": [
     "Redesigned UI",
-    "New Event History Page"
+    "New Event History Page",
+    "New Public API"
   ],
   "bugFixes": [
     "Addressed an issue that prevented \"More Info\" cards from opening"
   ],
-  "removals": [
-    "Disabled public access to FNBRW API due to V4 changes."
-  ]
+  "removals": []
 }
