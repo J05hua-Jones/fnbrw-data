@@ -56,9 +56,9 @@
     "seasonalThemes": true
   },
   "maintenance": {
-    "enabled": false,
-    "title": "Site Unavailable",
-    "message": "We're sorry about the current unexpected downtime.",
+    "enabled": true,
+    "title": "FNBRW V4",
+    "message": "We're currently upgrading FNBRW to V4. It's a lot of work so FNBRW will be down for a few hours!\n\nWe're unsure how long downtime will last, but we're working as fast as we can.",
     "expectedBack": "",
     "checkSeconds": 60
   },
