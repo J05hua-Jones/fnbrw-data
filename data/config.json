@@ -48,7 +48,7 @@
     "translations": true,
     "autoTranslate": true,
     "historyPage": true,
-    "publicApi": false,
+    "publicApi": true,
     "liveTakeover": true,
     "seasonProgress": true,
     "shopTimer": true,
