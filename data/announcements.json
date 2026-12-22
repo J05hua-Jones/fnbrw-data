@@ -36,5 +36,17 @@
     "autoClose": false,
     "autoCloseSeconds": 0,
     "rememberDismissal": true
+  },
+  {
+    "id": "announcement-4",
+    "enabled": true,
+    "type": "warning",
+    "title": "FNBRW API",
+    "message": "The FNBRW API is currently unavailable for essential maintenance.",
+    "icon": "fa-bell",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "rememberDismissal": true
   }
 ]
