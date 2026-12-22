@@ -315,5 +315,12 @@
       "startsAt": "2017-10-25T08:00:00Z",
       "endsAt": "2017-12-14T08:00:00Z"
     }
-  ]
+  ],
+  "pages": {
+    "developers": {
+      "offline": true,
+      "title": "Something is coming...",
+      "message": "FNBRW API, Coming Soon"
+    }
+  }
 }
