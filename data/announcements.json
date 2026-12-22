@@ -1,7 +1,7 @@
 [
   {
     "id": "api-announcement-1",
-    "enabled": true,
+    "enabled": false,
     "type": "info",
     "title": "API Notice",
     "message": "We're conducting maintenance on our API today (Monday 21st December) API Disruption is expected for the reminder of the day.\n\nFNBRW Tracking Hub is also expected to suffer disruption.",
