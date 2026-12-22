@@ -69,7 +69,8 @@
   "settings": {
     "changeNoticeHours": 30,
     "refreshMinutes": 5,
-    "staleMinutes": 12
+    "staleMinutes": 6,
+    "archiveAfterDays": 2
   },
   "background": {
     "normal": {
@@ -325,5 +326,9 @@
       "title": "Something is coming...",
       "message": "FNBRW API, Coming Soon"
     }
+  },
+  "apiKeys": {
+    "limitKey": 100,
+    "limitNoKey": 10
   }
 }
