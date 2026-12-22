@@ -11,5 +11,19 @@
   "bugFixes": [
     "Addressed an issue that prevented \"More Info\" cards from opening"
   ],
-  "removals": []
+  "removals": [],
+  "api": [
+    {
+      "version": "v1.1",
+      "title": "Keys and limits",
+      "date": "2026-12-22",
+      "notes": "Added API Keys for higher usage limits"
+    },
+    {
+      "version": "v1.0",
+      "title": "Public API",
+      "date": "",
+      "notes": "Upcoming, events, categories, seasons and history files at /api/v1/."
+    }
+  ]
 }
