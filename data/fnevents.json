@@ -261,14 +261,6 @@
     "accuracy": "leaked"
   },
   {
-    "id": "GameUpdate_Patch_v44_20",
-    "name": "Update v44.20",
-    "status": "Game Update",
-    "endTime": "2027-01-08T09:00:00Z",
-    "category": "Game Updates",
-    "accuracy": "confirmed"
-  },
-  {
     "id": "GameMode_SeasonEnd_Countdown_InfiniteS1",
     "name": "Fortnite Infinite Season 1 / Battle Pass Ends",
     "status": "Battle Pass available through Mar 3",
@@ -279,7 +271,7 @@
   },
   {
     "id": "GameUpdate_Patch_v45_00",
-    "name": "Update v45.00",
+    "name": "v45.00",
     "status": "Game Update (likely Infinite Season 2 launch)",
     "endTime": "2027-03-04T09:00:00Z",
     "category": "Game Updates",
@@ -323,7 +315,7 @@
     "status": "Full lobby/menu UI overhaul \"coming soon\"",
     "endTime": null,
     "category": "Game Updates",
-    "accuracy": "leaked"
+    "accuracy": "confirmed"
   },
   {
     "name": "V44.20",
@@ -352,13 +344,6 @@
     "endTime": "2027-02-18T08:00:00Z",
     "accuracy": "confirmed",
     "id": "1797352634020"
-  },
-  {
-    "name": "V45.00",
-    "category": "Game Updates",
-    "endTime": "2027-03-03T08:00:00Z",
-    "accuracy": "confirmed",
-    "id": "1797352674385"
   },
   {
     "id": "Competitive_EU_SoloRankedCupBattleRoyale_20270104_Event3",
