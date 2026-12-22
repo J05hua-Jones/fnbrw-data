@@ -236,5 +236,17 @@
     "autoCloseSeconds": 0,
     "postedAt": "2026-12-20T22:41:43.209Z",
     "rememberDismissal": true
+  },
+  {
+    "id": "announcement-20",
+    "enabled": true,
+    "type": "info",
+    "title": "Welcome to FNBRW V4!",
+    "message": "Introducing FNBRW V4: A Sleeker, Faster, More colourful version of FNBRW! \n\nTo see what's new: Check out the changelog!",
+    "icon": "fa-bell",
+    "dismissable": true,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "rememberDismissal": true
   }
 ]
