@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T14:30:46.663Z",
+  "generatedAt": "2026-12-22T15:28:55.790Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -548,23 +548,6 @@
       "link": "https://tracking.fnbrw.com/?event=SeasonalEvent_Winterfest_End_2026"
     },
     {
-      "id": "GameUpdate_Patch_v44_20",
-      "name": "Update v44.20",
-      "category": "Game Updates",
-      "startTime": null,
-      "endTime": "2027-01-08T09:00:00Z",
-      "accuracy": "confirmed",
-      "status": "counting",
-      "delayed": false,
-      "endedEarly": false,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "https://tracking.fnbrw.com/?event=GameUpdate_Patch_v44_20"
-    },
-    {
       "id": "GameMode_SeasonEnd_Countdown_InfiniteS1",
       "name": "Fortnite Infinite Season 1 / Battle Pass Ends",
       "category": "Chapter 8",
@@ -583,7 +566,7 @@
     },
     {
       "id": "GameUpdate_Patch_v45_00",
-      "name": "Update v45.00",
+      "name": "v45.00",
       "category": "Game Updates",
       "startTime": null,
       "endTime": "2027-03-04T09:00:00Z",
@@ -672,7 +655,7 @@
       "category": "Game Updates",
       "startTime": null,
       "endTime": null,
-      "accuracy": "leaked",
+      "accuracy": "confirmed",
       "status": "undated",
       "delayed": false,
       "endedEarly": false,
@@ -750,23 +733,6 @@
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=1797352634020"
-    },
-    {
-      "id": "1797352674385",
-      "name": "V45.00",
-      "category": "Game Updates",
-      "startTime": null,
-      "endTime": "2027-03-03T08:00:00Z",
-      "accuracy": "confirmed",
-      "status": "counting",
-      "delayed": false,
-      "endedEarly": false,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "https://tracking.fnbrw.com/?event=1797352674385"
     },
     {
       "id": "Competitive_EU_SoloRankedCupBattleRoyale_20270104_Event3",

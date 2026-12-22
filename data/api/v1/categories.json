@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T14:30:46.663Z",
+  "generatedAt": "2026-12-22T15:28:55.790Z",
   "site": "https://tracking.fnbrw.com/",
   "categories": [
     {
@@ -48,8 +48,8 @@
     {
       "name": "Game Updates",
       "slug": "game-updates",
-      "events": 8,
-      "counting": 8
+      "events": 6,
+      "counting": 6
     }
   ]
 }
