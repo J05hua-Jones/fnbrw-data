@@ -63,9 +63,7 @@
     "checkSeconds": 60,
     "pages": [
       "tracking",
-      "history",
-      "developers",
-      "api"
+      "history"
     ]
   },
   "settings": {
