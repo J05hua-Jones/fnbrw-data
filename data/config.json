@@ -318,7 +318,6 @@
   ],
   "pages": {
     "developers": {
-      "offline": true,
       "title": "Something is coming...",
       "message": "FNBRW API, Coming Soon"
     }
