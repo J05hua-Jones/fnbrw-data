@@ -1,16 +1,16 @@
 {
-  "version": "3.1",
+  "version": "4.0",
   "enabled": true,
-  "title": "Update V3.1 Patchnotes",
+  "title": "Update V4.0 Patchnotes",
   "dismissable": true,
   "newFeatures": [
-    "UI Tweaks",
-    "Added Item Shop and Season Countdown to top of page.",
-    "Added Multi Language Support."
+    "Redesigned UI",
+    "New Event History Page"
   ],
   "bugFixes": [
-    "Fixed An Issue on Mobile that prevented countdowns with images from loading.",
-    "Re-added Tweet Ability."
+    "Addressed an issue that prevented \"More Info\" cards from opening"
   ],
-  "removals": []
+  "removals": [
+    "Disabled public access to FNBRW API due to V4 changes."
+  ]
 }
