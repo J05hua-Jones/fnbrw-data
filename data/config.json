@@ -328,7 +328,9 @@
     }
   },
   "apiKeys": {
-    "limitKey": 100,
-    "limitNoKey": 10
+    "limitNoKey": 10,
+    "price": "£1.99 a month",
+    "dayKey": 1950,
+    "limitKey": 950
   }
 }
