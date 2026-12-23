@@ -48,5 +48,17 @@
     "autoClose": false,
     "autoCloseSeconds": 0,
     "rememberDismissal": true
+  },
+  {
+    "id": "announcement-5",
+    "enabled": true,
+    "type": "error",
+    "title": "API Login",
+    "message": "We're investigating an issue that is preventing users from logging into their API Accounts. \n\nLogging into our API is currently unavailable.",
+    "icon": "fa-bell",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "rememberDismissal": false
   }
 ]
