@@ -235,16 +235,6 @@
     "accuracy": "leaked"
   },
   {
-    "id": "Competitive_EU_TriosCashCupBattleRoyale_20261220_Session2Round2",
-    "name": "Trios Cash Cup Battle Royale",
-    "status": "Session 2 Round 2 · 18:00–20:40 UTC (EU)",
-    "endTime": "2026-12-20T20:40:00Z",
-    "category": "Competitive",
-    "accuracy": "confirmed",
-    "startTime": "2026-12-20T18:00:00Z",
-    "location": "EU"
-  },
-  {
     "id": "LEGO_Odyssey_Doomed_EventEnd",
     "name": "LEGO Odyssey: DOOMED Event Ends",
     "status": "Doctor Doom's forces withdraw",
