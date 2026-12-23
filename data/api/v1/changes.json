@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T07:23:53.109Z",
+  "generatedAt": "2026-12-23T12:56:41.486Z",
   "site": "https://tracking.fnbrw.com/",
   "about": "What changed, newest first. Kept for 60 days.",
   "changes": [
+    {
+      "id": "2026-12-23t12-56-41-486z-ann-announcement-5",
+      "type": "announcement",
+      "at": "2026-12-23T12:56:41.486Z",
+      "event": null,
+      "announcement": {
+        "id": "announcement-5",
+        "type": "error",
+        "title": "API Login",
+        "text": "API Login: We're investigating an issue that is preventing users from logging into their API Accounts. Logging into our API is currently unavailable."
+      },
+      "from": null,
+      "to": null,
+      "text": "Announcement: API Login: We're investigating an issue that is preventing users from logging into their API Accounts. Logging into our API is currently unavailable."
+    },
     {
       "id": "2026-12-23t07-23-53-109z-competitive-eu-trioscashcupbattleroyale-20261220-sessio",
       "type": "removed",

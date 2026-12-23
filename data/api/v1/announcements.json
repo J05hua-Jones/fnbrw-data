@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T00:50:50.717Z",
+  "generatedAt": "2026-12-23T12:56:41.486Z",
   "site": "https://tracking.fnbrw.com/",
   "announcements": [
     {
@@ -19,6 +19,16 @@
       "title": "FNBRW API",
       "message": "The FNBRW API is currently unavailable for essential maintenance.",
       "text": "FNBRW API: The FNBRW API is currently unavailable for essential maintenance.",
+      "startDate": null,
+      "endDate": null,
+      "postedAt": null
+    },
+    {
+      "id": "announcement-5",
+      "type": "error",
+      "title": "API Login",
+      "message": "We're investigating an issue that is preventing users from logging into their API Accounts. \n\nLogging into our API is currently unavailable.",
+      "text": "API Login: We're investigating an issue that is preventing users from logging into their API Accounts. Logging into our API is currently unavailable.",
       "startDate": null,
       "endDate": null,
       "postedAt": null
