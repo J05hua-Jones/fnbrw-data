@@ -56,7 +56,7 @@
     "seasonalThemes": true
   },
   "maintenance": {
-    "enabled": true,
+    "enabled": false,
     "title": "FNBRW V4",
     "message": "We're currently upgrading FNBRW to V4. It's a lot of work so FNBRW will be down for a few hours!",
     "expectedBack": "2026-12-30T15:30:00Z",
