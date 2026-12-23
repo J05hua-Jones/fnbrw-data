@@ -1,14 +1,4 @@
-/*
- * FNBRW public API builder + history helpers.
- *
- * One file, two jobs:
- *  - In the browser (history page, widgets) it provides FNBRWHistory: season matching, outcomes and the
- *    event format the API uses, so the site and the API always agree.
- *  - In GitHub Actions (node .github/scripts/fnbrw-build-api.js) it reads your data files and writes the
- *    public API next to them, in <data folder>/api/v1/. Files only change when the data really changed.
- *
- * The admin page commits a copy of this file to your repository when you press "Set up the API".
- */
+
 (function (root) {
   'use strict';
 
@@ -191,7 +181,8 @@
         about: 'FNBRW Tracking Hub public API. Read-only JSON files, updated whenever the data changes. Work out live countdowns yourself from endTime; "status" is only correct at generatedAt.',
         endpoints: {
           events: 'events.json', upcoming: 'upcoming.json', categories: 'categories.json',
-          seasons: 'seasons.json', history: 'history.json'
+          seasons: 'seasons.json', history: 'history.json', changes: 'changes.json', announcements: 'announcements.json',
+          next: 'next', event: 'event/{id}', status: 'status', calendar: 'calendar.ics', rss: 'feed.xml'
         },
         counts: { events: all.length, upcoming: upcoming.length, history: history.length, seasons: seasons.length }
       }),
@@ -201,7 +192,63 @@
       'seasons.json': Object.assign({}, meta, { seasons: seasonOut }),
       'history.json': Object.assign({}, meta, { events: history })
     };
+    if (data.announcements !== undefined) files['announcements.json'] = Object.assign({}, meta, { announcements: announcementsOut(data.announcements) });
     return files;
+  }
+
+  /* Announcements that apps can show. Only enabled ones; startDate/endDate are kept so apps can tell what is on now. */
+  function stripHtml(t) { return String(t || '').replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/\s+/g, ' ').trim(); }
+  function announcementsOut(list) {
+    var arr = Array.isArray(list) ? list : (isObj(list) && Array.isArray(list.announcements) ? list.announcements : []);
+    return arr.filter(function (a) { return isObj(a) && a.enabled !== false && (a.title || a.message); }).map(function (a) {
+      var o = { id: String(a.id || slug(a.title || a.message)), type: a.type ? String(a.type) : 'info', title: a.title ? String(a.title) : null, message: a.message ? String(a.message) : null, text: stripHtml((a.title ? a.title + ': ' : '') + (a.message || '')) };
+      o.startDate = hasDate(a.startDate) ? a.startDate : null;
+      o.endDate = hasDate(a.endDate) ? a.endDate : null;
+      o.postedAt = hasDate(a.postedAt) ? a.postedAt : null;
+      if (a.buttonText && /^https:\/\//i.test(a.buttonUrl || '')) o.button = { text: String(a.buttonText), url: String(a.buttonUrl) };
+      if (/^https:\/\//i.test(a.imageUrl || '')) o.image = String(a.imageUrl);
+      return o;
+    });
+  }
+
+  /* What changed between two builds of events.json, for changes.json, the RSS feed and webhooks. */
+  var CHANGE_KEEP_DAYS = 60, CHANGE_KEEP_MAX = 300;
+  function when(iso) { if (!hasDate(iso)) return 'no date'; return new Date(iso).toISOString().replace('T', ' ').slice(0, 16) + ' UTC'; }
+  function brief(e) { return { id: e.id, name: e.name, category: e.category || null, endTime: e.endTime || null, accuracy: e.accuracy || null, link: e.link || null }; }
+  function diffEvents(prevList, nextList, at) {
+    var prev = {}, next = {}, out = [];
+    (Array.isArray(prevList) ? prevList : []).forEach(function (e) { if (e && e.id != null) prev[e.id] = e; });
+    (Array.isArray(nextList) ? nextList : []).forEach(function (e) { if (e && e.id != null) next[e.id] = e; });
+    var add = function (type, e, from, to, text) { out.push({ id: slug(at + '-' + e.id + '-' + type), type: type, at: at, event: brief(e), from: from === undefined ? null : from, to: to === undefined ? null : to, text: text }); };
+    Object.keys(next).forEach(function (id) {
+      var n = next[id], p = prev[id];
+      if (!p) { add('added', n, null, n.endTime, 'New: ' + n.name + (n.endTime ? ' (' + when(n.endTime) + ')' : '')); return; }
+      if (p.name !== n.name) add('renamed', n, p.name, n.name, 'Renamed: ' + p.name + ' is now ' + n.name);
+      if ((p.endTime || null) !== (n.endTime || null) && ms(p.endTime) !== ms(n.endTime)) {
+        if (!p.endTime) add('dated', n, null, n.endTime, n.name + ' now has a date: ' + when(n.endTime));
+        else if (!n.endTime) add('undated', n, p.endTime, null, n.name + ' no longer has a date (was ' + when(p.endTime) + ')');
+        else add('moved', n, p.endTime, n.endTime, n.name + ' moved from ' + when(p.endTime) + ' to ' + when(n.endTime));
+      }
+      if ((p.accuracy || null) !== (n.accuracy || null)) add('accuracy', n, p.accuracy || null, n.accuracy || null, n.name + ' is now ' + (n.accuracy || 'unlabelled') + (p.accuracy ? ' (was ' + p.accuracy + ')' : ''));
+      if (!p.delayed && n.delayed) add('delayed', n, false, true, n.name + ' is delayed');
+      if (!p.endedEarly && n.endedEarly) add('ended-early', n, false, true, n.name + ' ended early');
+    });
+    Object.keys(prev).forEach(function (id) { if (!next[id]) add('removed', prev[id], prev[id].endTime, null, 'Removed: ' + prev[id].name); });
+    return out;
+  }
+  function diffAnnouncements(prevList, nextList, at) {
+    var seen = {};
+    (Array.isArray(prevList) ? prevList : []).forEach(function (a) { if (a) seen[a.id] = 1; });
+    return (Array.isArray(nextList) ? nextList : []).filter(function (a) { return a && !seen[a.id]; }).map(function (a) {
+      return { id: slug(at + '-ann-' + a.id), type: 'announcement', at: at, event: null, announcement: { id: a.id, type: a.type, title: a.title, text: a.text }, from: null, to: null, text: 'Announcement: ' + a.text };
+    });
+  }
+  function mergeChanges(fresh, old, now) {
+    var cut = now - CHANGE_KEEP_DAYS * 86400000, seen = {};
+    return fresh.concat(Array.isArray(old) ? old : []).filter(function (c) {
+      if (!c || !c.id || seen[c.id] || !(ms(c.at) >= cut)) return false;
+      seen[c.id] = 1; return true;
+    }).slice(0, CHANGE_KEEP_MAX);
   }
 
   /* Ignore generatedAt (and statuses, which only drift with time) when deciding whether a file changed. */
@@ -213,7 +260,8 @@
     VERSION: VERSION, OUTCOMES: OUTCOMES, ACCURACY: ACCURACY,
     slug: slug, keyOf: keyOf, hasDate: hasDate,
     seasonsOf: seasonsOf, seasonFor: seasonFor, outcomeOf: outcomeOf, statusOf: statusOf,
-    normalize: normalize, historyList: historyList, seasonStats: seasonStats, buildAll: buildAll, stableText: stableText
+    normalize: normalize, historyList: historyList, seasonStats: seasonStats, buildAll: buildAll, stableText: stableText,
+    announcementsOut: announcementsOut, diffEvents: diffEvents, diffAnnouncements: diffAnnouncements, mergeChanges: mergeChanges
   };
 
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
@@ -232,12 +280,23 @@
     var repo = process.env.GITHUB_REPOSITORY || '';
     var branch = process.env.GITHUB_REF_NAME || 'main';
     var dataBase = process.env.DATA_BASE || (repo ? 'https://raw.githubusercontent.com/' + repo + '/' + branch + '/' + (dir ? dir.replace(/\/?$/, '/') : '') : '');
+    var now = Date.now();
     var files = buildAll(
-      { events: read('fnevents.json', []), archive: read('archive.json', []), config: read('config.json', {}) },
-      { dataBase: dataBase, siteUrl: process.env.SITE_URL || '' }
+      { events: read('fnevents.json', []), archive: read('archive.json', []), config: read('config.json', {}), announcements: read('announcements.json', []) },
+      { dataBase: dataBase, siteUrl: process.env.SITE_URL || '', now: now }
     );
     var outDir = path.join(dir, 'api', 'v' + VERSION);
     fs.mkdirSync(outDir, { recursive: true });
+    // changes.json: compare with the files from the last build. The first build records nothing (no flood of "New:").
+    var old = function (name) { var p = path.join(outDir, name); if (!fs.existsSync(p)) return null; try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch (e) { return null; } };
+    var prevEvents = old('events.json'), prevAnn = old('announcements.json'), prevChanges = old('changes.json');
+    var at = new Date(now).toISOString();
+    var fresh = [];
+    if (prevEvents && Array.isArray(prevEvents.events)) fresh = fresh.concat(diffEvents(prevEvents.events, files['events.json'].events, at));
+    if (prevAnn && Array.isArray(prevAnn.announcements) && files['announcements.json']) fresh = fresh.concat(diffAnnouncements(prevAnn.announcements, files['announcements.json'].announcements, at));
+    var merged = mergeChanges(fresh, prevChanges && prevChanges.changes, now);
+    files['changes.json'] = { version: VERSION, generatedAt: at, site: process.env.SITE_URL || null, about: 'What changed, newest first. Kept for ' + CHANGE_KEEP_DAYS + ' days.', changes: merged };
+    if (fresh.length) console.log('Changes: ' + fresh.map(function (c) { return c.text; }).join(' | '));
     var changed = [];
     Object.keys(files).forEach(function (name) {
       var p = path.join(outDir, name);
