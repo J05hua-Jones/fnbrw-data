@@ -331,6 +331,7 @@
     "limitNoKey": 10,
     "price": "£1.99 a month",
     "dayKey": 1950,
-    "limitKey": 950
+    "limitKey": 950,
+    "limitPaid": 1500
   }
 }
