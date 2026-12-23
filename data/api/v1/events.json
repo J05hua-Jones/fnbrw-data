@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T15:28:55.790Z",
+  "generatedAt": "2026-12-23T07:23:53.109Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -495,23 +495,6 @@
       "image": null,
       "season": null,
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_Porsche911TurboRLE"
-    },
-    {
-      "id": "Competitive_EU_TriosCashCupBattleRoyale_20261220_Session2Round2",
-      "name": "Trios Cash Cup Battle Royale",
-      "category": "Competitive",
-      "startTime": "2026-12-20T18:00:00Z",
-      "endTime": "2026-12-20T20:40:00Z",
-      "accuracy": "confirmed",
-      "status": "ended",
-      "delayed": false,
-      "endedEarly": false,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosCashCupBattleRoyale_20261220_Session2Round2"
     },
     {
       "id": "LEGO_Odyssey_Doomed_EventEnd",

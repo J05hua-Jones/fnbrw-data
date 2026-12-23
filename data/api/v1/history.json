@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T14:30:46.663Z",
+  "generatedAt": "2026-12-23T07:23:53.109Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -25,7 +25,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-23T03:10:57Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_S44_SantaPeterCup_EU",

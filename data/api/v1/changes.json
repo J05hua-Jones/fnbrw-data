@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T00:50:50.717Z",
+  "generatedAt": "2026-12-23T07:23:53.109Z",
   "site": "https://tracking.fnbrw.com/",
   "about": "What changed, newest first. Kept for 60 days.",
-  "changes": []
+  "changes": [
+    {
+      "id": "2026-12-23t07-23-53-109z-competitive-eu-trioscashcupbattleroyale-20261220-sessio",
+      "type": "removed",
+      "at": "2026-12-23T07:23:53.109Z",
+      "event": {
+        "id": "Competitive_EU_TriosCashCupBattleRoyale_20261220_Session2Round2",
+        "name": "Trios Cash Cup Battle Royale",
+        "category": "Competitive",
+        "endTime": "2026-12-20T20:40:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosCashCupBattleRoyale_20261220_Session2Round2"
+      },
+      "from": "2026-12-20T20:40:00Z",
+      "to": null,
+      "text": "Removed: Trios Cash Cup Battle Royale"
+    }
+  ]
 }

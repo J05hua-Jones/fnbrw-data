@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T15:28:55.790Z",
+  "generatedAt": "2026-12-23T07:23:53.109Z",
   "site": "https://tracking.fnbrw.com/",
   "categories": [
     {
@@ -34,12 +34,6 @@
       "counting": 25
     },
     {
-      "name": "Competitive",
-      "slug": "competitive",
-      "events": 131,
-      "counting": 130
-    },
-    {
       "name": "Seasonal Event",
       "slug": "seasonal-event",
       "events": 1,
@@ -50,6 +44,12 @@
       "slug": "game-updates",
       "events": 6,
       "counting": 6
+    },
+    {
+      "name": "Competitive",
+      "slug": "competitive",
+      "events": 130,
+      "counting": 130
     }
   ]
 }
