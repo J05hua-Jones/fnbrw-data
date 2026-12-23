@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T15:28:55.790Z",
+  "generatedAt": "2026-12-23T00:50:50.717Z",
   "site": "https://tracking.fnbrw.com/",
   "about": "FNBRW Tracking Hub public API. Read-only JSON files, updated whenever the data changes. Work out live countdowns yourself from endTime; \"status\" is only correct at generatedAt.",
   "endpoints": {
@@ -8,7 +8,14 @@
     "upcoming": "upcoming.json",
     "categories": "categories.json",
     "seasons": "seasons.json",
-    "history": "history.json"
+    "history": "history.json",
+    "changes": "changes.json",
+    "announcements": "announcements.json",
+    "next": "next",
+    "event": "event/{id}",
+    "status": "status",
+    "calendar": "calendar.ics",
+    "rss": "feed.xml"
   },
   "counts": {
     "events": 173,

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-23T00:50:50.717Z",
+  "site": "https://tracking.fnbrw.com/",
+  "announcements": [
+    {
+      "id": "announcement-20",
+      "type": "info",
+      "title": "Welcome to FNBRW V4!",
+      "message": "Introducing FNBRW V4: A Sleeker, Faster, More colourful version of FNBRW! \n\nTo see what's new: Check out the changelog!",
+      "text": "Welcome to FNBRW V4!: Introducing FNBRW V4: A Sleeker, Faster, More colourful version of FNBRW! To see what's new: Check out the changelog!",
+      "startDate": null,
+      "endDate": null,
+      "postedAt": null
+    },
+    {
+      "id": "announcement-4",
+      "type": "warning",
+      "title": "FNBRW API",
+      "message": "The FNBRW API is currently unavailable for essential maintenance.",
+      "text": "FNBRW API: The FNBRW API is currently unavailable for essential maintenance.",
+      "startDate": null,
+      "endDate": null,
+      "postedAt": null
+    }
+  ]
+}
