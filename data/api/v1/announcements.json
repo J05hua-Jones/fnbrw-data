@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T12:56:41.486Z",
+  "generatedAt": "2026-12-24T15:03:50.233Z",
   "site": "https://tracking.fnbrw.com/",
   "announcements": [
     {
@@ -29,6 +29,16 @@
       "title": "API Login",
       "message": "We're investigating an issue that is preventing users from logging into their API Accounts. \n\nLogging into our API is currently unavailable.",
       "text": "API Login: We're investigating an issue that is preventing users from logging into their API Accounts. Logging into our API is currently unavailable.",
+      "startDate": null,
+      "endDate": null,
+      "postedAt": null
+    },
+    {
+      "id": "announcement-6",
+      "type": "info",
+      "title": "FNBRW",
+      "message": "We're aware of a cloudflare issue stopping FNBRW from loading, we're working on a fix.",
+      "text": "FNBRW: We're aware of a cloudflare issue stopping FNBRW from loading, we're working on a fix.",
       "startDate": null,
       "endDate": null,
       "postedAt": null

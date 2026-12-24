@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T12:56:41.486Z",
+  "generatedAt": "2026-12-24T15:03:50.233Z",
   "site": "https://tracking.fnbrw.com/",
   "about": "What changed, newest first. Kept for 60 days.",
   "changes": [
+    {
+      "id": "2026-12-24t15-03-50-233z-ann-announcement-6",
+      "type": "announcement",
+      "at": "2026-12-24T15:03:50.233Z",
+      "event": null,
+      "announcement": {
+        "id": "announcement-6",
+        "type": "info",
+        "title": "FNBRW",
+        "text": "FNBRW: We're aware of a cloudflare issue stopping FNBRW from loading, we're working on a fix."
+      },
+      "from": null,
+      "to": null,
+      "text": "Announcement: FNBRW: We're aware of a cloudflare issue stopping FNBRW from loading, we're working on a fix."
+    },
     {
       "id": "2026-12-23t12-56-41-486z-ann-announcement-5",
       "type": "announcement",
