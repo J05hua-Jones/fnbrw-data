@@ -60,5 +60,17 @@
     "autoClose": false,
     "autoCloseSeconds": 0,
     "rememberDismissal": false
+  },
+  {
+    "id": "announcement-6",
+    "enabled": true,
+    "type": "info",
+    "title": "FNBRW",
+    "message": "We're aware of a cloudflare issue stopping FNBRW from loading, we're working on a fix.",
+    "icon": "fa-bell",
+    "dismissable": true,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "rememberDismissal": true
   }
 ]
