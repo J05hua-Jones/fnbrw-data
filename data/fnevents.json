@@ -19,9 +19,10 @@
     "id": "Collab_PussInBoots_Skins_Leak",
     "name": "Puss in Boots Collab",
     "status": "Encrypted cosmetics and Sidekick found",
-    "endTime": null,
+    "endTime": "2026-12-27T14:49:14Z",
     "category": "Collab",
-    "accuracy": "leaked"
+    "accuracy": "leaked",
+    "endedEarly": true
   },
   {
     "id": "Collab_CyberpunkEdgerunners_Skins_Leak",
@@ -230,9 +231,10 @@
     "id": "ItemShop_Leak_Nov2026_Porsche911TurboRLE",
     "name": "Porsche 911 Turbo RLE Car Body",
     "status": "Leaked for November (no exact date)",
-    "endTime": null,
+    "endTime": "2026-12-27T14:49:37Z",
     "category": "Item Shop",
-    "accuracy": "leaked"
+    "accuracy": "leaked",
+    "endedEarly": true
   },
   {
     "id": "LEGO_Odyssey_Doomed_EventEnd",
@@ -279,9 +281,10 @@
     "id": "ItemShop_Leak_Winterfest_Catrin",
     "name": "Catrin Winterfest Skin",
     "status": "Leaked Winterfest skin (no exact date)",
-    "endTime": null,
+    "endTime": "2026-12-27T14:49:43Z",
     "category": "Item Shop",
-    "accuracy": "leaked"
+    "accuracy": "leaked",
+    "endedEarly": true
   },
   {
     "id": "ItemShop_Leak_HelloNeighbor",
@@ -295,9 +298,10 @@
     "id": "Collab_KungFuPanda_Leak",
     "name": "Kung Fu Panda Collab",
     "status": "Encrypted cosmetics found, Shifu teaser (\"very soon\")",
-    "endTime": null,
+    "endTime": "2026-12-27T14:49:01Z",
     "category": "Collab",
-    "accuracy": "leaked"
+    "accuracy": "leaked",
+    "endedEarly": true
   },
   {
     "id": "Feature_FrontendUIOverhaul_Leak",
