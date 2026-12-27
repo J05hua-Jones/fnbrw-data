@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T15:28:55.790Z",
+  "generatedAt": "2026-12-27T14:50:09.575Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -2418,23 +2418,6 @@
       "link": "https://tracking.fnbrw.com/?event=Collab_ScottPilgrim_Skins_Leak"
     },
     {
-      "id": "Collab_PussInBoots_Skins_Leak",
-      "name": "Puss in Boots Collab",
-      "category": "Collab",
-      "startTime": null,
-      "endTime": null,
-      "accuracy": "leaked",
-      "status": "undated",
-      "delayed": false,
-      "endedEarly": false,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": null,
-      "link": "https://tracking.fnbrw.com/?event=Collab_PussInBoots_Skins_Leak"
-    },
-    {
       "id": "Collab_CyberpunkEdgerunners_Skins_Leak",
       "name": "Cyberpunk: Edgerunners Collab",
       "category": "Collab",
@@ -2826,23 +2809,6 @@
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_VulcanCarBody"
     },
     {
-      "id": "ItemShop_Leak_Nov2026_Porsche911TurboRLE",
-      "name": "Porsche 911 Turbo RLE Car Body",
-      "category": "Item Shop",
-      "startTime": null,
-      "endTime": null,
-      "accuracy": "leaked",
-      "status": "undated",
-      "delayed": false,
-      "endedEarly": false,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": null,
-      "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_Porsche911TurboRLE"
-    },
-    {
       "id": "Collab_FamilyGuy_SantaPeter_Tease",
       "name": "Family Guy Santa Skin (likely Peter Griffin)",
       "category": "Collab",
@@ -2860,23 +2826,6 @@
       "link": "https://tracking.fnbrw.com/?event=Collab_FamilyGuy_SantaPeter_Tease"
     },
     {
-      "id": "ItemShop_Leak_Winterfest_Catrin",
-      "name": "Catrin Winterfest Skin",
-      "category": "Item Shop",
-      "startTime": null,
-      "endTime": null,
-      "accuracy": "leaked",
-      "status": "undated",
-      "delayed": false,
-      "endedEarly": false,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": null,
-      "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Winterfest_Catrin"
-    },
-    {
       "id": "ItemShop_Leak_HelloNeighbor",
       "name": "Hello Neighbor Skin",
       "category": "Item Shop",
@@ -2892,23 +2841,6 @@
       "image": null,
       "season": null,
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_HelloNeighbor"
-    },
-    {
-      "id": "Collab_KungFuPanda_Leak",
-      "name": "Kung Fu Panda Collab",
-      "category": "Collab",
-      "startTime": null,
-      "endTime": null,
-      "accuracy": "leaked",
-      "status": "undated",
-      "delayed": false,
-      "endedEarly": false,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": null,
-      "link": "https://tracking.fnbrw.com/?event=Collab_KungFuPanda_Leak"
     },
     {
       "id": "Feature_FrontendUIOverhaul_Leak",

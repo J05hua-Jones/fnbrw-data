@@ -1,9 +1,137 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T13:44:49.897Z",
+  "generatedAt": "2026-12-27T14:50:09.575Z",
   "site": "https://tracking.fnbrw.com/",
   "about": "What changed, newest first. Kept for 60 days.",
   "changes": [
+    {
+      "id": "2026-12-27t14-50-09-575z-collab-pussinboots-skins-leak-dated",
+      "type": "dated",
+      "at": "2026-12-27T14:50:09.575Z",
+      "event": {
+        "id": "Collab_PussInBoots_Skins_Leak",
+        "name": "Puss in Boots Collab",
+        "category": "Collab",
+        "endTime": "2026-12-27T14:49:14Z",
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=Collab_PussInBoots_Skins_Leak"
+      },
+      "from": null,
+      "to": "2026-12-27T14:49:14Z",
+      "text": "Puss in Boots Collab now has a date: 2026-12-27 14:49 UTC"
+    },
+    {
+      "id": "2026-12-27t14-50-09-575z-collab-pussinboots-skins-leak-ended-early",
+      "type": "ended-early",
+      "at": "2026-12-27T14:50:09.575Z",
+      "event": {
+        "id": "Collab_PussInBoots_Skins_Leak",
+        "name": "Puss in Boots Collab",
+        "category": "Collab",
+        "endTime": "2026-12-27T14:49:14Z",
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=Collab_PussInBoots_Skins_Leak"
+      },
+      "from": false,
+      "to": true,
+      "text": "Puss in Boots Collab ended early"
+    },
+    {
+      "id": "2026-12-27t14-50-09-575z-itemshop-leak-nov2026-porsche911turborle-dated",
+      "type": "dated",
+      "at": "2026-12-27T14:50:09.575Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_Porsche911TurboRLE",
+        "name": "Porsche 911 Turbo RLE Car Body",
+        "category": "Item Shop",
+        "endTime": "2026-12-27T14:49:37Z",
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_Porsche911TurboRLE"
+      },
+      "from": null,
+      "to": "2026-12-27T14:49:37Z",
+      "text": "Porsche 911 Turbo RLE Car Body now has a date: 2026-12-27 14:49 UTC"
+    },
+    {
+      "id": "2026-12-27t14-50-09-575z-itemshop-leak-nov2026-porsche911turborle-ended-early",
+      "type": "ended-early",
+      "at": "2026-12-27T14:50:09.575Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_Porsche911TurboRLE",
+        "name": "Porsche 911 Turbo RLE Car Body",
+        "category": "Item Shop",
+        "endTime": "2026-12-27T14:49:37Z",
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_Porsche911TurboRLE"
+      },
+      "from": false,
+      "to": true,
+      "text": "Porsche 911 Turbo RLE Car Body ended early"
+    },
+    {
+      "id": "2026-12-27t14-50-09-575z-itemshop-leak-winterfest-catrin-dated",
+      "type": "dated",
+      "at": "2026-12-27T14:50:09.575Z",
+      "event": {
+        "id": "ItemShop_Leak_Winterfest_Catrin",
+        "name": "Catrin Winterfest Skin",
+        "category": "Item Shop",
+        "endTime": "2026-12-27T14:49:43Z",
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Winterfest_Catrin"
+      },
+      "from": null,
+      "to": "2026-12-27T14:49:43Z",
+      "text": "Catrin Winterfest Skin now has a date: 2026-12-27 14:49 UTC"
+    },
+    {
+      "id": "2026-12-27t14-50-09-575z-itemshop-leak-winterfest-catrin-ended-early",
+      "type": "ended-early",
+      "at": "2026-12-27T14:50:09.575Z",
+      "event": {
+        "id": "ItemShop_Leak_Winterfest_Catrin",
+        "name": "Catrin Winterfest Skin",
+        "category": "Item Shop",
+        "endTime": "2026-12-27T14:49:43Z",
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Winterfest_Catrin"
+      },
+      "from": false,
+      "to": true,
+      "text": "Catrin Winterfest Skin ended early"
+    },
+    {
+      "id": "2026-12-27t14-50-09-575z-collab-kungfupanda-leak-dated",
+      "type": "dated",
+      "at": "2026-12-27T14:50:09.575Z",
+      "event": {
+        "id": "Collab_KungFuPanda_Leak",
+        "name": "Kung Fu Panda Collab",
+        "category": "Collab",
+        "endTime": "2026-12-27T14:49:01Z",
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=Collab_KungFuPanda_Leak"
+      },
+      "from": null,
+      "to": "2026-12-27T14:49:01Z",
+      "text": "Kung Fu Panda Collab now has a date: 2026-12-27 14:49 UTC"
+    },
+    {
+      "id": "2026-12-27t14-50-09-575z-collab-kungfupanda-leak-ended-early",
+      "type": "ended-early",
+      "at": "2026-12-27T14:50:09.575Z",
+      "event": {
+        "id": "Collab_KungFuPanda_Leak",
+        "name": "Kung Fu Panda Collab",
+        "category": "Collab",
+        "endTime": "2026-12-27T14:49:01Z",
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=Collab_KungFuPanda_Leak"
+      },
+      "from": false,
+      "to": true,
+      "text": "Kung Fu Panda Collab ended early"
+    },
     {
       "id": "2026-12-27t13-44-49-897z-ann-announcement-7",
       "type": "announcement",
