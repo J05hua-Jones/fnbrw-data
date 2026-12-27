@@ -325,7 +325,8 @@
   "pages": {
     "developers": {
       "title": "Something is coming...",
-      "message": "FNBRW API, Coming Soon"
+      "message": "FNBRW API, Coming Soon",
+      "offline": true
     }
   },
   "apiKeys": {
