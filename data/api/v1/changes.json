@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T15:03:50.233Z",
+  "generatedAt": "2026-12-27T13:44:49.897Z",
   "site": "https://tracking.fnbrw.com/",
   "about": "What changed, newest first. Kept for 60 days.",
   "changes": [
+    {
+      "id": "2026-12-27t13-44-49-897z-ann-announcement-7",
+      "type": "announcement",
+      "at": "2026-12-27T13:44:49.897Z",
+      "event": null,
+      "announcement": {
+        "id": "announcement-7",
+        "type": "info",
+        "title": "FNBRW API",
+        "text": "FNBRW API: The FNBRW API is now back online and login issues have been resolved. Thanks so much for your patience."
+      },
+      "from": null,
+      "to": null,
+      "text": "Announcement: FNBRW API: The FNBRW API is now back online and login issues have been resolved. Thanks so much for your patience."
+    },
     {
       "id": "2026-12-24t15-03-50-233z-ann-announcement-6",
       "type": "announcement",
