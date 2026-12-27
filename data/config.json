@@ -322,13 +322,6 @@
       "endsAt": "2017-12-14T08:00:00Z"
     }
   ],
-  "pages": {
-    "developers": {
-      "title": "Something is coming...",
-      "message": "FNBRW API, Coming Soon",
-      "offline": true
-    }
-  },
   "apiKeys": {
     "limitNoKey": 10,
     "price": "£1.99 a month",
