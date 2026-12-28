@@ -57,9 +57,9 @@
   },
   "maintenance": {
     "enabled": false,
-    "title": "FNBRW V4",
-    "message": "FNBRW Returns today at 4pm UTC!",
-    "expectedBack": "2027-03-06T16:00:00Z",
+    "title": "{No_Data}",
+    "message": "{No_Data}",
+    "expectedBack": "",
     "checkSeconds": 30,
     "pages": [
       "tracking",
@@ -91,9 +91,9 @@
   },
   "outage": {
     "enabled": false,
-    "title": "Site Offline",
+    "title": "{No_Data}",
     "expectedBack": "2026-12-23T18:00:00Z",
-    "message": "FNBRW Is currently Offline while we upgrade to V4."
+    "message": "{No_Data}"
   },
   "theme": {
     "id": "winterfest",
@@ -132,7 +132,7 @@
       "endsAt": "2026-03-19T08:00:00Z"
     },
     {
-      "name": "The Simpsons (Mini Season)",
+      "name": "The Simpsons (C5M2)",
       "startsAt": "2025-11-01T08:00:00Z",
       "endsAt": "2025-11-30T08:00:00Z"
     },
@@ -147,7 +147,7 @@
       "endsAt": "2025-08-07T08:00:00Z"
     },
     {
-      "name": "Galactic Battle (Mini Season)",
+      "name": "Galactic Battle (C5M1)",
       "startsAt": "2025-05-02T08:00:00Z",
       "endsAt": "2025-06-07T20:00:00Z"
     },
@@ -162,7 +162,7 @@
       "endsAt": "2025-02-21T08:00:00Z"
     },
     {
-      "name": "Chapter 2 Remix",
+      "name": "Chapter 2 Remix (C5M1)",
       "startsAt": "2024-11-02T08:00:00Z",
       "endsAt": "2024-12-01T08:00:00Z"
     },
@@ -187,7 +187,7 @@
       "endsAt": "2024-03-08T08:00:00Z"
     },
     {
-      "name": "Fortnite OG",
+      "name": "Fortnite OG (C4M1)",
       "startsAt": "2023-11-03T08:00:00Z",
       "endsAt": "2023-12-03T08:00:00Z"
     },
