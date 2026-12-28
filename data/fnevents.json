@@ -252,7 +252,8 @@
     "status": "Seasonal Event End",
     "endTime": "2027-01-07T08:00:00Z",
     "category": "Seasonal Event",
-    "accuracy": "leaked"
+    "accuracy": "leaked",
+    "image": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmxozixpo2suy07n06hivh5n5"
   },
   {
     "id": "GameMode_SeasonEnd_Countdown_InfiniteS1",
