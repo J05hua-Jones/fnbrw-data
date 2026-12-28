@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T14:50:09.575Z",
+  "generatedAt": "2026-12-28T22:38:18.532Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -16,7 +16,7 @@
       "liveEvent": false,
       "priority": false,
       "series": null,
-      "image": null,
+      "image": "https://yt3.googleusercontent.com/MfdgBBj3EzRcrLXBFDBN8GF5MI7JUj-nocpHVbY57EJCic-RUcEqkmVC_Sb9GuLsLHz1ybDEKQ=s900-c-k-c0x00ffffff-no-rj",
       "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=GameMode_NewSeason_Countdown_C8S2"
     },
@@ -84,7 +84,7 @@
       "liveEvent": false,
       "priority": false,
       "series": null,
-      "image": null,
+      "image": "https://static.wikia.nocookie.net/vgost/images/d/df/FortniteFestival.webp/revision/latest?cb=20231225181708",
       "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=GameMode_NewSeason_Countdown_FEST_S16"
     },
@@ -509,7 +509,7 @@
       "liveEvent": false,
       "priority": false,
       "series": null,
-      "image": null,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIQBsnfh6wW8ErtK1ErgAc7o6oRCmqBcxNselDfyXGAqEYiDFikY79yr8c&s=10",
       "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=LEGO_Odyssey_Doomed_EventEnd"
     },
@@ -543,7 +543,7 @@
       "liveEvent": false,
       "priority": false,
       "series": null,
-      "image": null,
+      "image": "https://yt3.googleusercontent.com/MfdgBBj3EzRcrLXBFDBN8GF5MI7JUj-nocpHVbY57EJCic-RUcEqkmVC_Sb9GuLsLHz1ybDEKQ=s900-c-k-c0x00ffffff-no-rj",
       "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=GameMode_SeasonEnd_Countdown_InfiniteS1"
     },
@@ -560,7 +560,7 @@
       "liveEvent": false,
       "priority": false,
       "series": null,
-      "image": null,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10",
       "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=GameUpdate_Patch_v45_00"
     },
@@ -645,7 +645,7 @@
       "liveEvent": false,
       "priority": false,
       "series": null,
-      "image": null,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10",
       "season": null,
       "link": "https://tracking.fnbrw.com/?event=Feature_FrontendUIOverhaul_Leak"
     },
@@ -662,7 +662,7 @@
       "liveEvent": false,
       "priority": false,
       "series": null,
-      "image": null,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10",
       "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=1797352377423"
     },
@@ -679,7 +679,7 @@
       "liveEvent": false,
       "priority": false,
       "series": null,
-      "image": null,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10",
       "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=1797352509052"
     },
@@ -696,7 +696,7 @@
       "liveEvent": false,
       "priority": false,
       "series": null,
-      "image": null,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10",
       "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=1797352562202"
     },
@@ -713,7 +713,7 @@
       "liveEvent": false,
       "priority": false,
       "series": null,
-      "image": null,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10",
       "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=1797352634020"
     },
