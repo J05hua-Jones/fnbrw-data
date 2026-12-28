@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T14:50:09.575Z",
+  "generatedAt": "2026-12-28T21:40:03.903Z",
   "site": "https://tracking.fnbrw.com/",
   "seasons": [
     {
@@ -159,8 +159,8 @@
       }
     },
     {
-      "name": "The Simpsons (Mini Season)",
-      "slug": "the-simpsons-mini-season",
+      "name": "The Simpsons (C5M2)",
+      "slug": "the-simpsons-c5m2",
       "startsAt": "2025-11-01T08:00:00Z",
       "endsAt": "2025-11-30T08:00:00Z",
       "current": false,
@@ -234,8 +234,8 @@
       }
     },
     {
-      "name": "Galactic Battle (Mini Season)",
-      "slug": "galactic-battle-mini-season",
+      "name": "Galactic Battle (C5M1)",
+      "slug": "galactic-battle-c5m1",
       "startsAt": "2025-05-02T08:00:00Z",
       "endsAt": "2025-06-07T20:00:00Z",
       "current": false,
@@ -308,8 +308,8 @@
       }
     },
     {
-      "name": "Chapter 2 Remix",
-      "slug": "chapter-2-remix",
+      "name": "Chapter 2 Remix (C5M1)",
+      "slug": "chapter-2-remix-c5m1",
       "startsAt": "2024-11-02T08:00:00Z",
       "endsAt": "2024-12-01T08:00:00Z",
       "current": false,
@@ -428,8 +428,8 @@
       }
     },
     {
-      "name": "Fortnite OG",
-      "slug": "fortnite-og",
+      "name": "Fortnite OG (C4M1)",
+      "slug": "fortnite-og-c4m1",
       "startsAt": "2023-11-03T08:00:00Z",
       "endsAt": "2023-12-03T08:00:00Z",
       "current": false,

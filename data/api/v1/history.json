@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T14:50:09.575Z",
+  "generatedAt": "2026-12-28T21:40:03.903Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -4913,7 +4913,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "The Simpsons (Mini Season)",
+      "season": "The Simpsons (C5M2)",
       "link": "https://tracking.fnbrw.com/?event=History_SeasonEnd_FortniteXTheSimpsons",
       "outcome": {
         "key": "correct",
@@ -4938,7 +4938,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "The Simpsons (Mini Season)",
+      "season": "The Simpsons (C5M2)",
       "link": "https://tracking.fnbrw.com/?event=History_ZeroHour",
       "outcome": {
         "key": "correct",
@@ -4963,7 +4963,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "The Simpsons (Mini Season)",
+      "season": "The Simpsons (C5M2)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v39_00",
       "outcome": {
         "key": "correct",
@@ -4988,7 +4988,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "The Simpsons (Mini Season)",
+      "season": "The Simpsons (C5M2)",
       "link": "https://tracking.fnbrw.com/?event=History_Collab_MartyMcflyBackToTheFuture2025",
       "outcome": {
         "key": "correct",
@@ -5013,7 +5013,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "The Simpsons (Mini Season)",
+      "season": "The Simpsons (C5M2)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v38_11",
       "outcome": {
         "key": "correct",
@@ -5038,7 +5038,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "The Simpsons (Mini Season)",
+      "season": "The Simpsons (C5M2)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v38_10",
       "outcome": {
         "key": "correct",
@@ -5063,7 +5063,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "The Simpsons (Mini Season)",
+      "season": "The Simpsons (C5M2)",
       "link": "https://tracking.fnbrw.com/?event=History_Story_AlienOverlords",
       "outcome": {
         "key": "correct",
@@ -5088,7 +5088,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "The Simpsons (Mini Season)",
+      "season": "The Simpsons (C5M2)",
       "link": "https://tracking.fnbrw.com/?event=History_Seasonal_Fortnitemares20252025",
       "outcome": {
         "key": "correct",
@@ -5113,7 +5113,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "The Simpsons (Mini Season)",
+      "season": "The Simpsons (C5M2)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v38_00",
       "outcome": {
         "key": "correct",
@@ -5138,7 +5138,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "The Simpsons (Mini Season)",
+      "season": "The Simpsons (C5M2)",
       "link": "https://tracking.fnbrw.com/?event=History_C6MS2",
       "outcome": {
         "key": "correct",
@@ -5688,7 +5688,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Galactic Battle (Mini Season)",
+      "season": "Galactic Battle (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_DeathStar",
       "outcome": {
         "key": "correct",
@@ -5713,7 +5713,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Galactic Battle (Mini Season)",
+      "season": "Galactic Battle (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_SeasonEnd_GalacticBattle",
       "outcome": {
         "key": "correct",
@@ -5738,7 +5738,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Galactic Battle (Mini Season)",
+      "season": "Galactic Battle (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v36_00",
       "outcome": {
         "key": "correct",
@@ -5763,7 +5763,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Galactic Battle (Mini Season)",
+      "season": "Galactic Battle (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Collab_Superman2025",
       "outcome": {
         "key": "correct",
@@ -5788,7 +5788,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Galactic Battle (Mini Season)",
+      "season": "Galactic Battle (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v35_20",
       "outcome": {
         "key": "correct",
@@ -5813,7 +5813,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Galactic Battle (Mini Season)",
+      "season": "Galactic Battle (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v35_10",
       "outcome": {
         "key": "correct",
@@ -5838,7 +5838,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Galactic Battle (Mini Season)",
+      "season": "Galactic Battle (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v35_00",
       "outcome": {
         "key": "correct",
@@ -5863,7 +5863,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Galactic Battle (Mini Season)",
+      "season": "Galactic Battle (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_C6MS1",
       "outcome": {
         "key": "correct",
@@ -6638,7 +6638,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 2 Remix",
+      "season": "Chapter 2 Remix (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_SeasonEnd_Chapter2Remix",
       "outcome": {
         "key": "correct",
@@ -6663,7 +6663,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 2 Remix",
+      "season": "Chapter 2 Remix (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_RemixFinale",
       "outcome": {
         "key": "correct",
@@ -6688,7 +6688,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 2 Remix",
+      "season": "Chapter 2 Remix (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v32_11",
       "outcome": {
         "key": "correct",
@@ -6713,7 +6713,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 2 Remix",
+      "season": "Chapter 2 Remix (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v32_10",
       "outcome": {
         "key": "correct",
@@ -6738,7 +6738,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 2 Remix",
+      "season": "Chapter 2 Remix (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v32_00",
       "outcome": {
         "key": "correct",
@@ -6763,7 +6763,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Chapter 2 Remix",
+      "season": "Chapter 2 Remix (C5M1)",
       "link": "https://tracking.fnbrw.com/?event=History_C2Remix",
       "outcome": {
         "key": "correct",
@@ -8113,7 +8113,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Fortnite OG",
+      "season": "Fortnite OG (C4M1)",
       "link": "https://tracking.fnbrw.com/?event=History_SeasonEnd_FortniteOg",
       "outcome": {
         "key": "correct",
@@ -8138,7 +8138,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Fortnite OG",
+      "season": "Fortnite OG (C4M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Collab_FamilyGuyPeterGriffin2023",
       "outcome": {
         "key": "correct",
@@ -8163,7 +8163,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Fortnite OG",
+      "season": "Fortnite OG (C4M1)",
       "link": "https://tracking.fnbrw.com/?event=History_BigBang",
       "outcome": {
         "key": "correct",
@@ -8188,7 +8188,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Fortnite OG",
+      "season": "Fortnite OG (C4M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Collab_Invincible2023",
       "outcome": {
         "key": "correct",
@@ -8213,7 +8213,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Fortnite OG",
+      "season": "Fortnite OG (C4M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v27_11",
       "outcome": {
         "key": "correct",
@@ -8238,7 +8238,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Fortnite OG",
+      "season": "Fortnite OG (C4M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v27_10",
       "outcome": {
         "key": "correct",
@@ -8263,7 +8263,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Fortnite OG",
+      "season": "Fortnite OG (C4M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Collab_ElevenStrangerThings2023",
       "outcome": {
         "key": "correct",
@@ -8288,7 +8288,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Fortnite OG",
+      "season": "Fortnite OG (C4M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Seasonal_Fortnitemares20232023",
       "outcome": {
         "key": "correct",
@@ -8313,7 +8313,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Fortnite OG",
+      "season": "Fortnite OG (C4M1)",
       "link": "https://tracking.fnbrw.com/?event=History_Patch_v27_00",
       "outcome": {
         "key": "correct",
@@ -8338,7 +8338,7 @@
       "priority": false,
       "series": null,
       "image": null,
-      "season": "Fortnite OG",
+      "season": "Fortnite OG (C4M1)",
       "link": "https://tracking.fnbrw.com/?event=History_C4OG",
       "outcome": {
         "key": "correct",
