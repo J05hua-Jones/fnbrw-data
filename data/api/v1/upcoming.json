@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T22:38:18.532Z",
+  "generatedAt": "2026-12-28T22:39:57.216Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -135,7 +135,7 @@
       "liveEvent": false,
       "priority": false,
       "series": null,
-      "image": null,
+      "image": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmxozixpo2suy07n06hivh5n5",
       "season": "Chapter 8 Season 1 (Infinite)",
       "link": "https://tracking.fnbrw.com/?event=SeasonalEvent_Winterfest_End_2026"
     },
