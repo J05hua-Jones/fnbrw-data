@@ -331,7 +331,6 @@
   },
   "pages": {
     "tracking": {
-      "offline": true,
       "message": "{data_set_invalid}"
     }
   }
