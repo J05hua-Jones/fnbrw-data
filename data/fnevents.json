@@ -5,7 +5,8 @@
     "status": "Chapter 8 Season 2 releases in:",
     "endTime": "2027-03-05T08:00:04Z",
     "category": "Chapter 8",
-    "accuracy": "confirmed"
+    "accuracy": "confirmed",
+    "image": "https://yt3.googleusercontent.com/MfdgBBj3EzRcrLXBFDBN8GF5MI7JUj-nocpHVbY57EJCic-RUcEqkmVC_Sb9GuLsLHz1ybDEKQ=s900-c-k-c0x00ffffff-no-rj"
   },
   {
     "id": "Collab_ScottPilgrim_Skins_Leak",
@@ -38,7 +39,8 @@
     "endTime": "2027-01-20T08:00:00Z",
     "accuracy": "confirmed",
     "id": "GameMode_NewSeason_Countdown_FEST_S16",
-    "info": "Season 11 of Fortnite Festival brings KASANE TETO to the stage!"
+    "info": "Season 11 of Fortnite Festival brings KASANE TETO to the stage!",
+    "image": "https://static.wikia.nocookie.net/vgost/images/d/df/FortniteFestival.webp/revision/latest?cb=20231225181708"
   },
   {
     "id": "Reward_PirateShopToken_Window2_2027",
@@ -239,10 +241,10 @@
   {
     "id": "LEGO_Odyssey_Doomed_EventEnd",
     "name": "LEGO Odyssey: DOOMED Event Ends",
-    "status": "Doctor Doom's forces withdraw",
     "endTime": "2027-01-08T00:00:00Z",
     "category": "Other Mode Countdowns",
-    "accuracy": "unconfirmed"
+    "accuracy": "unconfirmed",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIQBsnfh6wW8ErtK1ErgAc7o6oRCmqBcxNselDfyXGAqEYiDFikY79yr8c&s=10"
   },
   {
     "id": "SeasonalEvent_Winterfest_End_2026",
@@ -259,7 +261,8 @@
     "endTime": "2027-03-04T05:00:00Z",
     "category": "Chapter 8",
     "accuracy": "confirmed",
-    "startTime": "2026-12-06T00:56:00Z"
+    "startTime": "2026-12-06T00:56:00Z",
+    "image": "https://yt3.googleusercontent.com/MfdgBBj3EzRcrLXBFDBN8GF5MI7JUj-nocpHVbY57EJCic-RUcEqkmVC_Sb9GuLsLHz1ybDEKQ=s900-c-k-c0x00ffffff-no-rj"
   },
   {
     "id": "GameUpdate_Patch_v45_00",
@@ -267,7 +270,8 @@
     "status": "Game Update (likely Infinite Season 2 launch)",
     "endTime": "2027-03-04T09:00:00Z",
     "category": "Game Updates",
-    "accuracy": "confirmed"
+    "accuracy": "confirmed",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10"
   },
   {
     "id": "Collab_FamilyGuy_SantaPeter_Tease",
@@ -309,35 +313,40 @@
     "status": "Full lobby/menu UI overhaul \"coming soon\"",
     "endTime": null,
     "category": "Game Updates",
-    "accuracy": "confirmed"
+    "accuracy": "confirmed",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10"
   },
   {
     "name": "V44.20",
     "category": "Game Updates",
     "endTime": "2027-01-07T08:00:00Z",
     "accuracy": "confirmed",
-    "id": "1797352377423"
+    "id": "1797352377423",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10"
   },
   {
     "name": "V44.30",
     "category": "Game Updates",
     "endTime": "2027-01-21T08:00:00Z",
     "accuracy": "confirmed",
-    "id": "1797352509052"
+    "id": "1797352509052",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10"
   },
   {
     "name": "V44.40",
     "category": "Game Updates",
     "endTime": "2027-02-04T08:00:00Z",
     "accuracy": "confirmed",
-    "id": "1797352562202"
+    "id": "1797352562202",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10"
   },
   {
     "name": "V44.50",
     "category": "Game Updates",
     "endTime": "2027-02-18T08:00:00Z",
     "accuracy": "confirmed",
-    "id": "1797352634020"
+    "id": "1797352634020",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10"
   },
   {
     "id": "Competitive_EU_SoloRankedCupBattleRoyale_20270104_Event3",
