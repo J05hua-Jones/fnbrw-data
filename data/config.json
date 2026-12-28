@@ -33,7 +33,7 @@
     "footer": true,
     "announcements": true,
     "patchNotes": true,
-    "tabTitle": false,
+    "tabTitle": true,
     "rememberFilters": true,
     "autoRefresh": true,
     "obsOverlay": true,
@@ -56,7 +56,7 @@
     "seasonalThemes": true
   },
   "maintenance": {
-    "enabled": true,
+    "enabled": false,
     "title": "FNBRW V4",
     "message": "FNBRW Returns today at 4pm UTC!",
     "expectedBack": "2027-03-06T16:00:00Z",
