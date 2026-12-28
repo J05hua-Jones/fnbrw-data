@@ -328,5 +328,11 @@
     "dayKey": 1950,
     "limitKey": 950,
     "limitPaid": 1500
+  },
+  "pages": {
+    "tracking": {
+      "offline": true,
+      "message": "{data_set_invalid}"
+    }
   }
 }
