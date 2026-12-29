@@ -6344,5 +6344,45 @@
     "startTime": "2026-12-20T18:00:00Z",
     "location": "EU",
     "archivedAt": "2026-12-23T03:10:57Z"
+  },
+  {
+    "id": "Collab_PussInBoots_Skins_Leak",
+    "name": "Puss in Boots Collab",
+    "status": "Encrypted cosmetics and Sidekick found",
+    "endTime": "2026-12-27T14:49:14Z",
+    "category": "Collab",
+    "accuracy": "leaked",
+    "endedEarly": true,
+    "archivedAt": "2026-12-29T19:01:32Z"
+  },
+  {
+    "id": "ItemShop_Leak_Nov2026_Porsche911TurboRLE",
+    "name": "Porsche 911 Turbo RLE Car Body",
+    "status": "Leaked for November (no exact date)",
+    "endTime": "2026-12-27T14:49:37Z",
+    "category": "Item Shop",
+    "accuracy": "leaked",
+    "endedEarly": true,
+    "archivedAt": "2026-12-29T19:01:32Z"
+  },
+  {
+    "id": "ItemShop_Leak_Winterfest_Catrin",
+    "name": "Catrin Winterfest Skin",
+    "status": "Leaked Winterfest skin (no exact date)",
+    "endTime": "2026-12-27T14:49:43Z",
+    "category": "Item Shop",
+    "accuracy": "leaked",
+    "endedEarly": true,
+    "archivedAt": "2026-12-29T19:01:32Z"
+  },
+  {
+    "id": "Collab_KungFuPanda_Leak",
+    "name": "Kung Fu Panda Collab",
+    "status": "Encrypted cosmetics found, Shifu teaser (\"very soon\")",
+    "endTime": "2026-12-27T14:49:01Z",
+    "category": "Collab",
+    "accuracy": "leaked",
+    "endedEarly": true,
+    "archivedAt": "2026-12-29T19:01:32Z"
   }
 ]
