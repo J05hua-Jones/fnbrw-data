@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T22:39:57.216Z",
+  "generatedAt": "2026-12-29T20:52:09.476Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -36,23 +36,6 @@
       "image": null,
       "season": null,
       "link": "https://tracking.fnbrw.com/?event=Collab_ScottPilgrim_Skins_Leak"
-    },
-    {
-      "id": "Collab_PussInBoots_Skins_Leak",
-      "name": "Puss in Boots Collab",
-      "category": "Collab",
-      "startTime": null,
-      "endTime": "2026-12-27T14:49:14Z",
-      "accuracy": "leaked",
-      "status": "ended",
-      "delayed": false,
-      "endedEarly": true,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "https://tracking.fnbrw.com/?event=Collab_PussInBoots_Skins_Leak"
     },
     {
       "id": "Collab_CyberpunkEdgerunners_Skins_Leak",
@@ -480,23 +463,6 @@
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_VulcanCarBody"
     },
     {
-      "id": "ItemShop_Leak_Nov2026_Porsche911TurboRLE",
-      "name": "Porsche 911 Turbo RLE Car Body",
-      "category": "Item Shop",
-      "startTime": null,
-      "endTime": "2026-12-27T14:49:37Z",
-      "accuracy": "leaked",
-      "status": "ended",
-      "delayed": false,
-      "endedEarly": true,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_Porsche911TurboRLE"
-    },
-    {
       "id": "LEGO_Odyssey_Doomed_EventEnd",
       "name": "LEGO Odyssey: DOOMED Event Ends",
       "category": "Other Mode Countdowns",
@@ -582,23 +548,6 @@
       "link": "https://tracking.fnbrw.com/?event=Collab_FamilyGuy_SantaPeter_Tease"
     },
     {
-      "id": "ItemShop_Leak_Winterfest_Catrin",
-      "name": "Catrin Winterfest Skin",
-      "category": "Item Shop",
-      "startTime": null,
-      "endTime": "2026-12-27T14:49:43Z",
-      "accuracy": "leaked",
-      "status": "ended",
-      "delayed": false,
-      "endedEarly": true,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Winterfest_Catrin"
-    },
-    {
       "id": "ItemShop_Leak_HelloNeighbor",
       "name": "Hello Neighbor Skin",
       "category": "Item Shop",
@@ -614,23 +563,6 @@
       "image": null,
       "season": null,
       "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_HelloNeighbor"
-    },
-    {
-      "id": "Collab_KungFuPanda_Leak",
-      "name": "Kung Fu Panda Collab",
-      "category": "Collab",
-      "startTime": null,
-      "endTime": "2026-12-27T14:49:01Z",
-      "accuracy": "leaked",
-      "status": "ended",
-      "delayed": false,
-      "endedEarly": true,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "https://tracking.fnbrw.com/?event=Collab_KungFuPanda_Leak"
     },
     {
       "id": "Feature_FrontendUIOverhaul_Leak",

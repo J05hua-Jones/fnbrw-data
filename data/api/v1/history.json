@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T21:40:03.903Z",
+  "generatedAt": "2026-12-29T20:52:09.476Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -25,7 +25,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-29T19:01:32Z",
+      "archived": true
     },
     {
       "id": "ItemShop_Leak_Nov2026_Porsche911TurboRLE",
@@ -49,7 +50,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-29T19:01:32Z",
+      "archived": true
     },
     {
       "id": "Collab_PussInBoots_Skins_Leak",
@@ -73,7 +75,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-29T19:01:32Z",
+      "archived": true
     },
     {
       "id": "Collab_KungFuPanda_Leak",
@@ -97,7 +100,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2026-12-29T19:01:32Z",
+      "archived": true
     },
     {
       "id": "Competitive_EU_TriosCashCupBattleRoyale_20261220_Session2Round2",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T14:50:09.575Z",
+  "generatedAt": "2026-12-29T20:52:09.476Z",
   "site": "https://tracking.fnbrw.com/",
   "categories": [
     {
@@ -12,7 +12,7 @@
     {
       "name": "Collab",
       "slug": "collab",
-      "events": 5,
+      "events": 3,
       "counting": 3
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Item Shop",
       "slug": "item-shop",
-      "events": 25,
+      "events": 23,
       "counting": 23
     },
     {

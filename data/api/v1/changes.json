@@ -1,9 +1,73 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T14:50:09.575Z",
+  "generatedAt": "2026-12-29T20:52:09.476Z",
   "site": "https://tracking.fnbrw.com/",
   "about": "What changed, newest first. Kept for 60 days.",
   "changes": [
+    {
+      "id": "2026-12-29t20-52-09-476z-collab-pussinboots-skins-leak-removed",
+      "type": "removed",
+      "at": "2026-12-29T20:52:09.476Z",
+      "event": {
+        "id": "Collab_PussInBoots_Skins_Leak",
+        "name": "Puss in Boots Collab",
+        "category": "Collab",
+        "endTime": "2026-12-27T14:49:14Z",
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=Collab_PussInBoots_Skins_Leak"
+      },
+      "from": "2026-12-27T14:49:14Z",
+      "to": null,
+      "text": "Removed: Puss in Boots Collab"
+    },
+    {
+      "id": "2026-12-29t20-52-09-476z-itemshop-leak-nov2026-porsche911turborle-removed",
+      "type": "removed",
+      "at": "2026-12-29T20:52:09.476Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_Porsche911TurboRLE",
+        "name": "Porsche 911 Turbo RLE Car Body",
+        "category": "Item Shop",
+        "endTime": "2026-12-27T14:49:37Z",
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_Porsche911TurboRLE"
+      },
+      "from": "2026-12-27T14:49:37Z",
+      "to": null,
+      "text": "Removed: Porsche 911 Turbo RLE Car Body"
+    },
+    {
+      "id": "2026-12-29t20-52-09-476z-itemshop-leak-winterfest-catrin-removed",
+      "type": "removed",
+      "at": "2026-12-29T20:52:09.476Z",
+      "event": {
+        "id": "ItemShop_Leak_Winterfest_Catrin",
+        "name": "Catrin Winterfest Skin",
+        "category": "Item Shop",
+        "endTime": "2026-12-27T14:49:43Z",
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Winterfest_Catrin"
+      },
+      "from": "2026-12-27T14:49:43Z",
+      "to": null,
+      "text": "Removed: Catrin Winterfest Skin"
+    },
+    {
+      "id": "2026-12-29t20-52-09-476z-collab-kungfupanda-leak-removed",
+      "type": "removed",
+      "at": "2026-12-29T20:52:09.476Z",
+      "event": {
+        "id": "Collab_KungFuPanda_Leak",
+        "name": "Kung Fu Panda Collab",
+        "category": "Collab",
+        "endTime": "2026-12-27T14:49:01Z",
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=Collab_KungFuPanda_Leak"
+      },
+      "from": "2026-12-27T14:49:01Z",
+      "to": null,
+      "text": "Removed: Kung Fu Panda Collab"
+    },
     {
       "id": "2026-12-27t14-50-09-575z-collab-pussinboots-skins-leak-dated",
       "type": "dated",
