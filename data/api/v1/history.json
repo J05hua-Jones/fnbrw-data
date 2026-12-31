@@ -1,8 +1,56 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T20:52:09.476Z",
+  "generatedAt": "2026-12-31T13:00:33.987Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
+    {
+      "id": "NewYears2027_Drop02",
+      "name": "New Year's Countdown #2",
+      "category": "New Year's 2027",
+      "startTime": null,
+      "endTime": "2026-12-31T13:00:00Z",
+      "accuracy": "confirmed",
+      "status": "ended",
+      "delayed": false,
+      "endedEarly": false,
+      "liveEvent": false,
+      "priority": false,
+      "series": null,
+      "image": null,
+      "season": "Chapter 8 Season 1 (Infinite)",
+      "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop02",
+      "outcome": {
+        "key": "correct",
+        "label": "Spot on",
+        "note": null,
+        "previousEndTime": null
+      },
+      "archived": false
+    },
+    {
+      "id": "NewYears2027_Drop01",
+      "name": "New Year's Countdown #1",
+      "category": "New Year's 2027",
+      "startTime": null,
+      "endTime": "2026-12-31T12:00:00Z",
+      "accuracy": "confirmed",
+      "status": "ended",
+      "delayed": false,
+      "endedEarly": false,
+      "liveEvent": false,
+      "priority": false,
+      "series": null,
+      "image": null,
+      "season": "Chapter 8 Season 1 (Infinite)",
+      "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop01",
+      "outcome": {
+        "key": "correct",
+        "label": "Spot on",
+        "note": null,
+        "previousEndTime": null
+      },
+      "archived": false
+    },
     {
       "id": "ItemShop_Leak_Winterfest_Catrin",
       "name": "Catrin Winterfest Skin",
