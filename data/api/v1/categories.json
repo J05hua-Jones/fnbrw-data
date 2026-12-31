@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T15:29:43.141Z",
+  "generatedAt": "2026-12-31T21:58:43.443Z",
   "site": "https://tracking.fnbrw.com/",
   "categories": [
     {
@@ -55,7 +55,7 @@
       "name": "New Year's 2027",
       "slug": "new-year-s-2027",
       "events": 24,
-      "counting": 20
+      "counting": 14
     },
     {
       "name": "Power Hours",
