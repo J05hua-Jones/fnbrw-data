@@ -1804,5 +1804,25 @@
     "endTime": "2027-01-01T11:00:00Z",
     "category": "New Year's 2027",
     "accuracy": "confirmed"
+  },
+  {
+    "name": "Infinite Hours #7",
+    "category": "Power Hours",
+    "endTime": "2027-01-02T21:00:00Z",
+    "accuracy": "confirmed",
+    "id": "Weekly_Event_PowerHour7",
+    "info": "Chests have boosted Frozen Variant Sprites, and you start each match with 3 shockwaves",
+    "image": "images/infinite-hours-7-0b04f53c.jpg",
+    "startTime": "2027-01-02T19:00:00Z"
+  },
+  {
+    "name": "Infinite Hours #8",
+    "category": "Power Hours",
+    "endTime": "2027-01-03T04:00:00Z",
+    "accuracy": "confirmed",
+    "id": "Weekly_Event_PowerHour8",
+    "info": "Chests have boosted Frozen Variant Sprites, and you start each match with 3 shockwaves",
+    "image": "images/infinite-hours-8-d4f528ca.jpg",
+    "startTime": "2027-01-03T02:00:00Z"
   }
 ]
