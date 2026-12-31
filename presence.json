@@ -1,15 +1,6 @@
 {
   "editors": [
     {
-      "id": "1vyzrcqc",
-      "user": "FNBRWatch",
-      "at": 1798725556961,
-      "tab": "events",
-      "items": [
-        "Pirate Shop Token Second Activation Window Opens"
-      ]
-    },
-    {
       "id": "jnx6pca2",
       "user": "zxnthlight",
       "at": 1798725768932,
@@ -17,6 +8,15 @@
       "items": [
         "Infinite Hours #7",
         "Infinite Hours #8"
+      ]
+    },
+    {
+      "id": "1vyzrcqc",
+      "user": "FNBRWatch",
+      "at": 1798725794743,
+      "tab": "events",
+      "items": [
+        "Pirate Shop Token Second Activation Window Opens"
       ]
     }
   ]
