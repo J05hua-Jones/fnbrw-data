@@ -1,25 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T14:03:28.907Z",
+  "generatedAt": "2026-12-31T15:29:43.141Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
-    {
-      "id": "NewYears2027_Drop04",
-      "name": "New Year's Countdown #4",
-      "category": "New Year's 2027",
-      "startTime": null,
-      "endTime": "2026-12-31T15:00:00Z",
-      "accuracy": "confirmed",
-      "status": "counting",
-      "delayed": false,
-      "endedEarly": false,
-      "liveEvent": false,
-      "priority": false,
-      "series": null,
-      "image": null,
-      "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop04"
-    },
     {
       "id": "NewYears2027_Drop05",
       "name": "New Year's Countdown #5",
