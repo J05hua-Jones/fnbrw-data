@@ -1,9 +1,41 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T13:00:33.987Z",
+  "generatedAt": "2026-12-31T14:03:28.907Z",
   "site": "https://tracking.fnbrw.com/",
   "about": "What changed, newest first. Kept for 60 days.",
   "changes": [
+    {
+      "id": "2026-12-31t14-03-28-907z-weekly-event-powerhour7-added",
+      "type": "added",
+      "at": "2026-12-31T14:03:28.907Z",
+      "event": {
+        "id": "Weekly_Event_PowerHour7",
+        "name": "Infinite Hours #7",
+        "category": "Power Hours",
+        "endTime": "2027-01-02T21:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=Weekly_Event_PowerHour7"
+      },
+      "from": null,
+      "to": "2027-01-02T21:00:00Z",
+      "text": "New: Infinite Hours #7 (2027-01-02 21:00 UTC)"
+    },
+    {
+      "id": "2026-12-31t14-03-28-907z-weekly-event-powerhour8-added",
+      "type": "added",
+      "at": "2026-12-31T14:03:28.907Z",
+      "event": {
+        "id": "Weekly_Event_PowerHour8",
+        "name": "Infinite Hours #8",
+        "category": "Power Hours",
+        "endTime": "2027-01-03T04:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=Weekly_Event_PowerHour8"
+      },
+      "from": null,
+      "to": "2027-01-03T04:00:00Z",
+      "text": "New: Infinite Hours #8 (2027-01-03 04:00 UTC)"
+    },
     {
       "id": "2026-12-31t13-00-33-987z-newyears2027-drop01-added",
       "type": "added",
