@@ -9,22 +9,6 @@
     "image": "https://yt3.googleusercontent.com/MfdgBBj3EzRcrLXBFDBN8GF5MI7JUj-nocpHVbY57EJCic-RUcEqkmVC_Sb9GuLsLHz1ybDEKQ=s900-c-k-c0x00ffffff-no-rj"
   },
   {
-    "id": "Collab_ScottPilgrim_Skins_Leak",
-    "name": "Scott Pilgrim & Ramona Flowers Skins",
-    "status": "Encrypted cosmetics found",
-    "endTime": null,
-    "category": "Collab",
-    "accuracy": "leaked"
-  },
-  {
-    "id": "Collab_CyberpunkEdgerunners_Skins_Leak",
-    "name": "Cyberpunk: Edgerunners Collab",
-    "status": "Crossover teased",
-    "endTime": null,
-    "category": "Collab",
-    "accuracy": "leaked"
-  },
-  {
     "name": "Fortnite Festival - KASANE TETO",
     "category": "Other Mode Countdowns",
     "endTime": "2027-01-20T08:00:00Z",
@@ -77,24 +61,8 @@
     "accuracy": "leaked"
   },
   {
-    "id": "ItemShop_Leak_Nov2026_Reanimal",
-    "name": "Reanimal Skin",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
     "id": "ItemShop_Leak_Nov2026_KenKarson",
     "name": "Ken Karson Skin",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
-    "id": "ItemShop_Leak_Nov2026_LeagueOfLegends",
-    "name": "League of Legends Skin",
     "status": "Leaked for November (no exact date)",
     "endTime": null,
     "category": "Item Shop",
@@ -109,14 +77,6 @@
     "accuracy": "leaked"
   },
   {
-    "id": "ItemShop_Leak_Nov2026_EliteKadoThorne",
-    "name": "Elite Kado Thorne Skin",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
     "id": "ItemShop_Leak_Nov2026_NullSkin",
     "name": "Null Skin",
     "status": "Leaked for November (no exact date)",
@@ -125,96 +85,8 @@
     "accuracy": "leaked"
   },
   {
-    "id": "ItemShop_Leak_Nov2026_ForswornTrooper",
-    "name": "Forsworn Trooper Skin",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
-    "id": "ItemShop_Leak_Nov2026_NetProtector",
-    "name": "Net Protector Skin",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
-    "id": "ItemShop_Leak_Nov2026_NightLotus",
-    "name": "Night Lotus Skin",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
-    "id": "ItemShop_Leak_Nov2026_RebloomedNightRose",
-    "name": "Rebloomed Night Rose Skin",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
-    "id": "ItemShop_Leak_Nov2026_LcpRogue",
-    "name": "LCP Rogue Skin",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
     "id": "ItemShop_Leak_Nov2026_NBA",
     "name": "NBA Skin",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
-    "id": "ItemShop_Leak_Nov2026_TheSimpsons",
-    "name": "The Simpsons Skin",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
-    "id": "ItemShop_Leak_Nov2026_FantasticFour",
-    "name": "Fantastic Four Skin",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
-    "id": "ItemShop_Leak_Nov2026_MagnusSidekick",
-    "name": "Magnus Sidekick",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
-    "id": "ItemShop_Leak_Nov2026_DodgerSidekick",
-    "name": "Dodger Sidekick",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
-    "id": "ItemShop_Leak_Nov2026_CrystallizedPunisherPickaxe",
-    "name": "Crystallized Punisher Pickaxe",
-    "status": "Leaked for November (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
-  },
-  {
-    "id": "ItemShop_Leak_Nov2026_VulcanCarBody",
-    "name": "Vulcan Car Body",
     "status": "Leaked for November (no exact date)",
     "endTime": null,
     "category": "Item Shop",
@@ -255,22 +127,6 @@
     "category": "Game Updates",
     "accuracy": "confirmed",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10"
-  },
-  {
-    "id": "Collab_FamilyGuy_SantaPeter_Tease",
-    "name": "Family Guy Santa Skin (likely Peter Griffin)",
-    "status": "Teased by Fortnite & Family Guy on Instagram",
-    "endTime": null,
-    "category": "Collab",
-    "accuracy": "unconfirmed"
-  },
-  {
-    "id": "ItemShop_Leak_HelloNeighbor",
-    "name": "Hello Neighbor Skin",
-    "status": "Leaked (no exact date)",
-    "endTime": null,
-    "category": "Item Shop",
-    "accuracy": "leaked"
   },
   {
     "id": "Feature_FrontendUIOverhaul_Leak",
@@ -1826,5 +1682,21 @@
     "image": "images/infinite-hours-8-d4f528ca.jpg",
     "startTime": "2027-01-03T02:00:00Z",
     "series": "Chapter 8 Season 1 Infinite Hours"
+  },
+  {
+    "name": "Woodsy Sidekick",
+    "category": "Item Shop",
+    "endTime": "2027-01-04T00:00:00Z",
+    "accuracy": "confirmed",
+    "id": "ItemShop_WoodsySidekick",
+    "image": "images/woodsy-sidekick-595a3926.jpg"
+  },
+  {
+    "name": "Ben 10",
+    "category": "Item Shop",
+    "endTime": "2027-01-03T00:00:00Z",
+    "accuracy": "confirmed",
+    "id": "ItemShop_Ben10Skin",
+    "image": "images/ben-10-4d8858b8.jpg"
   }
 ]
