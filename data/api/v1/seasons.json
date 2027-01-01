@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T21:58:43.443Z",
+  "generatedAt": "2027-01-01T02:11:34.844Z",
   "site": "https://tracking.fnbrw.com/",
   "seasons": [
     {
@@ -10,15 +10,15 @@
       "endsAt": "2027-04-04T07:00:00Z",
       "current": true,
       "stats": {
-        "events": 65,
-        "correct": 58,
+        "events": 70,
+        "correct": 63,
         "moved": 1,
         "early": 6,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
-          "New Year's 2027": 10,
+          "New Year's 2027": 15,
           "Item Shop": 3,
           "Collab": 2,
           "Competitive": 41,

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T21:58:43.443Z",
+  "generatedAt": "2027-01-01T02:11:34.844Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -3036,7 +3036,7 @@
       "startTime": null,
       "endTime": "2026-12-31T22:00:00Z",
       "accuracy": "confirmed",
-      "status": "counting",
+      "status": "ended",
       "delayed": false,
       "endedEarly": false,
       "liveEvent": false,
@@ -3053,7 +3053,7 @@
       "startTime": null,
       "endTime": "2026-12-31T23:00:00Z",
       "accuracy": "confirmed",
-      "status": "counting",
+      "status": "ended",
       "delayed": false,
       "endedEarly": false,
       "liveEvent": false,
@@ -3070,7 +3070,7 @@
       "startTime": null,
       "endTime": "2027-01-01T00:00:00Z",
       "accuracy": "confirmed",
-      "status": "counting",
+      "status": "ended",
       "delayed": false,
       "endedEarly": false,
       "liveEvent": false,
@@ -3087,7 +3087,7 @@
       "startTime": null,
       "endTime": "2027-01-01T01:00:00Z",
       "accuracy": "confirmed",
-      "status": "counting",
+      "status": "ended",
       "delayed": false,
       "endedEarly": false,
       "liveEvent": false,
@@ -3104,7 +3104,7 @@
       "startTime": null,
       "endTime": "2027-01-01T02:00:00Z",
       "accuracy": "confirmed",
-      "status": "counting",
+      "status": "ended",
       "delayed": false,
       "endedEarly": false,
       "liveEvent": false,
@@ -3268,7 +3268,7 @@
       "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop24"
     },
     {
-      "id": "Weekly_Event_PowerHour7",
+      "id": "C8S1_PowerHour7",
       "name": "Infinite Hours #7",
       "category": "Power Hours",
       "startTime": "2027-01-02T19:00:00Z",
@@ -3279,13 +3279,13 @@
       "endedEarly": false,
       "liveEvent": false,
       "priority": false,
-      "series": null,
+      "series": "Chapter 8 Season 1 Infinite Hours",
       "image": "https://raw.githubusercontent.com/J05hua-Jones/fnbrw-data/main/data/images/infinite-hours-7-0b04f53c.jpg",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "https://tracking.fnbrw.com/?event=Weekly_Event_PowerHour7"
+      "link": "https://tracking.fnbrw.com/?event=C8S1_PowerHour7"
     },
     {
-      "id": "Weekly_Event_PowerHour8",
+      "id": "C8S1_PowerHour8",
       "name": "Infinite Hours #8",
       "category": "Power Hours",
       "startTime": "2027-01-03T02:00:00Z",
@@ -3296,10 +3296,10 @@
       "endedEarly": false,
       "liveEvent": false,
       "priority": false,
-      "series": null,
+      "series": "Chapter 8 Season 1 Infinite Hours",
       "image": "https://raw.githubusercontent.com/J05hua-Jones/fnbrw-data/main/data/images/infinite-hours-8-d4f528ca.jpg",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "https://tracking.fnbrw.com/?event=Weekly_Event_PowerHour8"
+      "link": "https://tracking.fnbrw.com/?event=C8S1_PowerHour8"
     }
   ]
 }
