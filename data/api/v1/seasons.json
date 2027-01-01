@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T02:11:34.844Z",
+  "generatedAt": "2027-01-01T11:28:56.414Z",
   "site": "https://tracking.fnbrw.com/",
   "seasons": [
     {
@@ -10,27 +10,27 @@
       "endsAt": "2027-04-04T07:00:00Z",
       "current": true,
       "stats": {
-        "events": 70,
-        "correct": 63,
-        "moved": 1,
+        "events": 80,
+        "correct": 72,
+        "moved": 2,
         "early": 6,
         "wrong": 0,
         "cancelled": 0,
         "liveEvents": 0,
         "categories": {
-          "New Year's 2027": 15,
+          "New Year's 2027": 24,
+          "Treasure Hunters": 3,
           "Item Shop": 3,
           "Collab": 2,
           "Competitive": 41,
           "Other Mode Countdowns": 1,
           "Game Updates": 1,
           "Seasonal Event": 1,
-          "Treasure Hunters": 2,
           "Chapter 8": 1,
           "Upcoming Events": 2,
           "Fortnite Infinite": 1
         },
-        "heldPercent": 98
+        "heldPercent": 97
       }
     },
     {
