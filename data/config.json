@@ -57,14 +57,16 @@
   },
   "maintenance": {
     "enabled": false,
-    "title": "{No_Data}",
-    "message": "{No_Data}",
+    "title": "We're Conducting some Maintenance",
+    "message": "Back soon!",
     "expectedBack": "",
     "checkSeconds": 30,
     "pages": [
       "tracking",
       "history",
-      "developers"
+      "developers",
+      "profile",
+      "api"
     ]
   },
   "settings": {
