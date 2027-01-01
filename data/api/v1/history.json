@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T11:28:56.414Z",
+  "generatedAt": "2027-01-01T22:06:00.122Z",
   "site": "https://tracking.fnbrw.com/",
   "events": [
     {
@@ -25,7 +25,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop23",
@@ -49,7 +50,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop22",
@@ -73,7 +75,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop21",
@@ -97,7 +100,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop20",
@@ -121,7 +125,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop19",
@@ -145,7 +150,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "Reward_PirateShopToken_Window2_2027",
@@ -169,7 +175,8 @@
         "note": null,
         "previousEndTime": "2027-01-01T00:00:00Z"
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop18",
@@ -193,7 +200,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop17",
@@ -217,7 +225,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop16",
@@ -241,7 +250,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop15",
@@ -265,7 +275,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop14",
@@ -289,7 +300,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop13",
@@ -313,7 +325,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop12",
@@ -337,7 +350,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop11",
@@ -361,7 +375,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop10",
@@ -385,7 +400,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop09",
@@ -409,7 +425,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop08",
@@ -433,7 +450,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop07",
@@ -457,7 +475,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop06",
@@ -481,7 +500,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop05",
@@ -505,7 +525,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop04",
@@ -529,7 +550,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop03",
@@ -553,7 +575,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop02",
@@ -577,7 +600,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "NewYears2027_Drop01",
@@ -601,7 +625,8 @@
         "note": null,
         "previousEndTime": null
       },
-      "archived": false
+      "archivedAt": "2027-01-01T22:05:42Z",
+      "archived": true
     },
     {
       "id": "ItemShop_Leak_Winterfest_Catrin",

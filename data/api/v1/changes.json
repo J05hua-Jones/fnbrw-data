@@ -1,9 +1,409 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T02:34:43.709Z",
+  "generatedAt": "2027-01-01T22:06:00.122Z",
   "site": "https://tracking.fnbrw.com/",
   "about": "What changed, newest first. Kept for 60 days.",
   "changes": [
+    {
+      "id": "2027-01-01t22-06-00-122z-reward-pirateshoptoken-window2-2027-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "Reward_PirateShopToken_Window2_2027",
+        "name": "Pirate Shop Token Second Activation Window Opens",
+        "category": "Treasure Hunters",
+        "endTime": "2027-01-01T05:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=Reward_PirateShopToken_Window2_2027"
+      },
+      "from": "2027-01-01T05:00:00Z",
+      "to": null,
+      "text": "Removed: Pirate Shop Token Second Activation Window Opens"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop01-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop01",
+        "name": "New Year's Countdown #1",
+        "category": "New Year's 2027",
+        "endTime": "2026-12-31T12:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop01"
+      },
+      "from": "2026-12-31T12:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #1"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop02-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop02",
+        "name": "New Year's Countdown #2",
+        "category": "New Year's 2027",
+        "endTime": "2026-12-31T13:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop02"
+      },
+      "from": "2026-12-31T13:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #2"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop03-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop03",
+        "name": "New Year's Countdown #3",
+        "category": "New Year's 2027",
+        "endTime": "2026-12-31T14:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop03"
+      },
+      "from": "2026-12-31T14:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #3"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop04-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop04",
+        "name": "New Year's Countdown #4",
+        "category": "New Year's 2027",
+        "endTime": "2026-12-31T15:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop04"
+      },
+      "from": "2026-12-31T15:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #4"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop05-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop05",
+        "name": "New Year's Countdown #5",
+        "category": "New Year's 2027",
+        "endTime": "2026-12-31T16:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop05"
+      },
+      "from": "2026-12-31T16:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #5"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop06-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop06",
+        "name": "New Year's Countdown #6",
+        "category": "New Year's 2027",
+        "endTime": "2026-12-31T17:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop06"
+      },
+      "from": "2026-12-31T17:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #6"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop07-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop07",
+        "name": "New Year's Countdown #7",
+        "category": "New Year's 2027",
+        "endTime": "2026-12-31T18:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop07"
+      },
+      "from": "2026-12-31T18:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #7"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop08-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop08",
+        "name": "New Year's Countdown #8",
+        "category": "New Year's 2027",
+        "endTime": "2026-12-31T19:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop08"
+      },
+      "from": "2026-12-31T19:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #8"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop09-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop09",
+        "name": "New Year's Countdown #9",
+        "category": "New Year's 2027",
+        "endTime": "2026-12-31T20:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop09"
+      },
+      "from": "2026-12-31T20:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #9"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop10-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop10",
+        "name": "New Year's Countdown #10",
+        "category": "New Year's 2027",
+        "endTime": "2026-12-31T21:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop10"
+      },
+      "from": "2026-12-31T21:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #10"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop11-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop11",
+        "name": "New Year's Countdown #11",
+        "category": "New Year's 2027",
+        "endTime": "2026-12-31T22:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop11"
+      },
+      "from": "2026-12-31T22:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #11"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop12-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop12",
+        "name": "New Year's Countdown #12",
+        "category": "New Year's 2027",
+        "endTime": "2026-12-31T23:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop12"
+      },
+      "from": "2026-12-31T23:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #12"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop13-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop13",
+        "name": "New Year's Countdown #13",
+        "category": "New Year's 2027",
+        "endTime": "2027-01-01T00:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop13"
+      },
+      "from": "2027-01-01T00:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #13"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop14-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop14",
+        "name": "New Year's Countdown #14",
+        "category": "New Year's 2027",
+        "endTime": "2027-01-01T01:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop14"
+      },
+      "from": "2027-01-01T01:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #14"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop15-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop15",
+        "name": "New Year's Countdown #15",
+        "category": "New Year's 2027",
+        "endTime": "2027-01-01T02:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop15"
+      },
+      "from": "2027-01-01T02:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #15"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop16-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop16",
+        "name": "New Year's Countdown #16",
+        "category": "New Year's 2027",
+        "endTime": "2027-01-01T03:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop16"
+      },
+      "from": "2027-01-01T03:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #16"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop17-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop17",
+        "name": "New Year's Countdown #17",
+        "category": "New Year's 2027",
+        "endTime": "2027-01-01T04:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop17"
+      },
+      "from": "2027-01-01T04:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #17"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop18-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop18",
+        "name": "New Year's Countdown #18",
+        "category": "New Year's 2027",
+        "endTime": "2027-01-01T05:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop18"
+      },
+      "from": "2027-01-01T05:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #18"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop19-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop19",
+        "name": "New Year's Countdown #19",
+        "category": "New Year's 2027",
+        "endTime": "2027-01-01T06:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop19"
+      },
+      "from": "2027-01-01T06:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #19"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop20-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop20",
+        "name": "New Year's Countdown #20",
+        "category": "New Year's 2027",
+        "endTime": "2027-01-01T07:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop20"
+      },
+      "from": "2027-01-01T07:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #20"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop21-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop21",
+        "name": "New Year's Countdown #21",
+        "category": "New Year's 2027",
+        "endTime": "2027-01-01T08:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop21"
+      },
+      "from": "2027-01-01T08:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #21"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop22-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop22",
+        "name": "New Year's Countdown #22",
+        "category": "New Year's 2027",
+        "endTime": "2027-01-01T09:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop22"
+      },
+      "from": "2027-01-01T09:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #22"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop23-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop23",
+        "name": "New Year's Countdown #23",
+        "category": "New Year's 2027",
+        "endTime": "2027-01-01T10:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop23"
+      },
+      "from": "2027-01-01T10:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #23"
+    },
+    {
+      "id": "2027-01-01t22-06-00-122z-newyears2027-drop24-removed",
+      "type": "removed",
+      "at": "2027-01-01T22:06:00.122Z",
+      "event": {
+        "id": "NewYears2027_Drop24",
+        "name": "New Year's Countdown #24",
+        "category": "New Year's 2027",
+        "endTime": "2027-01-01T11:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=NewYears2027_Drop24"
+      },
+      "from": "2027-01-01T11:00:00Z",
+      "to": null,
+      "text": "Removed: New Year's Countdown #24"
+    },
     {
       "id": "2027-01-01t02-34-43-709z-itemshop-woodsysidekick-added",
       "type": "added",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T11:28:56.414Z",
+  "generatedAt": "2027-01-01T22:06:00.122Z",
   "site": "https://tracking.fnbrw.com/",
   "categories": [
     {
@@ -14,12 +14,6 @@
       "slug": "other-mode-countdowns",
       "events": 2,
       "counting": 2
-    },
-    {
-      "name": "Treasure Hunters",
-      "slug": "treasure-hunters",
-      "events": 1,
-      "counting": 0
     },
     {
       "name": "Item Shop",
@@ -44,12 +38,6 @@
       "slug": "competitive",
       "events": 130,
       "counting": 130
-    },
-    {
-      "name": "New Year's 2027",
-      "slug": "new-year-s-2027",
-      "events": 24,
-      "counting": 0
     },
     {
       "name": "Power Hours",
