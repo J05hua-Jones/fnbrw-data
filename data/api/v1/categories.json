@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T02:11:34.844Z",
+  "generatedAt": "2027-01-01T02:34:43.709Z",
   "site": "https://tracking.fnbrw.com/",
   "categories": [
     {
@@ -8,12 +8,6 @@
       "slug": "chapter-8",
       "events": 2,
       "counting": 2
-    },
-    {
-      "name": "Collab",
-      "slug": "collab",
-      "events": 3,
-      "counting": 3
     },
     {
       "name": "Other Mode Countdowns",
@@ -30,8 +24,8 @@
     {
       "name": "Item Shop",
       "slug": "item-shop",
-      "events": 23,
-      "counting": 23
+      "events": 10,
+      "counting": 10
     },
     {
       "name": "Seasonal Event",

@@ -1,9 +1,329 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T02:11:34.844Z",
+  "generatedAt": "2027-01-01T02:34:43.709Z",
   "site": "https://tracking.fnbrw.com/",
   "about": "What changed, newest first. Kept for 60 days.",
   "changes": [
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-woodsysidekick-added",
+      "type": "added",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_WoodsySidekick",
+        "name": "Woodsy Sidekick",
+        "category": "Item Shop",
+        "endTime": "2027-01-04T00:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_WoodsySidekick"
+      },
+      "from": null,
+      "to": "2027-01-04T00:00:00Z",
+      "text": "New: Woodsy Sidekick (2027-01-04 00:00 UTC)"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-ben10skin-added",
+      "type": "added",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Ben10Skin",
+        "name": "Ben 10",
+        "category": "Item Shop",
+        "endTime": "2027-01-03T00:00:00Z",
+        "accuracy": "confirmed",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Ben10Skin"
+      },
+      "from": null,
+      "to": "2027-01-03T00:00:00Z",
+      "text": "New: Ben 10 (2027-01-03 00:00 UTC)"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-collab-scottpilgrim-skins-leak-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "Collab_ScottPilgrim_Skins_Leak",
+        "name": "Scott Pilgrim & Ramona Flowers Skins",
+        "category": "Collab",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=Collab_ScottPilgrim_Skins_Leak"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Scott Pilgrim & Ramona Flowers Skins"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-collab-cyberpunkedgerunners-skins-leak-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "Collab_CyberpunkEdgerunners_Skins_Leak",
+        "name": "Cyberpunk: Edgerunners Collab",
+        "category": "Collab",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=Collab_CyberpunkEdgerunners_Skins_Leak"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Cyberpunk: Edgerunners Collab"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-reanimal-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_Reanimal",
+        "name": "Reanimal Skin",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_Reanimal"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Reanimal Skin"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-leagueoflegends-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_LeagueOfLegends",
+        "name": "League of Legends Skin",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_LeagueOfLegends"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: League of Legends Skin"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-elitekadothorne-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_EliteKadoThorne",
+        "name": "Elite Kado Thorne Skin",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_EliteKadoThorne"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Elite Kado Thorne Skin"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-forsworntrooper-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_ForswornTrooper",
+        "name": "Forsworn Trooper Skin",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_ForswornTrooper"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Forsworn Trooper Skin"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-netprotector-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_NetProtector",
+        "name": "Net Protector Skin",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_NetProtector"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Net Protector Skin"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-nightlotus-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_NightLotus",
+        "name": "Night Lotus Skin",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_NightLotus"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Night Lotus Skin"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-rebloomednightrose-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_RebloomedNightRose",
+        "name": "Rebloomed Night Rose Skin",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_RebloomedNightRose"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Rebloomed Night Rose Skin"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-lcprogue-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_LcpRogue",
+        "name": "LCP Rogue Skin",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_LcpRogue"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: LCP Rogue Skin"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-thesimpsons-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_TheSimpsons",
+        "name": "The Simpsons Skin",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_TheSimpsons"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: The Simpsons Skin"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-fantasticfour-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_FantasticFour",
+        "name": "Fantastic Four Skin",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_FantasticFour"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Fantastic Four Skin"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-magnussidekick-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_MagnusSidekick",
+        "name": "Magnus Sidekick",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_MagnusSidekick"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Magnus Sidekick"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-dodgersidekick-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_DodgerSidekick",
+        "name": "Dodger Sidekick",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_DodgerSidekick"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Dodger Sidekick"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-crystallizedpunisherpickaxe-remov",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_CrystallizedPunisherPickaxe",
+        "name": "Crystallized Punisher Pickaxe",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_CrystallizedPunisherPickaxe"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Crystallized Punisher Pickaxe"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-nov2026-vulcancarbody-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_Nov2026_VulcanCarBody",
+        "name": "Vulcan Car Body",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_VulcanCarBody"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Vulcan Car Body"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-collab-familyguy-santapeter-tease-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "Collab_FamilyGuy_SantaPeter_Tease",
+        "name": "Family Guy Santa Skin (likely Peter Griffin)",
+        "category": "Collab",
+        "endTime": null,
+        "accuracy": "unconfirmed",
+        "link": "https://tracking.fnbrw.com/?event=Collab_FamilyGuy_SantaPeter_Tease"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Family Guy Santa Skin (likely Peter Griffin)"
+    },
+    {
+      "id": "2027-01-01t02-34-43-709z-itemshop-leak-helloneighbor-removed",
+      "type": "removed",
+      "at": "2027-01-01T02:34:43.709Z",
+      "event": {
+        "id": "ItemShop_Leak_HelloNeighbor",
+        "name": "Hello Neighbor Skin",
+        "category": "Item Shop",
+        "endTime": null,
+        "accuracy": "leaked",
+        "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_HelloNeighbor"
+      },
+      "from": null,
+      "to": null,
+      "text": "Removed: Hello Neighbor Skin"
+    },
     {
       "id": "2027-01-01t02-11-34-844z-c8s1-powerhour7-added",
       "type": "added",
