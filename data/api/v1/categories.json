@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T22:06:00.122Z",
-  "site": "https://tracking.fnbrw.com/",
+  "generatedAt": "2027-01-02T16:13:50.331Z",
+  "site": "http://localhost:8765/",
   "categories": [
     {
       "name": "Chapter 8",
@@ -24,8 +24,8 @@
     {
       "name": "Seasonal Event",
       "slug": "seasonal-event",
-      "events": 1,
-      "counting": 1
+      "events": 29,
+      "counting": 29
     },
     {
       "name": "Game Updates",
@@ -36,8 +36,8 @@
     {
       "name": "Competitive",
       "slug": "competitive",
-      "events": 130,
-      "counting": 130
+      "events": 173,
+      "counting": 173
     },
     {
       "name": "Power Hours",

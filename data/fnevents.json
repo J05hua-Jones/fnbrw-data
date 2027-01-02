@@ -1495,5 +1495,730 @@
     "accuracy": "confirmed",
     "id": "ItemShop_Ben10Skin",
     "image": "images/ben-10-4d8858b8.jpg"
+  },
+  {
+    "id": "Competitive_EU_SoloRankedCup_20270104_Event3",
+    "name": "Solo Ranked Cup",
+    "status": "Event 3 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-04T18:00:00Z",
+    "endTime": "2027-01-04T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_SoloRankedCup_20270104_Event3_2",
+    "name": "Solo Ranked Cup",
+    "status": "Event 3 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-04T18:00:00Z",
+    "endTime": "2027-01-04T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_DuosReloadRankedCup_20270105_Event3",
+    "name": "Duos Reload Ranked Cup",
+    "status": "Event 3 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-05T18:00:00Z",
+    "endTime": "2027-01-05T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_DuosReloadRankedCup_20270105_Event3_2",
+    "name": "Duos Reload Ranked Cup",
+    "status": "Event 3 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-05T18:00:00Z",
+    "endTime": "2027-01-05T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_ArenasFightNight_20270108",
+    "name": "Arenas Fight Night",
+    "status": "16:00–16:29 UTC (EU)",
+    "startTime": "2027-01-08T16:00:00Z",
+    "endTime": "2027-01-08T16:29:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_ArenasFightNight_20270108_Finals",
+    "name": "Arenas Fight Night",
+    "status": "Finals · 16:30–17:00 UTC (EU)",
+    "startTime": "2027-01-08T16:30:00Z",
+    "endTime": "2027-01-08T17:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_BRTriosVictoryCup_20270109_Round1Event1",
+    "name": "BR Trios Victory Cup",
+    "status": "Round 1 · Event 1 · 18:00–20:00 UTC (EU)",
+    "startTime": "2027-01-09T18:00:00Z",
+    "endTime": "2027-01-09T20:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_TriosRankedCup_20270109_Event1",
+    "name": "Trios Ranked Cup",
+    "status": "Event 1 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-09T18:00:00Z",
+    "endTime": "2027-01-09T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_TriosRankedCup_20270109_Event1_2",
+    "name": "Trios Ranked Cup",
+    "status": "Event 1 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-09T18:00:00Z",
+    "endTime": "2027-01-09T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_BRTriosVictoryCup_20270109_Round2Event1",
+    "name": "BR Trios Victory Cup",
+    "status": "Round 2 · Event 1 · 21:00–22:00 UTC (EU)",
+    "startTime": "2027-01-09T21:00:00Z",
+    "endTime": "2027-01-09T22:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_SoloRankedCup_20270111_Event4",
+    "name": "Solo Ranked Cup",
+    "status": "Event 4 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-11T18:00:00Z",
+    "endTime": "2027-01-11T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_SoloRankedCup_20270111_Event4_2",
+    "name": "Solo Ranked Cup",
+    "status": "Event 4 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-11T18:00:00Z",
+    "endTime": "2027-01-11T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_DuosReloadRankedCup_20270112_Event4",
+    "name": "Duos Reload Ranked Cup",
+    "status": "Event 4 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-12T18:00:00Z",
+    "endTime": "2027-01-12T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_DuosReloadRankedCup_20270112_Event4_2",
+    "name": "Duos Reload Ranked Cup",
+    "status": "Event 4 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-12T18:00:00Z",
+    "endTime": "2027-01-12T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_ArenasFightNight_20270115",
+    "name": "Arenas Fight Night",
+    "status": "16:00–16:29 UTC (EU)",
+    "startTime": "2027-01-15T16:00:00Z",
+    "endTime": "2027-01-15T16:29:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_ArenasFightNight_20270115_Finals",
+    "name": "Arenas Fight Night",
+    "status": "Finals · 16:30–17:00 UTC (EU)",
+    "startTime": "2027-01-15T16:30:00Z",
+    "endTime": "2027-01-15T17:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270116_Round1",
+    "name": "Fortnite Reload Championship Qualifier 1",
+    "status": "Round 1 · 18:00–20:30 UTC (EU)",
+    "startTime": "2027-01-16T18:00:00Z",
+    "endTime": "2027-01-16T20:30:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_TriosRankedCup_20270116_Event2",
+    "name": "Trios Ranked Cup",
+    "status": "Event 2 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-16T18:00:00Z",
+    "endTime": "2027-01-16T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_TriosRankedCup_20270116_Event2_2",
+    "name": "Trios Ranked Cup",
+    "status": "Event 2 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-16T18:00:00Z",
+    "endTime": "2027-01-16T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270117_Round2",
+    "name": "Fortnite Reload Championship Qualifier 1",
+    "status": "Round 2 · 18:00–20:30 UTC (EU)",
+    "startTime": "2027-01-17T18:00:00Z",
+    "endTime": "2027-01-17T20:30:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_SoloRankedCup_20270118_Event5",
+    "name": "Solo Ranked Cup",
+    "status": "Event 5 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-18T18:00:00Z",
+    "endTime": "2027-01-18T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_SoloRankedCup_20270118_Event5_2",
+    "name": "Solo Ranked Cup",
+    "status": "Event 5 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-18T18:00:00Z",
+    "endTime": "2027-01-18T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_DuosReloadRankedCup_20270119_Event5",
+    "name": "Duos Reload Ranked Cup",
+    "status": "Event 5 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-19T18:00:00Z",
+    "endTime": "2027-01-19T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_DuosReloadRankedCup_20270119_Event5_2",
+    "name": "Duos Reload Ranked Cup",
+    "status": "Event 5 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-19T18:00:00Z",
+    "endTime": "2027-01-19T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_ArenasFightNight_20270122",
+    "name": "Arenas Fight Night",
+    "status": "16:00–16:29 UTC (EU)",
+    "startTime": "2027-01-22T16:00:00Z",
+    "endTime": "2027-01-22T16:29:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_ArenasFightNight_20270122_Finals",
+    "name": "Arenas Fight Night",
+    "status": "Finals · 16:30–17:00 UTC (EU)",
+    "startTime": "2027-01-22T16:30:00Z",
+    "endTime": "2027-01-22T17:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270123_Heat1",
+    "name": "Fortnite Reload Championship Qualifier 1",
+    "status": "Heat 1 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-23T18:00:00Z",
+    "endTime": "2027-01-23T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_TriosRankedCup_20270123_Event3",
+    "name": "Trios Ranked Cup",
+    "status": "Event 3 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-23T18:00:00Z",
+    "endTime": "2027-01-23T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_TriosRankedCup_20270123_Event3_2",
+    "name": "Trios Ranked Cup",
+    "status": "Event 3 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-23T18:00:00Z",
+    "endTime": "2027-01-23T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270124_Heat2",
+    "name": "Fortnite Reload Championship Qualifier 1",
+    "status": "Heat 2 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-24T18:00:00Z",
+    "endTime": "2027-01-24T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270125_Round1",
+    "name": "Fortnite Reload Championship Qualifier 1",
+    "status": "Round 1 · 18:00–20:30 UTC (EU)",
+    "startTime": "2027-01-25T18:00:00Z",
+    "endTime": "2027-01-25T20:30:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_SoloRankedCup_20270125_Event6",
+    "name": "Solo Ranked Cup",
+    "status": "Event 6 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-25T18:00:00Z",
+    "endTime": "2027-01-25T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_SoloRankedCup_20270125_Event6_2",
+    "name": "Solo Ranked Cup",
+    "status": "Event 6 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-25T18:00:00Z",
+    "endTime": "2027-01-25T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270126_Finals",
+    "name": "Fortnite Reload Championship Qualifier 1",
+    "status": "Finals · 18:00–19:30 UTC (EU)",
+    "startTime": "2027-01-26T18:00:00Z",
+    "endTime": "2027-01-26T19:30:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_DuosReloadRankedCup_20270126_Event6",
+    "name": "Duos Reload Ranked Cup",
+    "status": "Event 6 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-26T18:00:00Z",
+    "endTime": "2027-01-26T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_DuosReloadRankedCup_20270126_Event6_2",
+    "name": "Duos Reload Ranked Cup",
+    "status": "Event 6 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-26T18:00:00Z",
+    "endTime": "2027-01-26T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_ArenasFightNight_20270129",
+    "name": "Arenas Fight Night",
+    "status": "16:00–16:29 UTC (EU)",
+    "startTime": "2027-01-29T16:00:00Z",
+    "endTime": "2027-01-29T16:29:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_ArenasFightNight_20270129_Finals",
+    "name": "Arenas Fight Night",
+    "status": "Finals · 16:30–17:00 UTC (EU)",
+    "startTime": "2027-01-29T16:30:00Z",
+    "endTime": "2027-01-29T17:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_TriosRankedCup_20270130_Event4",
+    "name": "Trios Ranked Cup",
+    "status": "Event 4 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-30T18:00:00Z",
+    "endTime": "2027-01-30T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_TriosRankedCup_20270130_Event4_2",
+    "name": "Trios Ranked Cup",
+    "status": "Event 4 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-30T18:00:00Z",
+    "endTime": "2027-01-30T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270131_Finals",
+    "name": "Fortnite Reload Championship Qualifier 1",
+    "status": "Finals · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-01-31T18:00:00Z",
+    "endTime": "2027-01-31T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_SoloRankedCup_20270201_Event7",
+    "name": "Solo Ranked Cup",
+    "status": "Event 7 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-02-01T18:00:00Z",
+    "endTime": "2027-02-01T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Competitive_EU_SoloRankedCup_20270201_Event7_2",
+    "name": "Solo Ranked Cup",
+    "status": "Event 7 · 18:00–21:00 UTC (EU)",
+    "startTime": "2027-02-01T18:00:00Z",
+    "endTime": "2027-02-01T21:00:00Z",
+    "category": "Competitive",
+    "accuracy": "confirmed",
+    "location": "EU",
+    "auto": "epic"
+  },
+  {
+    "id": "Game_JunoQuestRepeatable_20270204",
+    "name": "Juno Quest Repeatable ends",
+    "status": "In-game event",
+    "endTime": "2027-02-04T08:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_ForbiddenFruitQuestsMapDiscovery01_20270615",
+    "name": "Forbidden Fruit Quests Map Discovery 01 ends",
+    "status": "In-game event",
+    "endTime": "2027-06-15T13:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_ForbiddenFruitQuestsEvergreen_20270615",
+    "name": "Forbidden Fruit Quests Evergreen ends",
+    "status": "In-game event",
+    "endTime": "2027-06-15T13:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_SquareClubDailyQuests_20270715",
+    "name": "Square Club Daily Quests ends",
+    "status": "In-game event",
+    "endTime": "2027-07-15T04:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_SquareClubS03Quests_20270204",
+    "name": "Square Club S03 Quests ends",
+    "status": "In-game event",
+    "endTime": "2027-02-04T05:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_SparksSeason16_20270122",
+    "name": "Sparks Season16 ends",
+    "status": "In-game event",
+    "endTime": "2027-01-22T00:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_SuperLevels20TimerS44_20270108",
+    "name": "Super Levels20 Timer S44 ends",
+    "status": "In-game event",
+    "endTime": "2027-01-08T08:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_PortableExtractorS44_20270304",
+    "name": "Portable Extractor S44 ends",
+    "status": "In-game event",
+    "endTime": "2027-03-04T06:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_PortableCrateGizmoS44_20270304",
+    "name": "Portable Crate Gizmo S44 ends",
+    "status": "In-game event",
+    "endTime": "2027-03-04T06:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_LuckyLocatorGizmoS44_20270304",
+    "name": "Lucky Locator Gizmo S44 ends",
+    "status": "In-game event",
+    "endTime": "2027-03-04T06:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_RunSaverGizmoS44_20270304",
+    "name": "Run Saver Gizmo S44 ends",
+    "status": "In-game event",
+    "endTime": "2027-03-04T06:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_SpriteLocatorGizmoS44_20270304",
+    "name": "Sprite Locator Gizmo S44 ends",
+    "status": "In-game event",
+    "endTime": "2027-03-04T06:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_JunoSeason08Pass_20270204",
+    "name": "Juno Season 08 Pass ends",
+    "status": "In-game event",
+    "endTime": "2027-02-04T21:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_SparksSpicyElbowJamDaily_20270121",
+    "name": "Sparks Spicy Elbow Jam Daily ends",
+    "status": "In-game event",
+    "endTime": "2027-01-21T09:00:23Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_SparksSpicyElbowWeeklyQuestsW01_20270121",
+    "name": "Sparks Spicy Elbow Weekly Quests W01 ends",
+    "status": "In-game event",
+    "endTime": "2027-01-21T09:00:30Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_SparksSpicyElbow_20270121",
+    "name": "Sparks Spicy Elbow ends",
+    "status": "In-game event",
+    "endTime": "2027-01-21T09:00:55Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_SparksSpicyElbowWeeklyChallenges_20270121",
+    "name": "Sparks Spicy Elbow Weekly Challenges ends",
+    "status": "In-game event",
+    "endTime": "2027-01-21T09:00:53Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_BloomingPledgeSupplyDropGizmoS44_20270304",
+    "name": "Blooming Pledge Supply Drop Gizmo S44 ends",
+    "status": "In-game event",
+    "endTime": "2027-03-04T06:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_NarrativeLoadingScreen_20270109",
+    "name": "Narrative Loading Screen ends",
+    "status": "In-game event",
+    "endTime": "2027-01-09T05:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_ReloadQuestsOmegaEntrustMilestones_20270325",
+    "name": "Reload Quests Omega Entrust Milestones ends",
+    "status": "In-game event",
+    "endTime": "2027-03-25T08:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_ReloadQuestsOmegaEntrustReloaded_20270325",
+    "name": "Reload Quests Omega Entrust Reloaded ends",
+    "status": "In-game event",
+    "endTime": "2027-03-25T08:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_ReloadQuestsOmegaEntrustSpecificKickstart_20270325",
+    "name": "Reload Quests Omega Entrust Specific Kickstart ends",
+    "status": "In-game event",
+    "endTime": "2027-03-25T08:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_MapMastery05_20270325",
+    "name": "Map Mastery05 ends",
+    "status": "In-game event",
+    "endTime": "2027-03-25T08:00:00Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_BlastBerryFirstWin_20270325",
+    "name": "Blast Berry First Win ends",
+    "status": "In-game event",
+    "endTime": "2027-03-25T08:00:25Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_ReloadQuestsOmegaEntrustDuelRivals_20270325",
+    "name": "Reload Quests Omega Entrust Duel Rivals ends",
+    "status": "In-game event",
+    "endTime": "2027-03-25T08:00:48Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_SparksSpicyElbowWeeklyQuestsW02_20270121",
+    "name": "Sparks Spicy Elbow Weekly Quests W02 ends",
+    "status": "In-game event",
+    "endTime": "2027-01-21T09:00:50Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_SparksSpicyElbowWeeklyQuestsW03_20270121",
+    "name": "Sparks Spicy Elbow Weekly Quests W03 ends",
+    "status": "In-game event",
+    "endTime": "2027-01-21T09:00:07Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
+  },
+  {
+    "id": "Game_SparksSpicyElbowWeeklyCountdownW04_20270108",
+    "name": "Sparks Spicy Elbow Weekly Countdown W04 ends",
+    "status": "In-game event",
+    "endTime": "2027-01-08T00:00:58Z",
+    "category": "Seasonal Event",
+    "accuracy": "confirmed",
+    "auto": "epic-event"
   }
 ]

@@ -14,11 +14,18 @@
     },
     "shop": {
       "date": "2027-01-02",
-      "source": "fortnite-api",
-      "check": null,
+      "source": "both",
+      "check": {
+        "epicOffers": 353,
+        "fortniteApiOffers": 444,
+        "onlyInEpic": 0,
+        "onlyInFortniteApi": 91,
+        "priceDifferences": 0,
+        "agree": false
+      },
       "hash": "6563e7e15feb8d8f",
       "offers": 444,
-      "changedAt": "2027-01-02T06:27:06.518Z"
+      "changedAt": "2027-01-02T16:13:47.136Z"
     },
     "news": {
       "hash": "929179c1c91345a4d27a13e92851370ecaa7b73c",
@@ -29,12 +36,11 @@
       "image": "https://fortnite-api.com/images/map.png"
     },
     "modes": {
-      "count": 25,
-      "source": "fortnite-api",
-      "note": "Every playlist in the game files. Connect the fnbrw-epic worker for the modes in the game right now."
+      "count": 16,
+      "source": "epic"
     }
   },
   "vbuckIcon": "https://fortnite-api.com/images/vbuck.png",
-  "checkedAt": "2027-01-02T16:07:34.659Z",
-  "changedAt": "2027-01-02T16:07:34.659Z"
+  "checkedAt": "2027-01-02T16:13:48.777Z",
+  "changedAt": "2027-01-02T16:13:48.777Z"
 }
