@@ -36,11 +36,11 @@
       "image": "https://fortnite-api.com/images/map.png"
     },
     "modes": {
-      "count": 16,
+      "count": 13,
       "source": "epic"
     }
   },
   "vbuckIcon": "https://fortnite-api.com/images/vbuck.png",
-  "checkedAt": "2027-01-02T16:15:44.494Z",
-  "changedAt": "2027-01-02T16:15:44.494Z"
+  "checkedAt": "2027-01-02T16:59:58.030Z",
+  "changedAt": "2027-01-02T16:59:58.030Z"
 }
