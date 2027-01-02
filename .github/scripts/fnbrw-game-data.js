@@ -14,7 +14,7 @@
  *   game/news.json                     Battle Royale news
  *   game/map.json                      current map images and named places
  *   game/map-history.json              one entry each time the map image changes
- *   game/modes.json                    game modes (playlists) with pictures, newest first
+ *   game/modes.json                    game modes: from Epic's Discover page with the Epic worker, else Fortnite-API's playlists
  *
  * Files are only rewritten when their content really changes, so most runs commit nothing.
  * If Fortnite-API is down, nothing is touched and the last good files stay in place.
@@ -69,6 +69,13 @@ async function get(p, tries = 3) {
     } catch (e) { last = e; await new Promise((r) => setTimeout(r, 1500 * (i + 1))); }
   }
   throw new Error(p + ': ' + (last && last.message));
+}
+async function epicGetJson(route, ms) {
+  if (!process.env.EPIC_WORKER_URL || !process.env.EPIC_WORKER_KEY) return null;
+  const res = await fetch(process.env.EPIC_WORKER_URL.replace(/\/+$/, '') + route, { headers: { 'X-FNBRW-Key': process.env.EPIC_WORKER_KEY }, signal: AbortSignal.timeout(ms || 30000) });
+  const j = await res.json().catch(() => null);
+  if (!res.ok) throw new Error('HTTP ' + res.status + (j && j.error ? ' ' + j.error : ''));
+  return j;
 }
 async function epicShop() {
   if (!process.env.EPIC_WORKER_URL || !process.env.EPIC_WORKER_KEY) return null;
@@ -291,19 +298,49 @@ const GROUPS = ['br', 'tracks', 'instruments', 'cars', 'legoKits'];
     }
   } catch (e) { log('map skipped:', e.message); meta.parts.map = Object.assign({}, meta.parts.map, { lastError: e.message, lastErrorAt: nowIso() }); }
 
-  /* 5. Modes (playlists). Fortnite-API lists every playlist the game knows; tournaments and ones without a picture are left out. */
+  /* 5. Modes. With the fnbrw-epic worker: the Epic-made modes in the game right now, from Epic's own Discover page.
+   * Without it (or if Epic doesn't answer): a recent Epic list is kept; only if there has never been one, Fortnite-API's
+   * playlist list is used (that lists every playlist in the game files, old ones too). */
+  const modeKind = (t, limited) => {
+    t = String(t).toLowerCase();
+    if (/juno|lego/.test(t)) return 'lego';
+    if (/pilgrim|festival|fmjam|sparks/.test(t)) return 'festival';
+    if (/delmar|rocket racing/.test(t)) return 'racing';
+    if (/ranked|habanero/.test(t)) return 'ranked';
+    if (limited) return 'ltm';
+    return 'core';
+  };
+  const about = (n) => { if (typeof n !== 'number' || n < 0) return null; if (n < 100) return n; const p = Math.pow(10, Math.floor(Math.log10(n)) - 1); return Math.round(n / p) * p; };   // 2 figures, so the file doesn't change every run
+  let modesDone = false;
   try {
+    const em = await epicGetJson('/modes', 60000);
+    if (em && Array.isArray(em.modes) && em.modes.length) {
+      const epicKind = (m) => {
+        const t = m.code + ' ' + (m.productTag || '') + ' ' + m.title;
+        const k = modeKind(t, false);
+        if (k !== 'core') return k;
+        return /Product\.BR|set_br_|set_nobuildbr|nobuild|playlist_(default|trios)|blastberry|reload|blitz/i.test(t) ? 'core' : 'other';
+      };
+      const modes = em.modes.map((m, i) => ({ id: m.code, name: m.title, subName: null, description: m.tagline || null, type: epicKind(m),
+        image: m.image || null, imageLarge: m.imageLarge || null, playing: about(m.ccu), section: m.panel || null, order: i,
+        parts: (m.subModes || []).map((x) => ({ id: x.code, name: x.title })), updated: m.updated || null }));
+      if (writeJson('modes.json', { generatedAt: nowIso(), source: 'epic', checkedAt: em.checkedAt || nowIso(), count: modes.length, modes })) changed.push('modes');
+      meta.parts.modes = { count: modes.length, source: 'epic' };
+      modesDone = true;
+    }
+  } catch (e) { log('epic modes: ' + e.message); }
+  if (!modesDone) {
+    const had = readJson(path.join(OUT, 'modes.json'));
+    if (had && had.source === 'epic' && Date.now() - Date.parse(had.checkedAt || 0) < 7 * 86400000) {
+      log('modes: Epic did not answer, keeping the list from ' + had.checkedAt);
+      meta.parts.modes = { count: had.count, source: 'epic', lastError: 'Epic did not answer this time', lastErrorAt: nowIso() };
+      modesDone = true;
+    }
+  }
+  if (!modesDone) try {
     const list = await get('/v1/playlists');
     if (Array.isArray(list)) {
-      const kindOf = (p) => {
-        const t = (p.id + ' ' + p.name + ' ' + (p.subName || '')).toLowerCase();
-        if (/juno|lego/.test(t)) return 'lego';
-        if (/pilgrim|festival|fmjam/.test(t)) return 'festival';
-        if (/delmar|rocket racing/.test(t)) return 'racing';
-        if (/ranked/.test(t)) return 'ranked';
-        if (p.isLimitedTimeMode) return 'ltm';
-        return 'core';
-      };
+      const kindOf = (p) => modeKind(p.id + ' ' + p.name + ' ' + (p.subName || ''), p.isLimitedTimeMode);
       const seen = new Map();
       for (const p of list) {
         if (!p || !p.id || !p.name || p.isTournament || !p.images || !p.images.showcase) continue;
@@ -315,8 +352,8 @@ const GROUPS = ['br', 'tracks', 'instruments', 'cars', 'legoKits'];
         if (!had || String(m.added || '') > String(had.added || '')) seen.set(k, m);
       }
       const modes = Array.from(seen.values()).sort((a, b) => String(b.added || '').localeCompare(String(a.added || ''))).slice(0, 400);
-      if (writeJson('modes.json', { generatedAt: nowIso(), count: modes.length, modes })) changed.push('modes');
-      meta.parts.modes = { count: modes.length };
+      if (writeJson('modes.json', { generatedAt: nowIso(), source: 'fortnite-api', count: modes.length, modes })) changed.push('modes');
+      meta.parts.modes = { count: modes.length, source: 'fortnite-api', note: 'Every playlist in the game files. Connect the fnbrw-epic worker for the modes in the game right now.' };
     }
   } catch (e) { log('modes skipped:', e.message); meta.parts.modes = Object.assign({}, meta.parts.modes, { lastError: e.message, lastErrorAt: nowIso() }); }
 
