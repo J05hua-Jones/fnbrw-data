@@ -29,10 +29,12 @@
       "image": "https://fortnite-api.com/images/map.png"
     },
     "modes": {
-      "count": 25
+      "count": 25,
+      "source": "fortnite-api",
+      "note": "Every playlist in the game files. Connect the fnbrw-epic worker for the modes in the game right now."
     }
   },
   "vbuckIcon": "https://fortnite-api.com/images/vbuck.png",
-  "checkedAt": "2027-01-02T15:09:38.590Z",
-  "changedAt": "2027-01-02T06:27:06.942Z"
+  "checkedAt": "2027-01-02T16:07:34.659Z",
+  "changedAt": "2027-01-02T16:07:34.659Z"
 }
