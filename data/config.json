@@ -337,5 +337,18 @@
     "tracking": {
       "message": "{data_set_invalid}"
     }
+  },
+  "autoTournaments": {
+    "enabled": true,
+    "regions": [
+      "EU"
+    ],
+    "days": 7,
+    "category": "Competitive"
+  },
+  "epicSync": {
+    "season": true,
+    "events": true,
+    "category": "Seasonal Event"
   }
 }
