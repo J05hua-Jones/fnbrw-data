@@ -343,12 +343,12 @@
     "regions": [
       "EU"
     ],
-    "days": 7,
+    "days": 31,
     "category": "Competitive"
   },
   "epicSync": {
-    "season": false,
-    "events": false,
+    "season": true,
+    "events": true,
     "category": "Seasonal Event"
   }
 }
