@@ -94,10 +94,10 @@
     }
   },
   "outage": {
-    "enabled": false,
-    "title": "{No_Data}",
+    "enabled": true,
+    "title": "FNBRW Down",
     "expectedBack": "2026-12-23T18:00:00Z",
-    "message": "{No_Data}"
+    "message": "We're working to restore services as soon as we can."
   },
   "theme": {
     "id": "winterfest",
