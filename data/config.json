@@ -347,8 +347,8 @@
     "category": "Competitive"
   },
   "epicSync": {
-    "season": true,
-    "events": true,
+    "season": false,
+    "events": false,
     "category": "Seasonal Event"
   }
 }
