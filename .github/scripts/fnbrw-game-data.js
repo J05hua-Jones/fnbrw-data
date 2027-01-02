@@ -321,7 +321,8 @@ const GROUPS = ['br', 'tracks', 'instruments', 'cars', 'legoKits'];
         if (k !== 'core') return k;
         return /Product\.BR|set_br_|set_nobuildbr|nobuild|playlist_(default|trios)|blastberry|reload|blitz/i.test(t) ? 'core' : 'other';
       };
-      const modes = em.modes.map((m, i) => ({ id: m.code, name: m.title, subName: null, description: m.tagline || null, type: epicKind(m),
+      const shown = em.modes.filter((m) => !/tournament settings|\btesting\b/i.test(m.title || ''));   // copies of normal modes set up for tournaments
+      const modes = shown.map((m, i) => ({ id: m.code, name: m.title, subName: null, description: m.tagline || null, type: epicKind(m),
         image: m.image || null, imageLarge: m.imageLarge || null, playing: about(m.ccu), section: m.panel || null, order: i,
         parts: (m.subModes || []).map((x) => ({ id: x.code, name: x.title })), updated: m.updated || null }));
       if (writeJson('modes.json', { generatedAt: nowIso(), source: 'epic', checkedAt: em.checkedAt || nowIso(), count: modes.length, modes })) changed.push('modes');
