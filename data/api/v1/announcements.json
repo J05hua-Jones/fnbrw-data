@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T16:51:56.856Z",
+  "generatedAt": "2027-01-02T17:04:29.599Z",
   "site": "https://tracking.fnbrw.com/",
   "announcements": [
     {
@@ -22,6 +22,16 @@
       "startDate": null,
       "endDate": null,
       "postedAt": null
+    },
+    {
+      "id": "outage-202701021702",
+      "type": "outage",
+      "title": "About the situation",
+      "message": "We're currently experiencing a total failure in our api. which makes FNBRW impossible to run. We're working as hard as we can to get services back as soon as we can.\n\nPremium Users will be awarded 1 additional day of premium at no extra cost.",
+      "text": "About the situation: We're currently experiencing a total failure in our api. which makes FNBRW impossible to run. We're working as hard as we can to get services back as soon as we can. Premium Users will be awarded 1 additional day of premium at no extra cost.",
+      "startDate": null,
+      "endDate": null,
+      "postedAt": "2027-01-02T17:02:45.553Z"
     }
   ]
 }
