@@ -22,5 +22,18 @@
     "autoClose": false,
     "autoCloseSeconds": 0,
     "rememberDismissal": true
+  },
+  {
+    "id": "outage-202701021702",
+    "enabled": true,
+    "type": "outage",
+    "title": "About the situation",
+    "message": "We're currently experiencing a total failure in our api. which makes FNBRW impossible to run. We're working as hard as we can to get services back as soon as we can.\n\nPremium Users will be awarded 1 additional day of premium at no extra cost.",
+    "icon": "fa-triangle-exclamation",
+    "dismissable": false,
+    "autoClose": false,
+    "autoCloseSeconds": 0,
+    "postedAt": "2027-01-02T17:02:45.553Z",
+    "rememberDismissal": true
   }
 ]
