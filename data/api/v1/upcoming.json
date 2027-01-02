@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T16:13:50.331Z",
-  "site": "http://localhost:8765/",
+  "generatedAt": "2027-01-02T16:51:56.856Z",
+  "site": "https://tracking.fnbrw.com/",
   "events": [
     {
       "id": "C8S1_PowerHour7",
@@ -18,7 +18,7 @@
       "series": "Chapter 8 Season 1 Infinite Hours",
       "image": "https://raw.githubusercontent.com/J05hua-Jones/fnbrw-data/main/data/images/infinite-hours-7-0b04f53c.jpg",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=C8S1_PowerHour7"
+      "link": "https://tracking.fnbrw.com/?event=C8S1_PowerHour7"
     },
     {
       "id": "ItemShop_Ben10Skin",
@@ -35,7 +35,7 @@
       "series": null,
       "image": "https://raw.githubusercontent.com/J05hua-Jones/fnbrw-data/main/data/images/ben-10-4d8858b8.jpg",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=ItemShop_Ben10Skin"
+      "link": "https://tracking.fnbrw.com/?event=ItemShop_Ben10Skin"
     },
     {
       "id": "C8S1_PowerHour8",
@@ -52,7 +52,7 @@
       "series": "Chapter 8 Season 1 Infinite Hours",
       "image": "https://raw.githubusercontent.com/J05hua-Jones/fnbrw-data/main/data/images/infinite-hours-8-d4f528ca.jpg",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=C8S1_PowerHour8"
+      "link": "https://tracking.fnbrw.com/?event=C8S1_PowerHour8"
     },
     {
       "id": "ItemShop_WoodsySidekick",
@@ -69,7 +69,7 @@
       "series": null,
       "image": "https://raw.githubusercontent.com/J05hua-Jones/fnbrw-data/main/data/images/woodsy-sidekick-595a3926.jpg",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=ItemShop_WoodsySidekick"
+      "link": "https://tracking.fnbrw.com/?event=ItemShop_WoodsySidekick"
     },
     {
       "id": "Competitive_EU_SoloRankedCupBattleRoyale_20270104_Event3",
@@ -86,7 +86,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270104_Event3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270104_Event3"
     },
     {
       "id": "Competitive_EU_SoloRankedCupZeroBuild_20270104_Event3",
@@ -103,7 +103,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupZeroBuild_20270104_Event3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20270104_Event3"
     },
     {
       "id": "Competitive_EU_BattleRoyalePRCup_20270104_Event1",
@@ -120,7 +120,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BattleRoyalePRCup_20270104_Event1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BattleRoyalePRCup_20270104_Event1"
     },
     {
       "id": "Competitive_EU_SoloRankedCup_20270104_Event3",
@@ -137,7 +137,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCup_20270104_Event3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCup_20270104_Event3"
     },
     {
       "id": "Competitive_EU_SoloRankedCup_20270104_Event3_2",
@@ -154,7 +154,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCup_20270104_Event3_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCup_20270104_Event3_2"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupBattleRoyale_20270105_Event3",
@@ -171,7 +171,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270105_Event3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270105_Event3"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupZeroBuild_20270105_Event3",
@@ -188,7 +188,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270105_Event3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270105_Event3"
     },
     {
       "id": "Competitive_EU_ReloadPRCup_20270105_Event1",
@@ -205,7 +205,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadPRCup_20270105_Event1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadPRCup_20270105_Event1"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCup_20270105_Event3",
@@ -222,7 +222,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCup_20270105_Event3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCup_20270105_Event3"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCup_20270105_Event3_2",
@@ -239,7 +239,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCup_20270105_Event3_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCup_20270105_Event3_2"
     },
     {
       "id": "SeasonalEvent_Winterfest_End_2026",
@@ -256,7 +256,7 @@
       "series": null,
       "image": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmxozixpo2suy07n06hivh5n5",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=SeasonalEvent_Winterfest_End_2026"
+      "link": "https://tracking.fnbrw.com/?event=SeasonalEvent_Winterfest_End_2026"
     },
     {
       "id": "1797352377423",
@@ -273,7 +273,7 @@
       "series": null,
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=1797352377423"
+      "link": "https://tracking.fnbrw.com/?event=1797352377423"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270107_Event4Round1",
@@ -290,7 +290,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270107_Event4Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270107_Event4Round1"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270107_Event4Round2",
@@ -307,7 +307,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270107_Event4Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270107_Event4Round2"
     },
     {
       "id": "LEGO_Odyssey_Doomed_EventEnd",
@@ -324,7 +324,7 @@
       "series": null,
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIQBsnfh6wW8ErtK1ErgAc7o6oRCmqBcxNselDfyXGAqEYiDFikY79yr8c&s=10",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=LEGO_Odyssey_Doomed_EventEnd"
+      "link": "https://tracking.fnbrw.com/?event=LEGO_Odyssey_Doomed_EventEnd"
     },
     {
       "id": "Game_SparksSpicyElbowWeeklyCountdownW04_20270108",
@@ -341,7 +341,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_SparksSpicyElbowWeeklyCountdownW04_20270108"
+      "link": "https://tracking.fnbrw.com/?event=Game_SparksSpicyElbowWeeklyCountdownW04_20270108"
     },
     {
       "id": "Game_SuperLevels20TimerS44_20270108",
@@ -358,7 +358,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_SuperLevels20TimerS44_20270108"
+      "link": "https://tracking.fnbrw.com/?event=Game_SuperLevels20TimerS44_20270108"
     },
     {
       "id": "Competitive_EU_ArenasFightNight_20270108",
@@ -375,7 +375,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasFightNight_20270108"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasFightNight_20270108"
     },
     {
       "id": "Competitive_EU_ArenasFightNight_20270108_Finals",
@@ -392,7 +392,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasFightNight_20270108_Finals"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasFightNight_20270108_Finals"
     },
     {
       "id": "Game_NarrativeLoadingScreen_20270109",
@@ -409,7 +409,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_NarrativeLoadingScreen_20270109"
+      "link": "https://tracking.fnbrw.com/?event=Game_NarrativeLoadingScreen_20270109"
     },
     {
       "id": "Competitive_EU_BRTriosVictoryCup_20270109_Round1Event1",
@@ -426,7 +426,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BRTriosVictoryCup_20270109_Round1Event1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BRTriosVictoryCup_20270109_Round1Event1"
     },
     {
       "id": "Competitive_EU_BattleRoyalePRCup_20270109_Event2",
@@ -443,7 +443,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BattleRoyalePRCup_20270109_Event2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BattleRoyalePRCup_20270109_Event2"
     },
     {
       "id": "Competitive_EU_ArenasCircuit_20270109_Session1",
@@ -460,7 +460,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasCircuit_20270109_Session1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasCircuit_20270109_Session1"
     },
     {
       "id": "Competitive_EU_TriosRankedCupBattleRoyale_20270109_Event1",
@@ -477,7 +477,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270109_Event1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270109_Event1"
     },
     {
       "id": "Competitive_EU_TriosRankedCupZeroBuild_20270109_Event1",
@@ -494,7 +494,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupZeroBuild_20270109_Event1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupZeroBuild_20270109_Event1"
     },
     {
       "id": "Competitive_EU_BRTriosVictoryCupBattleRoyale_20270109_Event1Round1",
@@ -511,7 +511,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BRTriosVictoryCupBattleRoyale_20270109_Event1Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BRTriosVictoryCupBattleRoyale_20270109_Event1Round1"
     },
     {
       "id": "Competitive_EU_TriosRankedCup_20270109_Event1",
@@ -528,7 +528,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCup_20270109_Event1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCup_20270109_Event1"
     },
     {
       "id": "Competitive_EU_TriosRankedCup_20270109_Event1_2",
@@ -545,7 +545,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCup_20270109_Event1_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCup_20270109_Event1_2"
     },
     {
       "id": "Competitive_EU_BRTriosVictoryCup_20270109_Round2Event1",
@@ -562,7 +562,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BRTriosVictoryCup_20270109_Round2Event1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BRTriosVictoryCup_20270109_Round2Event1"
     },
     {
       "id": "Competitive_EU_BRTriosVictoryCupBattleRoyale_20270109_Event1Round2",
@@ -579,7 +579,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BRTriosVictoryCupBattleRoyale_20270109_Event1Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BRTriosVictoryCupBattleRoyale_20270109_Event1Round2"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270110_Event2Round1",
@@ -596,7 +596,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270110_Event2Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270110_Event2Round1"
     },
     {
       "id": "Competitive_EU_ReloadZeroBuildPRCup_20270110_Event1",
@@ -613,7 +613,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadZeroBuildPRCup_20270110_Event1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadZeroBuildPRCup_20270110_Event1"
     },
     {
       "id": "Competitive_EU_ReloadPRCup_20270110_Event2",
@@ -630,7 +630,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadPRCup_20270110_Event2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadPRCup_20270110_Event2"
     },
     {
       "id": "Competitive_EU_ReloadDuosVictoryCup_20270110_Event1Round1",
@@ -647,7 +647,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadDuosVictoryCup_20270110_Event1Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadDuosVictoryCup_20270110_Event1Round1"
     },
     {
       "id": "Competitive_EU_ReloadDuosVictoryCup_20270110_Event1Round2",
@@ -664,7 +664,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadDuosVictoryCup_20270110_Event1Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadDuosVictoryCup_20270110_Event1Round2"
     },
     {
       "id": "Competitive_EU_SoloRankedCupBattleRoyale_20270111_Event4",
@@ -681,7 +681,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270111_Event4"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270111_Event4"
     },
     {
       "id": "Competitive_EU_SoloRankedCupZeroBuild_20270111_Event4",
@@ -698,7 +698,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupZeroBuild_20270111_Event4"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20270111_Event4"
     },
     {
       "id": "Competitive_EU_BattleRoyalePRCup_20270111_Event3",
@@ -715,7 +715,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BattleRoyalePRCup_20270111_Event3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BattleRoyalePRCup_20270111_Event3"
     },
     {
       "id": "Competitive_EU_SoloRankedCup_20270111_Event4",
@@ -732,7 +732,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCup_20270111_Event4"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCup_20270111_Event4"
     },
     {
       "id": "Competitive_EU_SoloRankedCup_20270111_Event4_2",
@@ -749,7 +749,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCup_20270111_Event4_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCup_20270111_Event4_2"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupBattleRoyale_20270112_Event4",
@@ -766,7 +766,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270112_Event4"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270112_Event4"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupZeroBuild_20270112_Event4",
@@ -783,7 +783,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270112_Event4"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270112_Event4"
     },
     {
       "id": "Competitive_EU_ReloadPRCup_20270112_Event3",
@@ -800,7 +800,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadPRCup_20270112_Event3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadPRCup_20270112_Event3"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCup_20270112_Event4",
@@ -817,7 +817,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCup_20270112_Event4"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCup_20270112_Event4"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCup_20270112_Event4_2",
@@ -834,7 +834,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCup_20270112_Event4_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCup_20270112_Event4_2"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270114_Event5Round1",
@@ -851,7 +851,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270114_Event5Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270114_Event5Round1"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270114_Event5Round2",
@@ -868,7 +868,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270114_Event5Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270114_Event5Round2"
     },
     {
       "id": "Competitive_EU_ArenasFightNight_20270115",
@@ -885,7 +885,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasFightNight_20270115"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasFightNight_20270115"
     },
     {
       "id": "Competitive_EU_ArenasFightNight_20270115_Finals",
@@ -902,7 +902,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasFightNight_20270115_Finals"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasFightNight_20270115_Finals"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270115_Event2Round2",
@@ -919,7 +919,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270115_Event2Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270115_Event2Round2"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270116_Round1",
@@ -936,7 +936,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270116_Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270116_Round1"
     },
     {
       "id": "Competitive_EU_BattleRoyalePRCup_20270116_Event4",
@@ -953,7 +953,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BattleRoyalePRCup_20270116_Event4"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BattleRoyalePRCup_20270116_Event4"
     },
     {
       "id": "Competitive_EU_ArenasCircuit_20270116_Session2",
@@ -970,7 +970,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasCircuit_20270116_Session2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasCircuit_20270116_Session2"
     },
     {
       "id": "Competitive_EU_TriosRankedCupBattleRoyale_20270116_Event2",
@@ -987,7 +987,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270116_Event2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270116_Event2"
     },
     {
       "id": "Competitive_EU_TriosRankedCupZeroBuild_20270116_Event2",
@@ -1004,7 +1004,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupZeroBuild_20270116_Event2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupZeroBuild_20270116_Event2"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1Rounds_20270116_Round1",
@@ -1021,7 +1021,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1Rounds_20270116_Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1Rounds_20270116_Round1"
     },
     {
       "id": "Competitive_EU_TriosRankedCup_20270116_Event2",
@@ -1038,7 +1038,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCup_20270116_Event2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCup_20270116_Event2"
     },
     {
       "id": "Competitive_EU_TriosRankedCup_20270116_Event2_2",
@@ -1055,7 +1055,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCup_20270116_Event2_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCup_20270116_Event2_2"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270117_Event3Round1",
@@ -1072,7 +1072,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270117_Event3Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270117_Event3Round1"
     },
     {
       "id": "Competitive_EU_ReloadZeroBuildPRCup_20270117_Event2",
@@ -1089,7 +1089,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadZeroBuildPRCup_20270117_Event2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadZeroBuildPRCup_20270117_Event2"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270117_Round2",
@@ -1106,7 +1106,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270117_Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270117_Round2"
     },
     {
       "id": "Competitive_EU_ReloadPRCup_20270117_Event4",
@@ -1123,7 +1123,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadPRCup_20270117_Event4"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadPRCup_20270117_Event4"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1Rounds_20270117_Round2",
@@ -1140,7 +1140,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1Rounds_20270117_Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1Rounds_20270117_Round2"
     },
     {
       "id": "Competitive_EU_SoloRankedCupBattleRoyale_20270118_Event5",
@@ -1157,7 +1157,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270118_Event5"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270118_Event5"
     },
     {
       "id": "Competitive_EU_SoloRankedCupZeroBuild_20270118_Event5",
@@ -1174,7 +1174,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupZeroBuild_20270118_Event5"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20270118_Event5"
     },
     {
       "id": "Competitive_EU_BattleRoyalePRCup_20270118_Event5",
@@ -1191,7 +1191,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BattleRoyalePRCup_20270118_Event5"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BattleRoyalePRCup_20270118_Event5"
     },
     {
       "id": "Competitive_EU_SoloRankedCup_20270118_Event5",
@@ -1208,7 +1208,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCup_20270118_Event5"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCup_20270118_Event5"
     },
     {
       "id": "Competitive_EU_SoloRankedCup_20270118_Event5_2",
@@ -1225,7 +1225,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCup_20270118_Event5_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCup_20270118_Event5_2"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupBattleRoyale_20270119_Event5",
@@ -1242,7 +1242,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270119_Event5"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270119_Event5"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupZeroBuild_20270119_Event5",
@@ -1259,7 +1259,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270119_Event5"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270119_Event5"
     },
     {
       "id": "Competitive_EU_ReloadPRCup_20270119_Event5",
@@ -1276,7 +1276,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadPRCup_20270119_Event5"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadPRCup_20270119_Event5"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCup_20270119_Event5",
@@ -1293,7 +1293,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCup_20270119_Event5"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCup_20270119_Event5"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCup_20270119_Event5_2",
@@ -1310,7 +1310,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCup_20270119_Event5_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCup_20270119_Event5_2"
     },
     {
       "id": "GameMode_NewSeason_Countdown_FEST_S16",
@@ -1327,7 +1327,7 @@
       "series": null,
       "image": "https://static.wikia.nocookie.net/vgost/images/d/df/FortniteFestival.webp/revision/latest?cb=20231225181708",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=GameMode_NewSeason_Countdown_FEST_S16"
+      "link": "https://tracking.fnbrw.com/?event=GameMode_NewSeason_Countdown_FEST_S16"
     },
     {
       "id": "1797352509052",
@@ -1344,7 +1344,7 @@
       "series": null,
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=1797352509052"
+      "link": "https://tracking.fnbrw.com/?event=1797352509052"
     },
     {
       "id": "Game_SparksSpicyElbowWeeklyQuestsW03_20270121",
@@ -1361,7 +1361,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_SparksSpicyElbowWeeklyQuestsW03_20270121"
+      "link": "https://tracking.fnbrw.com/?event=Game_SparksSpicyElbowWeeklyQuestsW03_20270121"
     },
     {
       "id": "Game_SparksSpicyElbowJamDaily_20270121",
@@ -1378,7 +1378,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_SparksSpicyElbowJamDaily_20270121"
+      "link": "https://tracking.fnbrw.com/?event=Game_SparksSpicyElbowJamDaily_20270121"
     },
     {
       "id": "Game_SparksSpicyElbowWeeklyQuestsW01_20270121",
@@ -1395,7 +1395,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_SparksSpicyElbowWeeklyQuestsW01_20270121"
+      "link": "https://tracking.fnbrw.com/?event=Game_SparksSpicyElbowWeeklyQuestsW01_20270121"
     },
     {
       "id": "Game_SparksSpicyElbowWeeklyQuestsW02_20270121",
@@ -1412,7 +1412,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_SparksSpicyElbowWeeklyQuestsW02_20270121"
+      "link": "https://tracking.fnbrw.com/?event=Game_SparksSpicyElbowWeeklyQuestsW02_20270121"
     },
     {
       "id": "Game_SparksSpicyElbowWeeklyChallenges_20270121",
@@ -1429,7 +1429,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_SparksSpicyElbowWeeklyChallenges_20270121"
+      "link": "https://tracking.fnbrw.com/?event=Game_SparksSpicyElbowWeeklyChallenges_20270121"
     },
     {
       "id": "Game_SparksSpicyElbow_20270121",
@@ -1446,7 +1446,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_SparksSpicyElbow_20270121"
+      "link": "https://tracking.fnbrw.com/?event=Game_SparksSpicyElbow_20270121"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270121_Event6Round1",
@@ -1463,7 +1463,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270121_Event6Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270121_Event6Round1"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270121_Event6Round2",
@@ -1480,7 +1480,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270121_Event6Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270121_Event6Round2"
     },
     {
       "id": "Game_SparksSeason16_20270122",
@@ -1497,7 +1497,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_SparksSeason16_20270122"
+      "link": "https://tracking.fnbrw.com/?event=Game_SparksSeason16_20270122"
     },
     {
       "id": "Competitive_EU_ArenasFightNight_20270122",
@@ -1514,7 +1514,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasFightNight_20270122"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasFightNight_20270122"
     },
     {
       "id": "Competitive_EU_ArenasFightNight_20270122_Finals",
@@ -1531,7 +1531,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasFightNight_20270122_Finals"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasFightNight_20270122_Finals"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270122_Event3Round2",
@@ -1548,7 +1548,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270122_Event3Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270122_Event3Round2"
     },
     {
       "id": "Competitive_EU_BattleRoyalePRCup_20270123_Event6",
@@ -1565,7 +1565,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BattleRoyalePRCup_20270123_Event6"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BattleRoyalePRCup_20270123_Event6"
     },
     {
       "id": "Competitive_EU_ArenasCircuit_20270123_Session3",
@@ -1582,7 +1582,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasCircuit_20270123_Session3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasCircuit_20270123_Session3"
     },
     {
       "id": "Competitive_EU_TriosRankedCupBattleRoyale_20270123_Event3",
@@ -1599,7 +1599,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270123_Event3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270123_Event3"
     },
     {
       "id": "Competitive_EU_TriosRankedCupZeroBuild_20270123_Event3",
@@ -1616,7 +1616,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupZeroBuild_20270123_Event3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupZeroBuild_20270123_Event3"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1Heats_20270123_Session1",
@@ -1633,7 +1633,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1Heats_20270123_Session1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1Heats_20270123_Session1"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270123_Heat1",
@@ -1650,7 +1650,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270123_Heat1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270123_Heat1"
     },
     {
       "id": "Competitive_EU_TriosRankedCup_20270123_Event3",
@@ -1667,7 +1667,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCup_20270123_Event3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCup_20270123_Event3"
     },
     {
       "id": "Competitive_EU_TriosRankedCup_20270123_Event3_2",
@@ -1684,7 +1684,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCup_20270123_Event3_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCup_20270123_Event3_2"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270124_Event4Round1",
@@ -1701,7 +1701,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270124_Event4Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270124_Event4Round1"
     },
     {
       "id": "Competitive_EU_ReloadZeroBuildPRCup_20270124_Event3",
@@ -1718,7 +1718,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadZeroBuildPRCup_20270124_Event3"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadZeroBuildPRCup_20270124_Event3"
     },
     {
       "id": "Competitive_EU_ReloadPRCup_20270124_Event6",
@@ -1735,7 +1735,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadPRCup_20270124_Event6"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadPRCup_20270124_Event6"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1Heats_20270124_Session2",
@@ -1752,7 +1752,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1Heats_20270124_Session2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1Heats_20270124_Session2"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270124_Heat2",
@@ -1769,7 +1769,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270124_Heat2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270124_Heat2"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270125_Round1",
@@ -1786,7 +1786,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270125_Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270125_Round1"
     },
     {
       "id": "Competitive_EU_SoloRankedCupBattleRoyale_20270125_Event6",
@@ -1803,7 +1803,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270125_Event6"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270125_Event6"
     },
     {
       "id": "Competitive_EU_SoloRankedCupZeroBuild_20270125_Event6",
@@ -1820,7 +1820,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupZeroBuild_20270125_Event6"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20270125_Event6"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1LastChanceQualifier_20270125_Round1",
@@ -1837,7 +1837,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1LastChanceQualifier_20270125_Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1LastChanceQualifier_20270125_Round1"
     },
     {
       "id": "Competitive_EU_SoloRankedCup_20270125_Event6",
@@ -1854,7 +1854,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCup_20270125_Event6"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCup_20270125_Event6"
     },
     {
       "id": "Competitive_EU_SoloRankedCup_20270125_Event6_2",
@@ -1871,7 +1871,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCup_20270125_Event6_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCup_20270125_Event6_2"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270126_Finals",
@@ -1888,7 +1888,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270126_Finals"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270126_Finals"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupBattleRoyale_20270126_Event6",
@@ -1905,7 +1905,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270126_Event6"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270126_Event6"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupZeroBuild_20270126_Event6",
@@ -1922,7 +1922,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270126_Event6"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270126_Event6"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1LastChanceQualifier_20270126_Finals",
@@ -1939,7 +1939,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1LastChanceQualifier_20270126_Finals"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1LastChanceQualifier_20270126_Finals"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCup_20270126_Event6",
@@ -1956,7 +1956,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCup_20270126_Event6"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCup_20270126_Event6"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCup_20270126_Event6_2",
@@ -1973,7 +1973,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCup_20270126_Event6_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCup_20270126_Event6_2"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270128_Event7Round1",
@@ -1990,7 +1990,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270128_Event7Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270128_Event7Round1"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270128_Event7Round2",
@@ -2007,7 +2007,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270128_Event7Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270128_Event7Round2"
     },
     {
       "id": "Competitive_EU_ArenasFightNight_20270129",
@@ -2024,7 +2024,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasFightNight_20270129"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasFightNight_20270129"
     },
     {
       "id": "Competitive_EU_ArenasFightNight_20270129_Finals",
@@ -2041,7 +2041,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasFightNight_20270129_Finals"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasFightNight_20270129_Finals"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270129_Event4Round2",
@@ -2058,7 +2058,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270129_Event4Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270129_Event4Round2"
     },
     {
       "id": "Competitive_EU_TriosRankedCupBattleRoyale_20270130_Event4",
@@ -2075,7 +2075,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270130_Event4"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270130_Event4"
     },
     {
       "id": "Competitive_EU_TriosRankedCupZeroBuild_20270130_Event4",
@@ -2092,7 +2092,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupZeroBuild_20270130_Event4"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupZeroBuild_20270130_Event4"
     },
     {
       "id": "Competitive_EU_TriosRankedCup_20270130_Event4",
@@ -2109,7 +2109,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCup_20270130_Event4"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCup_20270130_Event4"
     },
     {
       "id": "Competitive_EU_TriosRankedCup_20270130_Event4_2",
@@ -2126,7 +2126,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCup_20270130_Event4_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCup_20270130_Event4_2"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270131_Event5Round1",
@@ -2143,7 +2143,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270131_Event5Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270131_Event5Round1"
     },
     {
       "id": "Competitive_EU_ReloadZeroBuildPRCup_20270131_Event4",
@@ -2160,7 +2160,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadZeroBuildPRCup_20270131_Event4"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadZeroBuildPRCup_20270131_Event4"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1QualifierFinal_20270131_Finals",
@@ -2177,7 +2177,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1QualifierFinal_20270131_Finals"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1QualifierFinal_20270131_Finals"
     },
     {
       "id": "Competitive_EU_FortniteReloadChampionshipQualifier1_20270131_Finals",
@@ -2194,7 +2194,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270131_Finals"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortniteReloadChampionshipQualifier1_20270131_Finals"
     },
     {
       "id": "Competitive_EU_SoloRankedCupBattleRoyale_20270201_Event7",
@@ -2211,7 +2211,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270201_Event7"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270201_Event7"
     },
     {
       "id": "Competitive_EU_SoloRankedCupZeroBuild_20270201_Event7",
@@ -2228,7 +2228,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupZeroBuild_20270201_Event7"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20270201_Event7"
     },
     {
       "id": "Competitive_EU_BattleRoyalePRCup_20270201_Event7",
@@ -2245,7 +2245,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BattleRoyalePRCup_20270201_Event7"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BattleRoyalePRCup_20270201_Event7"
     },
     {
       "id": "Competitive_EU_SoloRankedCup_20270201_Event7",
@@ -2262,7 +2262,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCup_20270201_Event7"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCup_20270201_Event7"
     },
     {
       "id": "Competitive_EU_SoloRankedCup_20270201_Event7_2",
@@ -2279,7 +2279,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCup_20270201_Event7_2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCup_20270201_Event7_2"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupBattleRoyale_20270202_Event7",
@@ -2296,7 +2296,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270202_Event7"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270202_Event7"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupZeroBuild_20270202_Event7",
@@ -2313,7 +2313,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270202_Event7"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270202_Event7"
     },
     {
       "id": "Competitive_EU_ReloadPRCup_20270202_Event7",
@@ -2330,7 +2330,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadPRCup_20270202_Event7"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadPRCup_20270202_Event7"
     },
     {
       "id": "Competitive_EU_ArenasCircuit_20270203_Finals",
@@ -2347,7 +2347,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasCircuit_20270203_Finals"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasCircuit_20270203_Finals"
     },
     {
       "id": "Game_SquareClubS03Quests_20270204",
@@ -2364,7 +2364,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_SquareClubS03Quests_20270204"
+      "link": "https://tracking.fnbrw.com/?event=Game_SquareClubS03Quests_20270204"
     },
     {
       "id": "1797352562202",
@@ -2381,7 +2381,7 @@
       "series": null,
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=1797352562202"
+      "link": "https://tracking.fnbrw.com/?event=1797352562202"
     },
     {
       "id": "Game_JunoQuestRepeatable_20270204",
@@ -2398,7 +2398,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_JunoQuestRepeatable_20270204"
+      "link": "https://tracking.fnbrw.com/?event=Game_JunoQuestRepeatable_20270204"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270204_Event8Round1",
@@ -2415,7 +2415,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270204_Event8Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270204_Event8Round1"
     },
     {
       "id": "Game_JunoSeason08Pass_20270204",
@@ -2432,7 +2432,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_JunoSeason08Pass_20270204"
+      "link": "https://tracking.fnbrw.com/?event=Game_JunoSeason08Pass_20270204"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270204_Event8Round2",
@@ -2449,7 +2449,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270204_Event8Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270204_Event8Round2"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270205_Event5Round2",
@@ -2466,7 +2466,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270205_Event5Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270205_Event5Round2"
     },
     {
       "id": "Competitive_EU_BattleRoyalePRCup_20270206_Event8",
@@ -2483,7 +2483,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BattleRoyalePRCup_20270206_Event8"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BattleRoyalePRCup_20270206_Event8"
     },
     {
       "id": "Competitive_EU_ArenasCircuit_20270206_Session5",
@@ -2500,7 +2500,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasCircuit_20270206_Session5"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasCircuit_20270206_Session5"
     },
     {
       "id": "Competitive_EU_TriosRankedCupBattleRoyale_20270206_Event5",
@@ -2517,7 +2517,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270206_Event5"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270206_Event5"
     },
     {
       "id": "Competitive_EU_TriosRankedCupZeroBuild_20270206_Event5",
@@ -2534,7 +2534,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupZeroBuild_20270206_Event5"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupZeroBuild_20270206_Event5"
     },
     {
       "id": "Competitive_EU_BRTriosVictoryCupBattleRoyale_20270206_Event2Round1",
@@ -2551,7 +2551,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BRTriosVictoryCupBattleRoyale_20270206_Event2Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BRTriosVictoryCupBattleRoyale_20270206_Event2Round1"
     },
     {
       "id": "Competitive_EU_BRTriosVictoryCupBattleRoyale_20270206_Event2Round2",
@@ -2568,7 +2568,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BRTriosVictoryCupBattleRoyale_20270206_Event2Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BRTriosVictoryCupBattleRoyale_20270206_Event2Round2"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270207_Event6Round1",
@@ -2585,7 +2585,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270207_Event6Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270207_Event6Round1"
     },
     {
       "id": "Competitive_EU_ReloadZeroBuildPRCup_20270207_Event5",
@@ -2602,7 +2602,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadZeroBuildPRCup_20270207_Event5"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadZeroBuildPRCup_20270207_Event5"
     },
     {
       "id": "Competitive_EU_ReloadPRCup_20270207_Event8",
@@ -2619,7 +2619,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadPRCup_20270207_Event8"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadPRCup_20270207_Event8"
     },
     {
       "id": "Competitive_EU_ReloadDuosVictoryCup_20270207_Event2Round1",
@@ -2636,7 +2636,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadDuosVictoryCup_20270207_Event2Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadDuosVictoryCup_20270207_Event2Round1"
     },
     {
       "id": "Competitive_EU_ReloadDuosVictoryCup_20270207_Event2Round2",
@@ -2653,7 +2653,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadDuosVictoryCup_20270207_Event2Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadDuosVictoryCup_20270207_Event2Round2"
     },
     {
       "id": "Competitive_EU_SoloRankedCupBattleRoyale_20270208_Event8",
@@ -2670,7 +2670,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270208_Event8"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270208_Event8"
     },
     {
       "id": "Competitive_EU_SoloRankedCupZeroBuild_20270208_Event8",
@@ -2687,7 +2687,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupZeroBuild_20270208_Event8"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20270208_Event8"
     },
     {
       "id": "Competitive_EU_BattleRoyalePRCup_20270208_Event9",
@@ -2704,7 +2704,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BattleRoyalePRCup_20270208_Event9"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BattleRoyalePRCup_20270208_Event9"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupBattleRoyale_20270209_Event8",
@@ -2721,7 +2721,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270209_Event8"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270209_Event8"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupZeroBuild_20270209_Event8",
@@ -2738,7 +2738,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270209_Event8"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270209_Event8"
     },
     {
       "id": "Competitive_EU_ReloadPRCup_20270209_Event9",
@@ -2755,7 +2755,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadPRCup_20270209_Event9"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadPRCup_20270209_Event9"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270211_Event9Round1",
@@ -2772,7 +2772,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270211_Event9Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270211_Event9Round1"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270211_Event9Round2",
@@ -2789,7 +2789,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270211_Event9Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270211_Event9Round2"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270212_Event6Round2",
@@ -2806,7 +2806,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270212_Event6Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270212_Event6Round2"
     },
     {
       "id": "Competitive_EU_BattleRoyalePRCup_20270213_Event10",
@@ -2823,7 +2823,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BattleRoyalePRCup_20270213_Event10"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BattleRoyalePRCup_20270213_Event10"
     },
     {
       "id": "Competitive_EU_ArenasCircuit_20270213_Session6",
@@ -2840,7 +2840,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasCircuit_20270213_Session6"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasCircuit_20270213_Session6"
     },
     {
       "id": "Competitive_EU_TriosRankedCupBattleRoyale_20270213_Event6",
@@ -2857,7 +2857,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270213_Event6"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270213_Event6"
     },
     {
       "id": "Competitive_EU_TriosRankedCupZeroBuild_20270213_Event6",
@@ -2874,7 +2874,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupZeroBuild_20270213_Event6"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupZeroBuild_20270213_Event6"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270214_Event7Round1",
@@ -2891,7 +2891,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270214_Event7Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270214_Event7Round1"
     },
     {
       "id": "Competitive_EU_ReloadZeroBuildPRCup_20270214_Event6",
@@ -2908,7 +2908,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadZeroBuildPRCup_20270214_Event6"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadZeroBuildPRCup_20270214_Event6"
     },
     {
       "id": "Competitive_EU_ReloadPRCup_20270214_Event10",
@@ -2925,7 +2925,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadPRCup_20270214_Event10"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadPRCup_20270214_Event10"
     },
     {
       "id": "Competitive_EU_SoloRankedCupBattleRoyale_20270215_Event9",
@@ -2942,7 +2942,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270215_Event9"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270215_Event9"
     },
     {
       "id": "Competitive_EU_SoloRankedCupZeroBuild_20270215_Event9",
@@ -2959,7 +2959,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupZeroBuild_20270215_Event9"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20270215_Event9"
     },
     {
       "id": "Competitive_EU_BattleRoyalePRCup_20270215_Event11",
@@ -2976,7 +2976,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_BattleRoyalePRCup_20270215_Event11"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_BattleRoyalePRCup_20270215_Event11"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupBattleRoyale_20270216_Event9",
@@ -2993,7 +2993,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270216_Event9"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270216_Event9"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupZeroBuild_20270216_Event9",
@@ -3010,7 +3010,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270216_Event9"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270216_Event9"
     },
     {
       "id": "Competitive_EU_ReloadPRCup_20270216_Event11",
@@ -3027,7 +3027,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadPRCup_20270216_Event11"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadPRCup_20270216_Event11"
     },
     {
       "id": "1797352634020",
@@ -3044,7 +3044,7 @@
       "series": null,
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=1797352634020"
+      "link": "https://tracking.fnbrw.com/?event=1797352634020"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270218_Event10Round1",
@@ -3061,7 +3061,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270218_Event10Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270218_Event10Round1"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270218_Event10Round2",
@@ -3078,7 +3078,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270218_Event10Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270218_Event10Round2"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270219_Event7Round2",
@@ -3095,7 +3095,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270219_Event7Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270219_Event7Round2"
     },
     {
       "id": "Competitive_EU_ArenasCircuit_20270220_Session7",
@@ -3112,7 +3112,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasCircuit_20270220_Session7"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasCircuit_20270220_Session7"
     },
     {
       "id": "Competitive_EU_TriosRankedCupBattleRoyale_20270220_Event7",
@@ -3129,7 +3129,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270220_Event7"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270220_Event7"
     },
     {
       "id": "Competitive_EU_TriosRankedCupZeroBuild_20270220_Event7",
@@ -3146,7 +3146,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupZeroBuild_20270220_Event7"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupZeroBuild_20270220_Event7"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270221_Event8Round1",
@@ -3163,7 +3163,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270221_Event8Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270221_Event8Round1"
     },
     {
       "id": "Competitive_EU_ReloadZeroBuildPRCup_20270221_Event7",
@@ -3180,7 +3180,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ReloadZeroBuildPRCup_20270221_Event7"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ReloadZeroBuildPRCup_20270221_Event7"
     },
     {
       "id": "Competitive_EU_SoloRankedCupBattleRoyale_20270222_Event10",
@@ -3197,7 +3197,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270222_Event10"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupBattleRoyale_20270222_Event10"
     },
     {
       "id": "Competitive_EU_SoloRankedCupZeroBuild_20270222_Event10",
@@ -3214,7 +3214,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_SoloRankedCupZeroBuild_20270222_Event10"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_SoloRankedCupZeroBuild_20270222_Event10"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupBattleRoyale_20270223_Event10",
@@ -3231,7 +3231,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270223_Event10"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupBattleRoyale_20270223_Event10"
     },
     {
       "id": "Competitive_EU_DuosReloadRankedCupZeroBuild_20270223_Event10",
@@ -3248,7 +3248,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270223_Event10"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosReloadRankedCupZeroBuild_20270223_Event10"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270225_Event11Round1",
@@ -3265,7 +3265,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270225_Event11Round1"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270225_Event11Round1"
     },
     {
       "id": "Competitive_EU_FortnitePerformanceEvaluation_20270225_Event11Round2",
@@ -3282,7 +3282,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_FortnitePerformanceEvaluation_20270225_Event11Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_FortnitePerformanceEvaluation_20270225_Event11Round2"
     },
     {
       "id": "Competitive_EU_DuosZBReloadCashCup_20270226_Event8Round2",
@@ -3299,7 +3299,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_DuosZBReloadCashCup_20270226_Event8Round2"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_DuosZBReloadCashCup_20270226_Event8Round2"
     },
     {
       "id": "Competitive_EU_TriosRankedCupBattleRoyale_20270227_Event8",
@@ -3316,7 +3316,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270227_Event8"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupBattleRoyale_20270227_Event8"
     },
     {
       "id": "Competitive_EU_TriosRankedCupZeroBuild_20270227_Event8",
@@ -3333,7 +3333,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_TriosRankedCupZeroBuild_20270227_Event8"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_TriosRankedCupZeroBuild_20270227_Event8"
     },
     {
       "id": "Competitive_EU_ArenasCircuit_20270302_Finals",
@@ -3350,7 +3350,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Competitive_EU_ArenasCircuit_20270302_Finals"
+      "link": "https://tracking.fnbrw.com/?event=Competitive_EU_ArenasCircuit_20270302_Finals"
     },
     {
       "id": "GameMode_SeasonEnd_Countdown_InfiniteS1",
@@ -3367,7 +3367,7 @@
       "series": null,
       "image": "https://yt3.googleusercontent.com/MfdgBBj3EzRcrLXBFDBN8GF5MI7JUj-nocpHVbY57EJCic-RUcEqkmVC_Sb9GuLsLHz1ybDEKQ=s900-c-k-c0x00ffffff-no-rj",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=GameMode_SeasonEnd_Countdown_InfiniteS1"
+      "link": "https://tracking.fnbrw.com/?event=GameMode_SeasonEnd_Countdown_InfiniteS1"
     },
     {
       "id": "Game_PortableExtractorS44_20270304",
@@ -3384,7 +3384,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_PortableExtractorS44_20270304"
+      "link": "https://tracking.fnbrw.com/?event=Game_PortableExtractorS44_20270304"
     },
     {
       "id": "Game_PortableCrateGizmoS44_20270304",
@@ -3401,7 +3401,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_PortableCrateGizmoS44_20270304"
+      "link": "https://tracking.fnbrw.com/?event=Game_PortableCrateGizmoS44_20270304"
     },
     {
       "id": "Game_LuckyLocatorGizmoS44_20270304",
@@ -3418,7 +3418,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_LuckyLocatorGizmoS44_20270304"
+      "link": "https://tracking.fnbrw.com/?event=Game_LuckyLocatorGizmoS44_20270304"
     },
     {
       "id": "Game_RunSaverGizmoS44_20270304",
@@ -3435,7 +3435,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_RunSaverGizmoS44_20270304"
+      "link": "https://tracking.fnbrw.com/?event=Game_RunSaverGizmoS44_20270304"
     },
     {
       "id": "Game_SpriteLocatorGizmoS44_20270304",
@@ -3452,7 +3452,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_SpriteLocatorGizmoS44_20270304"
+      "link": "https://tracking.fnbrw.com/?event=Game_SpriteLocatorGizmoS44_20270304"
     },
     {
       "id": "Game_BloomingPledgeSupplyDropGizmoS44_20270304",
@@ -3469,7 +3469,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_BloomingPledgeSupplyDropGizmoS44_20270304"
+      "link": "https://tracking.fnbrw.com/?event=Game_BloomingPledgeSupplyDropGizmoS44_20270304"
     },
     {
       "id": "GameUpdate_Patch_v45_00",
@@ -3486,7 +3486,7 @@
       "series": null,
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=GameUpdate_Patch_v45_00"
+      "link": "https://tracking.fnbrw.com/?event=GameUpdate_Patch_v45_00"
     },
     {
       "id": "GameMode_NewSeason_Countdown_C8S2",
@@ -3503,7 +3503,7 @@
       "series": null,
       "image": "https://yt3.googleusercontent.com/MfdgBBj3EzRcrLXBFDBN8GF5MI7JUj-nocpHVbY57EJCic-RUcEqkmVC_Sb9GuLsLHz1ybDEKQ=s900-c-k-c0x00ffffff-no-rj",
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=GameMode_NewSeason_Countdown_C8S2"
+      "link": "https://tracking.fnbrw.com/?event=GameMode_NewSeason_Countdown_C8S2"
     },
     {
       "id": "Game_ReloadQuestsOmegaEntrustMilestones_20270325",
@@ -3520,7 +3520,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_ReloadQuestsOmegaEntrustMilestones_20270325"
+      "link": "https://tracking.fnbrw.com/?event=Game_ReloadQuestsOmegaEntrustMilestones_20270325"
     },
     {
       "id": "Game_ReloadQuestsOmegaEntrustReloaded_20270325",
@@ -3537,7 +3537,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_ReloadQuestsOmegaEntrustReloaded_20270325"
+      "link": "https://tracking.fnbrw.com/?event=Game_ReloadQuestsOmegaEntrustReloaded_20270325"
     },
     {
       "id": "Game_ReloadQuestsOmegaEntrustSpecificKickstart_20270325",
@@ -3554,7 +3554,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_ReloadQuestsOmegaEntrustSpecificKickstart_20270325"
+      "link": "https://tracking.fnbrw.com/?event=Game_ReloadQuestsOmegaEntrustSpecificKickstart_20270325"
     },
     {
       "id": "Game_MapMastery05_20270325",
@@ -3571,7 +3571,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_MapMastery05_20270325"
+      "link": "https://tracking.fnbrw.com/?event=Game_MapMastery05_20270325"
     },
     {
       "id": "Game_BlastBerryFirstWin_20270325",
@@ -3588,7 +3588,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_BlastBerryFirstWin_20270325"
+      "link": "https://tracking.fnbrw.com/?event=Game_BlastBerryFirstWin_20270325"
     },
     {
       "id": "Game_ReloadQuestsOmegaEntrustDuelRivals_20270325",
@@ -3605,7 +3605,7 @@
       "series": null,
       "image": null,
       "season": "Chapter 8 Season 1 (Infinite)",
-      "link": "http://localhost:8765/?event=Game_ReloadQuestsOmegaEntrustDuelRivals_20270325"
+      "link": "https://tracking.fnbrw.com/?event=Game_ReloadQuestsOmegaEntrustDuelRivals_20270325"
     },
     {
       "id": "Game_ForbiddenFruitQuestsMapDiscovery01_20270615",
@@ -3622,7 +3622,7 @@
       "series": null,
       "image": null,
       "season": null,
-      "link": "http://localhost:8765/?event=Game_ForbiddenFruitQuestsMapDiscovery01_20270615"
+      "link": "https://tracking.fnbrw.com/?event=Game_ForbiddenFruitQuestsMapDiscovery01_20270615"
     },
     {
       "id": "Game_ForbiddenFruitQuestsEvergreen_20270615",
@@ -3639,7 +3639,7 @@
       "series": null,
       "image": null,
       "season": null,
-      "link": "http://localhost:8765/?event=Game_ForbiddenFruitQuestsEvergreen_20270615"
+      "link": "https://tracking.fnbrw.com/?event=Game_ForbiddenFruitQuestsEvergreen_20270615"
     },
     {
       "id": "Game_SquareClubDailyQuests_20270715",
@@ -3656,7 +3656,7 @@
       "series": null,
       "image": null,
       "season": null,
-      "link": "http://localhost:8765/?event=Game_SquareClubDailyQuests_20270715"
+      "link": "https://tracking.fnbrw.com/?event=Game_SquareClubDailyQuests_20270715"
     },
     {
       "id": "ItemShop_Leak_Nov2026_SolidGoldAsapRocky",
@@ -3673,7 +3673,7 @@
       "series": null,
       "image": null,
       "season": null,
-      "link": "http://localhost:8765/?event=ItemShop_Leak_Nov2026_SolidGoldAsapRocky"
+      "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_SolidGoldAsapRocky"
     },
     {
       "id": "ItemShop_Leak_Nov2026_SolidGoldLilUziVert",
@@ -3690,7 +3690,7 @@
       "series": null,
       "image": null,
       "season": null,
-      "link": "http://localhost:8765/?event=ItemShop_Leak_Nov2026_SolidGoldLilUziVert"
+      "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_SolidGoldLilUziVert"
     },
     {
       "id": "ItemShop_Leak_Nov2026_PrivateerOscar",
@@ -3707,7 +3707,7 @@
       "series": null,
       "image": null,
       "season": null,
-      "link": "http://localhost:8765/?event=ItemShop_Leak_Nov2026_PrivateerOscar"
+      "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_PrivateerOscar"
     },
     {
       "id": "ItemShop_Leak_Nov2026_MetalSonic",
@@ -3724,7 +3724,7 @@
       "series": null,
       "image": null,
       "season": null,
-      "link": "http://localhost:8765/?event=ItemShop_Leak_Nov2026_MetalSonic"
+      "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_MetalSonic"
     },
     {
       "id": "ItemShop_Leak_Nov2026_KenKarson",
@@ -3741,7 +3741,7 @@
       "series": null,
       "image": null,
       "season": null,
-      "link": "http://localhost:8765/?event=ItemShop_Leak_Nov2026_KenKarson"
+      "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_KenKarson"
     },
     {
       "id": "ItemShop_Leak_Nov2026_TheExorcist",
@@ -3758,7 +3758,7 @@
       "series": null,
       "image": null,
       "season": null,
-      "link": "http://localhost:8765/?event=ItemShop_Leak_Nov2026_TheExorcist"
+      "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_TheExorcist"
     },
     {
       "id": "ItemShop_Leak_Nov2026_NullSkin",
@@ -3775,7 +3775,7 @@
       "series": null,
       "image": null,
       "season": null,
-      "link": "http://localhost:8765/?event=ItemShop_Leak_Nov2026_NullSkin"
+      "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_NullSkin"
     },
     {
       "id": "ItemShop_Leak_Nov2026_NBA",
@@ -3792,7 +3792,7 @@
       "series": null,
       "image": null,
       "season": null,
-      "link": "http://localhost:8765/?event=ItemShop_Leak_Nov2026_NBA"
+      "link": "https://tracking.fnbrw.com/?event=ItemShop_Leak_Nov2026_NBA"
     },
     {
       "id": "Feature_FrontendUIOverhaul_Leak",
@@ -3809,7 +3809,7 @@
       "series": null,
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOgKR9Pi5FtSZ2wlOLqxanOR8MPYGa0KxFEI8uSIeddxRrcO7O2WaKltK&s=10",
       "season": null,
-      "link": "http://localhost:8765/?event=Feature_FrontendUIOverhaul_Leak"
+      "link": "https://tracking.fnbrw.com/?event=Feature_FrontendUIOverhaul_Leak"
     }
   ]
 }
