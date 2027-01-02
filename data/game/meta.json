@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "source": "Fortnite-API (fortnite-api.com)",
+  "parts": {
+    "newCosmetics": {
+      "build": "++Fortnite+Release-44.10-CL-61568780",
+      "date": "2026-12-17T09:01:15Z",
+      "count": 280
+    },
+    "cosmetics": {
+      "hash": "7eeec06bd4f8f330",
+      "count": 20874,
+      "changedAt": "2027-01-02T06:27:06.361Z"
+    },
+    "shop": {
+      "date": "2027-01-02",
+      "source": "fortnite-api",
+      "check": null,
+      "hash": "6563e7e15feb8d8f",
+      "offers": 444,
+      "changedAt": "2027-01-02T06:27:06.518Z"
+    },
+    "news": {
+      "hash": "929179c1c91345a4d27a13e92851370ecaa7b73c",
+      "count": 5
+    },
+    "map": {
+      "pois": 44,
+      "image": "https://fortnite-api.com/images/map.png"
+    },
+    "modes": {
+      "count": 25
+    }
+  },
+  "vbuckIcon": "https://fortnite-api.com/images/vbuck.png",
+  "checkedAt": "2027-01-02T06:27:06.942Z",
+  "changedAt": "2027-01-02T06:27:06.942Z"
+}
