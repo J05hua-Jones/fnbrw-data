@@ -305,7 +305,12 @@ function merge(events, wanted, state, checked, tag) {
     const cfgPath = path.join(DATA, 'config.json');
     const cfg = readJson(cfgPath);
     const se = tl.season || {};
-    if (sync.season && cfg && se.ends && !Number.isNaN(Date.parse(se.ends))) {
+    // Epic sometimes reports a placeholder season (for example exactly a year long, with no displayed end).
+    // Only real-looking times are used: ending in the future, and 2 to 26 weeks long.
+    const b0 = Date.parse(se.begins), e0 = Date.parse(se.ends), len = (e0 - b0) / 86400000;
+    const realSeason = !Number.isNaN(e0) && e0 > NOW && (Number.isNaN(b0) || (len >= 14 && len <= 182));
+    if (sync.season && se.ends && !realSeason) log('season times from Epic not used: they look like a placeholder (' + (se.begins || '?') + ' to ' + se.ends + ')');
+    if (sync.season && cfg && se.ends && realSeason) {
       cfg.season = cfg.season || {};
       const endIso = iso(Date.parse(se.ends)), beginIso = se.begins && !Number.isNaN(Date.parse(se.begins)) ? iso(Date.parse(se.begins)) : null;
       const far = (a, b) => !a || Math.abs(Date.parse(a) - Date.parse(b)) > 60000;
@@ -346,4 +351,3 @@ function merge(events, wanted, state, checked, tag) {
   } else if (sync.season || sync.events) log('times from the game need the fnbrw-epic worker (EPIC_WORKER_URL and EPIC_WORKER_KEY)');
   writeIfChanged(statePath, JSON.stringify(state) + '\n');
 })().catch((e) => { console.error('[tournaments] ' + (e && e.stack || e)); process.exit(0); });   // never fail the whole sync for this
-
