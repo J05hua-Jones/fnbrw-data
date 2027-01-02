@@ -1,0 +1,72 @@
+name: FNBRW game data
+
+# Copies the item shop, cosmetics, news and map from Fortnite-API into data/game/,
+# keeps the tournament list, season times and in-game events (when switched on in admin) up to date,
+# and sends wishlist alerts once a day after the shop resets.
+# Runs every hour, and a few times just after the shop resets at 00:00 UTC.
+on:
+  schedule:
+    - cron: '5 * * * *'
+    - cron: '2,9,20 0 * * *'
+  workflow_dispatch:
+    inputs:
+      full:
+        description: 'Download every cosmetic again, even if nothing changed'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fnbrw-game-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      DATA_DIR: "data"
+      FORTNITE_API_KEY: ${{ secrets.FORTNITE_API_KEY }}
+      # Optional: check the shop against Epic's own storefront through your fnbrw-epic worker.
+      EPIC_WORKER_URL: ${{ vars.EPIC_WORKER_URL }}
+      EPIC_WORKER_KEY: ${{ secrets.EPIC_WORKER_KEY }}
+      GAME_FULL: ${{ inputs.full && '1' || '0' }}
+      # Wishlist alerts (optional). FNBRW_ALERTS_KEY = the same value as ALERTS_KEY in the fnbrw-api worker.
+      FNBRW_API_URL: ${{ vars.FNBRW_API_URL }}
+      FNBRW_ALERTS_KEY: ${{ secrets.FNBRW_ALERTS_KEY }}
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      VAPID_PUBLIC_KEY: ${{ vars.VAPID_PUBLIC_KEY }}
+      VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: "main"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Sync game data
+        run: node .github/scripts/fnbrw-game-data.js
+      - name: Tournaments
+        run: if [ -f .github/scripts/fnbrw-tournaments.js ]; then node .github/scripts/fnbrw-tournaments.js; fi
+      - name: Wishlist alerts
+        run: if [ -f .github/scripts/fnbrw-alerts.js ]; then node .github/scripts/fnbrw-alerts.js; fi
+      - name: Rebuild the public API files if countdowns were added
+        env:
+          SITE_URL: "http://localhost:8765/"
+        run: |
+          if [ -f "$RUNNER_TEMP/fnbrw-events-changed" ] && [ -f .github/scripts/fnbrw-build-api.js ]; then
+            node .github/scripts/fnbrw-build-api.js
+          fi
+      - name: Save the result
+        run: |
+          if [ -n "$(git status --porcelain -- "$DATA_DIR/game" "$DATA_DIR/fnevents.json" "$DATA_DIR/config.json" "$DATA_DIR/api")" ]; then
+            git config user.name "fnbrw-game-data"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A -- "$DATA_DIR/game" "$DATA_DIR/fnevents.json" "$DATA_DIR/config.json" "$DATA_DIR/api"
+            MSG="$(cat "$RUNNER_TEMP/fnbrw-game-message.txt" 2>/dev/null || echo 'Game data')"
+            if [ -f "$RUNNER_TEMP/fnbrw-events-changed" ]; then MSG="$(cat "$RUNNER_TEMP/fnbrw-events-changed") · $MSG"; fi
+            git commit -m "$MSG"
+            git pull --rebase --autostash || true
+            git push
+          fi
